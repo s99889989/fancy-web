@@ -59,6 +59,7 @@ export const products: Product[] = [
   {
     id: 'unreal_core', name: 'UnrealCore', kind: 'plugin', alias: 'uc',
     path: '/plugins/unreal_core/UnrealCoreIndex',
+    link: spigot('unrealcore-plugin.114185'),
     summary: [
       'Custom HUDs, GUIs, player animations, mob models and equipment models. Works with the UnrealCore client mod.',
       '自訂 HUD、GUI、人物動作、生物模型與裝備模型，搭配 UnrealCore 客戶端模組使用。',
@@ -69,6 +70,7 @@ export const products: Product[] = [
         { id: 'UnrealCoreIntroduce', label: L.intro },
         { id: 'UnrealCoreDownLoad', label: ['Versions & download', '版本與下載', '版本与下载'] },
         { id: 'UnrealCoreCommand', label: L.commands },
+        { id: 'UCP_Video', label: L.video },
       ] },
       { label: ['Display', '畫面設定', '画面设置'], items: [
         { id: 'UCP_Config_Tooltip', label: ['Tooltip', '工具提示', '工具提示'] },

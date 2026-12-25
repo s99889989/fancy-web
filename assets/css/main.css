@@ -147,7 +147,7 @@ body {
 .doc-content th, .doc-content td { padding: 10px 16px; vertical-align: top; }
 .doc-content tbody th { font-weight: 600; color: inherit; }
 .doc-content td { min-width: 6em; }
-.doc-content td:nth-child(2) { min-width: 13em; }
+.doc-content table:not(.compact) td:nth-child(2) { min-width: 13em; }
 
 /* 可點擊進入子頁面的項目 */
 .doc-content [data-doc-link], .doc-content [data-doc-link] p { cursor: pointer; color: var(--accent); }
@@ -176,3 +176,11 @@ body {
   .nav-external, .lang-label { display: none; }
   .hero { padding-top: 44px; }
 }
+
+/* 版本篩選 */
+.filter-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 8px 0; }
+.filter-row span { min-width: 8.5em; font-size: 14px; color: var(--text-2); }
+.filter-row button { min-height: 36px; padding: 0 13px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); font-size: 14px; }
+.filter-row button[aria-pressed='true'] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); font-weight: 600; }
+.doc-content table.compact :is(th, td) { min-width: 0; white-space: nowrap; }
+@media (max-width: 860px) { .filter-row span { width: 100%; } }
