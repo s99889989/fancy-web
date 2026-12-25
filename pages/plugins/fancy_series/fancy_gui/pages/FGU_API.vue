@@ -1,6 +1,5 @@
 <script setup lang="ts">
 
-import {integer} from "vscode-languageserver-types";
 
 
 import FGU_API_ModGUI from "~/pages/plugins/fancy_series/fancy_gui/pages/api/FGU_API_ModGUI.vue";
@@ -9,7 +8,7 @@ import FGU_API_ModPlayerRender from "~/pages/plugins/fancy_series/fancy_gui/page
 
 const currentPath = ref(0)
 
-const setView = (data: integer) => {
+const setView = (data: number) => {
   currentPath.value = data;
 }
 

@@ -1,6 +1,5 @@
 <script setup lang="ts">
 
-import {integer} from "vscode-languageserver-types";
 import CDI_Character_Character_Content
   from "~/pages/plugins/custom_display/pages/character/character/CDI_Character_Character_Content.vue";
 import CDI_Character_Character_Convert
@@ -10,7 +9,7 @@ import CDI_Character_Character_Math
 
 const currentPath = ref(0)
 
-const setView = (data: integer) => {
+const setView = (data: number) => {
   currentPath.value = data;
 }
 

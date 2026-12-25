@@ -6,10 +6,9 @@ import UCP_API_HUD from "~/pages/plugins/unreal_core/pages/api/UCP_API_HUD.vue";
 import UCP_API_Audio from "~/pages/plugins/unreal_core/pages/api/UCP_API_Audio.vue";
 import UCP_API_Util from "~/pages/plugins/unreal_core/pages/api/UCP_API_Util.vue";
 import UCP_API_Event from "~/pages/plugins/unreal_core/pages/api/UCP_API_Event.vue";
-import {integer} from "vscode-languageserver-types";
 
 const currentPath = ref(0)
-const setView = (data: integer) => {
+const setView = (data: number) => {
   currentPath.value = data;
 }
 

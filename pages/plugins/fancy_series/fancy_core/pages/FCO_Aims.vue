@@ -1,13 +1,12 @@
 <script setup lang="ts">
 
-import {integer} from "vscode-languageserver-types";
 import FC_Aims_Filters from "~/pages/plugins/fancy_series/fancy_core/pages/aim/FCO_Aims_Filters.vue";
 import FC_Aims_Entity from "~/pages/plugins/fancy_series/fancy_core/pages/aim/FCO_Aims_Entity.vue";
 import FC_Aims_Location from "~/pages/plugins/fancy_series/fancy_core/pages/aim/FCO_Aims_Location.vue";
 
 const currentPath = ref(0)
 
-const setView = (data: integer) => {
+const setView = (data: number) => {
   currentPath.value = data;
 }
 

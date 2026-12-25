@@ -11,7 +11,6 @@ import UnrealCoreAPI from "~/pages/plugins/unreal_core/pages/UnrealCoreAPI.vue";
 import UnrealCoreCommand from "~/pages/plugins/unreal_core/pages/UnrealCoreCommand.vue";
 import UnrealCoreDownLoad from "~/pages/plugins/unreal_core/pages/UnrealCoreDownLoad.vue";
 
-import {integer} from "vscode-languageserver-types";
 import UCP_Config_Tooltip from "~/pages/plugins/unreal_core/pages/config/UCP_Config_Tooltip.vue";
 import UCP_Config_GUI from "~/pages/plugins/unreal_core/pages/config/UCP_Config_GUI.vue";
 import UCP_Config_HUD from "~/pages/plugins/unreal_core/pages/config/UCP_Config_HUD.vue";
@@ -41,7 +40,7 @@ import UCP_Model_Molang from "~/pages/plugins/unreal_core/pages/model/UCP_Model_
 
 const currentPath = ref(0)
 
-const setView = (data: integer) => {
+const setView = (data: number) => {
   currentPath.value = data;
 }
 

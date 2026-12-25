@@ -3,12 +3,11 @@
 import FC_Character_Character_Content from "~/pages/plugins/fancy_series/fancy_core/pages/character/character/FCO_Character_Character_Content.vue";
 import FC_Character_Character_Convert from "~/pages/plugins/fancy_series/fancy_core/pages/character/character/FCO_Character_Character_Convert.vue";
 import FC_Character_Character_Math from "~/pages/plugins/fancy_series/fancy_core/pages/character/character/FCO_Character_Character_Math.vue";
-import {integer} from "vscode-languageserver-types";
 
 
 const currentPath = ref(0)
 
-const setView = (data: integer) => {
+const setView = (data: number) => {
   currentPath.value = data;
 }
 

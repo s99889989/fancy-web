@@ -1,12 +1,11 @@
 <script setup lang="ts">
-import {integer} from "vscode-languageserver-types";
 import CDI_Class_Attributes_Point from "~/pages/plugins/custom_display/pages/class/attributes/CDI_Class_Attributes_Point.vue";
 import CDI_Class_Attributes_EntityStats from "~/pages/plugins/custom_display/pages/class/attributes/CDI_Class_Attributes_EntityStats.vue";
 import CDI_Class_Attributes_EquipmentStats from "~/pages/plugins/custom_display/pages/class/attributes/CDI_Class_Attributes_EquipmentStats.vue";
 
 const currentPath = ref(0)
 
-const setView = (data: integer) => {
+const setView = (data: number) => {
   currentPath.value = data;
 }
 
