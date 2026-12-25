@@ -8,8 +8,7 @@
 
   <p class="text-2xl dark:text-white">Action:</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-TitleDisplayAttacked:
+    <code class="dark:text-white">TitleDisplayAttacked:
   Action:
   - Title[title=§4 ;subtitle=§4䂵;fadeIn=1;duration=10;fadeOut=8] @Self</code>
   </pre>

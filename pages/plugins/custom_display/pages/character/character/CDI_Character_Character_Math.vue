@@ -189,8 +189,7 @@
   <p class="text-2xl dark:text-white">算出目前血量的10分比，並去除小數點後面的數。</p>
   <p class="text-2xl dark:text-white">Calculate the 10 points ratio of the current blood volume, and remove the number after the decimal point.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-self_health_10:
+    <code class="dark:text-white">self_health_10:
   message:
   - content[%player_health%/%player_max_health%*10]
   - math[function=arithmetic]
@@ -200,8 +199,7 @@ self_health_10:
   <p class="text-2xl dark:text-white">算出1加到目前等級的值。</p>
   <p class="text-2xl dark:text-white">Calculate the value of 1 added to the current level.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-self_level_add:
+    <code class="dark:text-white">self_level_add:
   message:
   - content[1,%player_level%]
   - math[function=Acc]</code>
@@ -210,8 +208,7 @@ self_level_add:
   <p class="text-2xl dark:text-white">如果數字高於95就轉成94。</p>
   <p class="text-2xl dark:text-white">If the number is higher than 95, it is converted to 94.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-number_greater:
+    <code class="dark:text-white">number_greater:
   message:
   - content[98]
   - math[fc=greater;m=95>94]</code>
@@ -220,8 +217,7 @@ number_greater:
   <p class="text-2xl dark:text-white">如果數字小於10就轉成10。</p>
   <p class="text-2xl dark:text-white">If the number is less than 10, it is converted to 10.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-number_less:
+    <code class="dark:text-white">number_less:
   message:
   - content[8]
   - math[fc=less;m=10>10]</code>

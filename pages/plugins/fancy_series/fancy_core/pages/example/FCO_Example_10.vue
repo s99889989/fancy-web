@@ -8,8 +8,7 @@
 
   <p class="text-2xl dark:text-white">Action:</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Particle-Remove:
+    <code class="dark:text-white">Particle-Remove:
   Action:
   - Particle[Function=remove;particle=DAMAGE_INDICATOR] @Self</code>
   </pre>

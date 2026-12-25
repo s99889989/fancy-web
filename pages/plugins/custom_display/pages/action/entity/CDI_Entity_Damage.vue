@@ -61,8 +61,7 @@
 
   <p class="text-3xl text-red-500 pt-10">範例Examples</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-FlashAttack:
+    <code class="dark:text-white">FlashAttack:
   Action:
   - Damage[Amount=&self_class_skill_Slam_amount&]</code>
   </pre>

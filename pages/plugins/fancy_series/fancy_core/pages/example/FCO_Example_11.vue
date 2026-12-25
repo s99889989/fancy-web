@@ -8,8 +8,7 @@
 
   <p class="text-2xl dark:text-white">Action:</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Particle-REDSTONE:
+    <code class="dark:text-white">Particle-REDSTONE:
   Action:
   - Particle[particle=REDSTONE;color=62DACA;extra=1;count=100;LocOff=5|5|1] @LocTarget{LA=0|1|0}</code>
   </pre>

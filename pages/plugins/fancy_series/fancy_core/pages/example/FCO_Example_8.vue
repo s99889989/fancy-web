@@ -10,8 +10,7 @@
   <p class="text-2xl dark:text-white">cast 指令等於!help才執行。</p>
   <p class="text-2xl dark:text-white">The cast instruction is equal to !help before it is executed.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-EmojiHelpHD:
+    <code class="dark:text-white">EmojiHelpHD:
   Action:
   - Break[ct=Equals;cp=&hd_emoji_command&~!help]
   - FloatMessage[m=䁨] @LocSelf{LA=0|&hd_emoji_height&|0}
@@ -77,8 +76,7 @@ EmojiHelpHD:
 
   <p class="text-2xl dark:text-white">Character:</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-#表情符號的顯示高度(以自身身高+0.5)
+    <code class="dark:text-white">#表情符號的顯示高度(以自身身高+0.5)
 #The display height of the emoji (with your own height +0.5)
 hd_emoji_height:
   message:

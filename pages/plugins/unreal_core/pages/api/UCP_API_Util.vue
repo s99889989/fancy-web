@@ -40,8 +40,7 @@ const language_computed = computed(()=>{
 
   <p class="text-2xl dark:text-white mt-5">讓指定玩家打開Google網站。</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-package com.daxton.testplugin;
+    <code class="dark:text-white">package com.daxton.testplugin;
 
 import com.daxton.unrealcore.io.GeneralUtil;
 import org.bukkit.Bukkit;

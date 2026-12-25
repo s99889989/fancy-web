@@ -93,8 +93,7 @@
   <hr class="h-px my-8 bg-gray-200 border-0 dark:bg-gray-700">
 
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-TextExample:
+    <code class="dark:text-white">TextExample:
   Scale: 1
   Type: Text
   RowHeight: 7

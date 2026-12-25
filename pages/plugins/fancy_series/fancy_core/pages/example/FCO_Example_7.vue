@@ -8,8 +8,7 @@
 
   <p class="text-2xl dark:text-white">Action:</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-ChatHD:
+    <code class="dark:text-white">ChatHD:
   Action:
   - Loop[onStart=ChatHD-Start;onTime=ChatHD-Time;onEnd=ChatHD-End;period=3;duration=30]
 ChatHD-Start:
@@ -26,8 +25,7 @@ ChatHD-End:
 
   <p class="text-2xl dark:text-white">Character:</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-#聊天訊息起始高度(以自身身高+0.5)
+    <code class="dark:text-white">#聊天訊息起始高度(以自身身高+0.5)
 #The starting height of the chat message (with one's own height + 0.5)
 hd_chat_height:
   message:

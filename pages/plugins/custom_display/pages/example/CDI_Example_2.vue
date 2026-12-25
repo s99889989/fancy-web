@@ -13,8 +13,7 @@
   <p class="text-2xl dark:text-white">Turn on when logging in, and turn off after logging out.</p>
   <p class="text-2xl dark:text-white">Turn off when the F key is pressed, and turn on when the F key is pressed again.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Action:
+    <code class="dark:text-white">Action:
 - Action[a=ActionBarDisplay;mark=&acb_self_name&ActionBarDisplay] ~onJoin
 - Action[a=ActionBarDisplay;mark=&acb_self_name&ActionBarDisplay] ~onKeyFOFF
 - Action[mark=&acb_self_name&amp;ActionBarDisplay;stop=true] ~onKeyFON
@@ -22,8 +21,7 @@ Action:
 - Action[a=ActionBarDisplayFalse] ~onKeyFON</code>
   </pre>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-ActionBarDisplay:
+    <code class="dark:text-white">ActionBarDisplay:
   Action:
   - Loop[onTime=ActionBarDisplay-Time;period=40;duration=0]
 ActionBarDisplay-Time:
@@ -37,8 +35,7 @@ ActionBarDisplayFalse:
 
   <p class="text-3xl text-red-500 mt-10">Character:</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-#用自己的名子作為任務標記。
+    <code class="dark:text-white">#用自己的名子作為任務標記。
 #Use your name as the task tag.
 acb_self_name:
   message:

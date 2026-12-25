@@ -268,8 +268,7 @@
   <p class="text-2xl dark:text-white pt-5">對目標顯示顏色粒子效果。</p>
   <p class="text-2xl dark:text-white">Display color particle effects on the target.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Particle-RedStone:
+    <code class="dark:text-white">Particle-RedStone:
   Action:
   - Particle[particle=REDSTONE;PData=FF00FF;extra=0.15;count=2000;LocAdd=0|1.8|0;LocOff=0|1|0] @=target</code>
   </pre>
@@ -277,8 +276,7 @@ Particle-RedStone:
   <p class="text-2xl dark:text-white pt-5">移除粒子效果。</p>
   <p class="text-2xl dark:text-white">Remove particle effects.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Particle-Remove:
+    <code class="dark:text-white">Particle-Remove:
   Action:
   - Particle[Function=remove;particle=DAMAGE_INDICATOR]</code>
   </pre>
@@ -286,8 +284,7 @@ Particle-Remove:
   <p class="text-2xl dark:text-white pt-5">對目標顯示方塊破壞粒子效果。</p>
   <p class="text-2xl dark:text-white">Show block breaking particle effect on the target.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Particle-Block_Crack:
+    <code class="dark:text-white">Particle-Block_Crack:
   Action:
   - Particle[particle=BLOCK_CRACK;PData=REDSTONE_BLOCK;extra=0;count=20;LocAdd=0|1.8|0;LocOff=0|1|0] @=target</code>
   </pre>
@@ -295,8 +292,7 @@ Particle-Block_Crack:
   <p class="text-2xl dark:text-white pt-5">對目標顯示物品破壞粒子效果。</p>
   <p class="text-2xl dark:text-white">Display the effect of destroying particles on the target.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Particle-Item_Crack:
+    <code class="dark:text-white">Particle-Item_Crack:
   Action:
   - Particle[particle=ITEM_CRACK;PData=CHEST;extra=0;count=50;LocAdd=0|1.8|0;LocOff=0|1|0] @=target</code>
   </pre>
@@ -304,8 +300,7 @@ Particle-Item_Crack:
   <p class="text-2xl dark:text-white pt-5">對名為Hat的圖片轉成粒子顯示，並進行選轉。</p>
   <p class="text-2xl dark:text-white">Turn the picture named Hat into a particle display and select it. </p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Particle-Png:
+    <code class="dark:text-white">Particle-Png:
   Action:
   - Particle[fc=IMG;IMG=Hat;IMGSize=0.2;IMGRotAngle=0|40|0;IMGTargetAngel=false;count=1;LocAdd=0|2|0] @=target
   - Delay 5
@@ -330,7 +325,7 @@ Particle-Png:
 
   <div class="grid grid-cols-1 lg:grid-cols-2 pt-5">
     <div class="aspect-w-16 aspect-h-9">
-      <iframe src="https://www.youtube.com/embed/Yk9HZ3LOISY?si=jwsOO5XUdPeMoadb" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      <iframe loading="lazy" title="YouTube" src="https://www.youtube.com/embed/Yk9HZ3LOISY?si=jwsOO5XUdPeMoadb" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </div>
   </div>
 

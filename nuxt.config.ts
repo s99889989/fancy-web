@@ -1,50 +1,45 @@
+import type { NuxtPage } from 'nuxt/schema'
+
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
   devtools: { enabled: true },
   css: ['~/assets/css/main.css'],
-  modules: [
-    '@pinia/nuxt',
-  ],
+  modules: ['@pinia/nuxt'],
   postcss: {
     plugins: {
       tailwindcss: {},
       autoprefixer: {},
     },
   },
+  hooks: {
+    // 各產品 pages/ 資料夾裡的是內容元件，由 DocsShell 顯示，不需要各自一條網址
+    'pages:extend'(pages: NuxtPage[]) {
+      const isRoute = (file = '') => {
+        const path = file.replace(/\\/g, '/').split('/pages/').slice(1)
+        return path.length === 1 && /(Index|index)\.vue$/.test(path[0]!)
+      }
+      pages.splice(0, pages.length, ...pages.filter(page => isRoute(page.file)))
+    },
+  },
   app: {
     head: {
       charset: 'utf-8',
-      viewport: 'width=500, initial-scale=1',
+      viewport: 'width=device-width, initial-scale=1',
       title: 'FancyWeb',
       meta: [
         { name: 'description', content: 'FancyWeb' },
-        { name: 'og:title', content: 'FancyWeb' },
-        { name: 'og:description', content: 'FancyWeb' },
-        { name: 'og:image', content: '/head.png' },
-
+        { property: 'og:title', content: 'FancyWeb' },
+        { property: 'og:description', content: 'FancyWeb' },
+        { property: 'og:image', content: '/head.png' },
       ],
-      link: [
-        {
-          rel: "icon",
-          href: "/head.png",
-        },
-        {
-          href: "https://cdnjs.cloudflare.com/ajax/libs/flowbite/1.8.1/flowbite.min.css",
-          rel: "stylesheet"
-        }
-      ],
+      link: [{ rel: 'icon', href: '/head.png' }],
       script: [
         {
-          src: "https://cdnjs.cloudflare.com/ajax/libs/flowbite/1.8.1/flowbite.min.js",
+          // 在畫面出現前套用深色模式，避免閃白
+          innerHTML: `(function(){try{var d=localStorage.getItem('dark_mode');if(d==='true'||(d===null&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(e){}})()`,
+          tagPosition: 'head',
         },
-        {
-          src: "https://cdn.jsdelivr.net/npm/marked@3.0.6/marked.min.js",
-        },
-        {
-          src: "https://kit.fontawesome.com/168d3a888b.js",
-          crossorigin: "anonymous"
-        },
-      ]
-    }
-  }
+      ],
+    },
+  },
 })

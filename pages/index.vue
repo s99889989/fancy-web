@@ -1,18 +1,33 @@
 <script setup lang="ts">
-// import { Dropdown } from "flowbite-react";
+import { contact, findProduct, kinds, products } from '~/utils/docs'
+
+const { t } = useLang()
+const unreal = findProduct('unreal_core')
+useHead({ title: 'FancyWeb' })
+useSeoMeta({ description: () => t(['Documentation for the UnrealCore and Fancy Minecraft plugins and mods.', 'UnrealCore 與 Fancy 系列 Minecraft 插件、模組的說明文件。', 'UnrealCore 与 Fancy 系列 Minecraft 插件、模组的说明文档。']) })
 </script>
 
 <template>
+  <main class="home">
+    <section class="hero">
+      <img src="/head.png" alt="" width="72" height="72">
+      <h1>FancyWeb</h1>
+      <p>{{ t(['Documentation for the UnrealCore and Fancy Minecraft plugins and mods.', 'UnrealCore 與 Fancy 系列 Minecraft 插件、模組的說明文件。', 'UnrealCore 与 Fancy 系列 Minecraft 插件、模组的说明文档。']) }}</p>
+      <div class="hero-actions">
+        <NuxtLink class="btn btn-primary" :to="unreal.path">{{ t(['Start with UnrealCore', '從 UnrealCore 開始', '从 UnrealCore 开始']) }}</NuxtLink>
+        <a class="btn" :href="contact.discord" target="_blank" rel="noopener">Discord</a>
+        <a class="btn" :href="contact.qq" target="_blank" rel="noopener">QQ</a>
+      </div>
+    </section>
 
-
-  <div id="main" class="dark:bg-dark flex h-screen w-full flex-col items-center justify-center bg-white">
-    <h1 class="text-6xl dark:text-white font-semibold text-sky-400">2023</h1>
-    <p class="mt-4 text-9xl dark:text-white font-bold text-gray-600">FancyWeb</p>
-  </div>
-
-
+    <section v-for="kind in kinds" :key="kind.id" class="home-section">
+      <h2>{{ t(kind.label) }}</h2>
+      <p>{{ t(kind.note) }}</p>
+      <ul class="cards">
+        <li v-for="p in products.filter(p => p.kind === kind.id)" :key="p.id">
+          <NuxtLink :to="p.path"><h3>{{ p.name }}</h3><p>{{ t(p.summary) }}</p></NuxtLink>
+        </li>
+      </ul>
+    </section>
+  </main>
 </template>
-
-<style scoped>
-
-</style>

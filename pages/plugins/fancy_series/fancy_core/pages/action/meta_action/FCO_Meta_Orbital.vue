@@ -311,8 +311,7 @@
 
   <p class="text-3xl text-red-500 pt-10">範例Examples</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Magician_SoulStrike:
+    <code class="dark:text-white">Magician_SoulStrike:
   Action:
   - Orbital[onStart=Magician_SoulStrike-Start;onTime=Magician_SoulStrike-Time;onEndHit=Magician_SoulStrike-EndHit;onEnd=Magician_SoulStrike-End;Angle=80;Hight=1;AngleSign=true;period=1;duration=60;speed=20;StartLocAdd=0|3|0;EndLocAdd=0|2|0;hitRange=3]
 Magician_SoulStrike-Start:

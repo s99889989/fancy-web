@@ -9,7 +9,7 @@
   <p class="text-2xl dark:text-white">此屬性只用來統計使用，沒有實際功能。</p>
   <p class="text-2xl dark:text-white">This attribute is only used for statistics and has no actual function.</p>
 
-  <img class="w-100" src="/plugins/custom_display/class/custom_display_class_3.png" alt="">
+  <img loading="lazy" class="w-100" src="/plugins/custom_display/class/custom_display_class_3.png" alt="">
 
   <p class="text-3xl text-red-500 mt-10">設定Config</p>
   <div class="relative overflow-x-auto shadow-md sm:rounded-lg">
@@ -66,8 +66,7 @@
 
   <p class="text-3xl text-red-500 mt-10">範例Examples</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-#必須跟文件名稱相同。
+    <code class="dark:text-white">#必須跟文件名稱相同。
 #Must be the same as the file name.
 Point_Novice:
 #Name

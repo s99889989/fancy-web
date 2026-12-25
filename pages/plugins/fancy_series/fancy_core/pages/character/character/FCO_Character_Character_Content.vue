@@ -19,8 +19,7 @@
 
 
   <pre class="max-w-lg bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-target_name:#名稱自行命名，不要重複就好。
+    <code class="dark:text-white">target_name:#名稱自行命名，不要重複就好。
   message:
   - content[%player_name%] @=target
 
@@ -36,8 +35,7 @@ self_name:#Name the name yourself, don’t repeat it.
   <p class="text-lg dark:text-white">There is no need to specify the object because it is specified in the placeholder.If you want to put information on both sides, you can only use built-in placeholders.</p>
 
   <pre class="max-w-lg bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-self_target_name:
+    <code class="dark:text-white">self_target_name:
   message:
   - content[&lt;cd_self_name&gt;&lt;cd_target_name&gt;]</code>
   </pre>
@@ -48,8 +46,7 @@ self_target_name:
   <p class="text-lg dark:text-white">You can use custom placeholders to convert multiple times.</p>
 
   <pre class="max-w-lg bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-self_target_name_cc:
+    <code class="dark:text-white">self_target_name_cc:
   message:
   - content[&amp;self_target_name&amp;&amp;self_target_name&amp;]</code>
   </pre>

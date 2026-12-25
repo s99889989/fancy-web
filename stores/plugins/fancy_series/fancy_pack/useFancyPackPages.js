@@ -1,16 +1,3 @@
-import { defineStore } from 'pinia'
+import { useDocPages } from '~/composables/useDocPages'
 
-export const useFancyPackPages = defineStore('useFancyPackPages', () => {
-    const pageName = ref('FPA_Commands')
-
-    const setPage = (data) => {
-        pageName.value = data;
-        localStorage.setItem("useFancyPackPages", data);
-    }
-
-    onMounted(() => {
-        pageName.value = localStorage.getItem("useFancyPackPages");
-    })
-
-    return { pageName, setPage }
-})
+export const useFancyPackPages = useDocPages

@@ -7,12 +7,11 @@
 
   <p class="text-2xl dark:text-white">檔案範例</p>
 
-  <img class="w-100" src="/plugins/unreal_core/api/hud/hud-1.png" alt="">
+  <img loading="lazy" class="w-100" src="/plugins/unreal_core/api/hud/hud-1.png" alt="">
 
   <p class="text-2xl dark:text-white">新增HUD至給全部在線玩家。</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-package com.daxton.testplugin;
+    <code class="dark:text-white">package com.daxton.testplugin;
 
 import com.daxton.unrealcore.hud.hud_interface.HUDData;
 import com.daxton.unrealcore.io.HUDUtil;

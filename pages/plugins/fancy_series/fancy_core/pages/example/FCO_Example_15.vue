@@ -8,16 +8,14 @@
 
   <p class="text-2xl dark:text-white">Action:</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-ChatDiscord:
+    <code class="dark:text-white">ChatDiscord:
   Action:
   - 'DCMessage[m=:speech_balloon: &dc_self_name&: &dc_chat_message&;c=123456789123456]'</code>
   </pre>
 
   <p class="text-2xl dark:text-white">Character:</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-dc_self_name:
+    <code class="dark:text-white">dc_self_name:
   message:
   - content[&lt;fc_self_base_name>]
 

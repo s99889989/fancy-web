@@ -152,8 +152,7 @@ const language_computed = computed(()=>{
 
   <p class="text-3xl text-red-500 mt-5">{{ languageControl.data.attributes.example}}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-   <code class="dark:text-white">
-    {entity_x_01986ee6-ca3c-3b64-bdcd-02039da5963f}
+   <code class="dark:text-white">    {entity_x_01986ee6-ca3c-3b64-bdcd-02039da5963f}
     {entity_name_01986ee6-ca3c-3b64-bdcd-02039da5963f}
 </code>
   </pre>

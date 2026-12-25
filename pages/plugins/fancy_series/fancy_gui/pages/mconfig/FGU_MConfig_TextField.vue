@@ -80,8 +80,7 @@
   <hr class="h-px my-8 bg-gray-200 border-0 dark:bg-gray-700">
 
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-TextFieldExample:
+    <code class="dark:text-white">TextFieldExample:
   Type: TextField
   Image: 'https://i.imgur.com/wh32c81.png'
   Width: 100

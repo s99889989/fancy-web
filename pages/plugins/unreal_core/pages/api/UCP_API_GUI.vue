@@ -7,13 +7,12 @@
 
   <p class="text-2xl dark:text-white">檔案範例</p>
 
-  <img class="w-100" src="/plugins/unreal_core/api/gui/gui-1.png" alt="">
+  <img loading="lazy" class="w-100" src="/plugins/unreal_core/api/gui/gui-1.png" alt="">
 
   <p class="text-2xl dark:text-white">讓指定玩家打開GUI。</p>
 
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-package com.daxton.testplugin;
+    <code class="dark:text-white">package com.daxton.testplugin;
 
 import com.daxton.unrealcore.gui.MainGUIData;
 import com.daxton.unrealcore.io.GUIUtil;

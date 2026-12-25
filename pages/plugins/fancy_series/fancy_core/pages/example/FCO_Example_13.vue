@@ -8,8 +8,7 @@
 
   <p class="text-2xl dark:text-white">Action:</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-BoosBarDisplayShow:
+    <code class="dark:text-white">BoosBarDisplayShow:
   Action:
   - Loop[onStart=BoosBarDisplayShow-Start;onTime=BoosBarDisplayShow-Time;period=20;duration=0]
 BoosBarDisplayShow-Start:
@@ -22,8 +21,7 @@ BoosBarDisplayShow-Time:
 
   <p class="text-2xl dark:text-white">Character:</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-self_name_bossbar:
+    <code class="dark:text-white">self_name_bossbar:
   message:
   - content[&lt;fc_self_base_name>]
 

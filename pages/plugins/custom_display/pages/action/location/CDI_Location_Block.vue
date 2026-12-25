@@ -96,8 +96,7 @@
 
   <p class="text-3xl text-red-500 pt-10">範例Examples</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-DoorOpen3:
+    <code class="dark:text-white">DoorOpen3:
   Action:
   - block[IMG=stone5;IMGRotAngle=self|false|false|0|0|0] @LocWorld{WorldName=self;LA=-6|67|-167}
   - Delay[t=2]

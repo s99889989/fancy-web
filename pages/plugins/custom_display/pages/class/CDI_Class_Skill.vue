@@ -131,8 +131,7 @@
   <p class="text-3xl text-red-500 mt-10">範例Examples</p>
 
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Skills:
+    <code class="dark:text-white">Skills:
   Archer_DoubleStrafing:
     Base: 0
     Material: 'COAL'

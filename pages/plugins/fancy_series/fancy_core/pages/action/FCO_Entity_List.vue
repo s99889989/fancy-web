@@ -24,7 +24,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </thead>
       <tbody>
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Entity_Attribute')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Entity_Attribute')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Entity_Attribute')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Attribute</p>
 
         </th>
@@ -35,7 +35,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Entity_CustomValue')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Entity_CustomValue')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Entity_CustomValue')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">CustomValue</p>
 
         </th>
@@ -46,7 +46,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Entity_Damage')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Entity_Damage')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Entity_Damage')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Damage</p>
 
         </th>
@@ -57,7 +57,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Entity_DCMessage')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Entity_DCMessage')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Entity_DCMessage')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">DCMessage</p>
 
         </th>
@@ -68,7 +68,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Entity_Glow')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Entity_Glow')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Entity_Glow')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Glow</p>
 
         </th>
@@ -79,7 +79,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Entity_Heal')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Entity_Heal')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Entity_Heal')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Heal</p>
 
         </th>
@@ -90,7 +90,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Entity_Invisible')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Entity_Invisible')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Entity_Invisible')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Invisible</p>
 
         </th>
@@ -101,7 +101,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Entity_LoggerInfo')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Entity_LoggerInfo')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Entity_LoggerInfo')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">LoggerInfo</p>
 
         </th>
@@ -112,7 +112,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Entity_Message')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Entity_Message')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Entity_Message')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Message</p>
 
         </th>
@@ -123,7 +123,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Entity_Move')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Entity_Move')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Entity_Move')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Move</p>
 
         </th>
@@ -134,7 +134,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Entity_MythicSkill')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Entity_MythicSkill')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Entity_MythicSkill')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">MythicSkill</p>
 
         </th>
@@ -145,7 +145,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Entity_Name')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Entity_Name')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Entity_Name')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Name</p>
 
         </th>
@@ -156,7 +156,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Entity_PotionEffect')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Entity_PotionEffect')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Entity_PotionEffect')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">PotionEffect</p>
 
         </th>
@@ -167,7 +167,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Entity_Teleport')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Entity_Teleport')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Entity_Teleport')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Teleport</p>
 
         </th>
@@ -178,7 +178,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Entity_Threat')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Entity_Threat')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Entity_Threat')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Threat</p>
 
         </th>

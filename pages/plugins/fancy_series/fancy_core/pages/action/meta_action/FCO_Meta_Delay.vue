@@ -61,8 +61,7 @@
 
   <p class="text-3xl text-red-500 pt-10">範例Examples</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-EmojiHelpHD:
+    <code class="dark:text-white">EmojiHelpHD:
   Action:
   - Condition[Contains=&self_cast_command_help&=!help]
   - Hologram[Function=create;m=䂞;x=0;y=&hd_emoji_height&;z=0] @=self

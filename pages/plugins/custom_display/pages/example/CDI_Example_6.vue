@@ -9,15 +9,13 @@
 
   <p class="text-3xl text-red-500 mt-10">Action:</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Action:
+    <code class="dark:text-white">Action:
 - Action[a=NameDisplayMonster;mark=&nd_self_name&&nd_target_uuid&amp;NameDisplayMonster;nt=true] ~onAttack @Target{Filters=Monster}
 
 - Action[a=NameDisplayAnimal;mark=&nd_self_name&&nd_target_uuid&amp;NameDisplayAnimal;nt=true] ~onAttack @Target{Filters=Animal}</code>
   </pre>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-NameDisplayMonster:
+    <code class="dark:text-white">NameDisplayMonster:
   Action:
   - Loop[onStart=NameDisplayMonster-Start;onTime=NameDisplayMonster-Time;onEnd=NameDisplayMonster-End;period=20;duration=300]
 NameDisplayMonster-Start:
@@ -46,8 +44,7 @@ NameDisplayAnimal-End:
 
   <p class="text-3xl text-red-500 mt-10">Character:</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-#用自己的名子作為任務標記。
+    <code class="dark:text-white">#用自己的名子作為任務標記。
 #Use your name as the task tag.
 nd_self_name:
   message:

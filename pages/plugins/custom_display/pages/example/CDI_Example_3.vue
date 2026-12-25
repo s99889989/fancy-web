@@ -9,13 +9,11 @@
 
   <p class="text-3xl text-red-500 mt-10">Action:</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Action:
+    <code class="dark:text-white">Action:
 - Action[a=BoosBarDisplay;mark=&bsb_self_name&BoosBarDisplay] ~onAttack</code>
   </pre>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-BoosBarDisplay:
+    <code class="dark:text-white">BoosBarDisplay:
   Action:
   - Loop[onStart=BoosBarDisplay-Start;onTime=BoosBarDisplay-Time;onEnd=BoosBarDisplay-End;period=10;duration=200]
 
@@ -36,8 +34,7 @@ BoosBarDisplay-End:
 
   <p class="text-3xl text-red-500 mt-10">Character:</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-#用自己的名子作為任務標記。
+    <code class="dark:text-white">#用自己的名子作為任務標記。
 #Use your name as the task tag.
 bsb_self_name:
   message:

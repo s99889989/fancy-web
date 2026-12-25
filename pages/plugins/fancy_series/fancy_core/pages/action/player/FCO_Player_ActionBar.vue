@@ -9,7 +9,7 @@
   <hr class="h-px my-8 bg-gray-200 border-0 dark:bg-gray-700">
   <p class="text-2xl dark:text-white">在物品欄上方顯示內容.</p>
   <p class="text-2xl dark:text-white">Display content above the inventory.</p>
-  <img class="w-100" src="/plugins/custom_display/action/player/actionBar.png" alt="">
+  <img loading="lazy" class="w-100" src="/plugins/custom_display/action/player/actionBar.png" alt="">
 
   <p class="text-3xl text-red-500 pt-10">屬性Attributes</p>
   <div class="relative overflow-x-auto shadow-md sm:rounded-lg">
@@ -78,8 +78,7 @@
 
   <p class="text-3xl text-red-500 pt-10">範例Examples</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-ActionBarDisplay:
+    <code class="dark:text-white">ActionBarDisplay:
   Action:
   - Loop[onTime=ActionBarDisplay-Time;period=40;duration=0]
 ActionBarDisplay-Time:

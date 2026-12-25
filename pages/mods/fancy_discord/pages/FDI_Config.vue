@@ -16,7 +16,7 @@
   <p class="text-2xl dark:text-white">tps_lower_than - If the value is lower than this value, an alert will be sent.</p>
 
   <div class="flex justify-center">
-    <img class="w-100" src="/mods/fancy_discord/fancydiscord_config.png" alt="">
+    <img loading="lazy" class="w-100" src="/mods/fancy_discord/fancydiscord_config.png" alt="">
   </div>
 
 </template>

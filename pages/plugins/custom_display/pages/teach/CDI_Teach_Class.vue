@@ -9,7 +9,7 @@
 
   <p class="text-2xl dark:text-white mt-5">職業的設定檔案在資料夾Class/Main裡面。</p>
   <p class="text-2xl dark:text-white">The configuration file of the profession is in the folder Class/Main.</p>
-  <img class="w-100" src="/plugins/custom_display/teach/custom_display_teach_1.png" alt="">
+  <img loading="lazy" class="w-100" src="/plugins/custom_display/teach/custom_display_teach_1.png" alt="">
 
   <p class="text-2xl dark:text-white mt-5">第一行的名稱必須和文件名稱相同。</p>
   <p class="text-2xl dark:text-white">Class_Name為Class的顯示名稱。</p>

@@ -9,8 +9,7 @@
 
   <p class="text-3xl text-red-500 mt-10">Action:</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Action:
+    <code class="dark:text-white">Action:
 - Action[a=DamagedDisplayUp] ~onDamaged
 - Action[a=DamagedMissDisplayUp] ~onDamagedMiss</code>
   </pre>
@@ -18,8 +17,7 @@ Action:
   <p class="text-2xl dark:text-white">被攻擊時。</p>
   <p class="text-2xl dark:text-white">When being Damaged.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-DamagedDisplayUp:
+    <code class="dark:text-white">DamagedDisplayUp:
   Action:
   - Loop[onStart=DamagedDisplayUp-Start;onTime=DamagedDisplayUp-Time;onEnd=DamagedDisplayUp-End;period=3;duration=20]
 DamagedDisplayUp-Start:
@@ -36,8 +34,7 @@ DamagedDisplayUp-End:
   <p class="text-2xl dark:text-white">被攻擊失敗時。</p>
   <p class="text-2xl dark:text-white">When the Damaged fails.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-DamagedMissDisplayUp:
+    <code class="dark:text-white">DamagedMissDisplayUp:
   Action:
   - Loop[onStart=DamagedMissDisplayUp-Start;onTime=DamagedMissDisplayUp-Time;onEnd=DamagedMissDisplayUp-End;period=3;duration=20]
 DamagedMissDisplayUp-Start:
@@ -53,8 +50,7 @@ DamagedMissDisplayUp-End:
 
   <p class="text-3xl text-red-500 mt-10">Character:</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-damaged_number_height:
+    <code class="dark:text-white">damaged_number_height:
   message:
   - content[&lt;cd_self_base_height>+1]
   - math[function=arithmetic]

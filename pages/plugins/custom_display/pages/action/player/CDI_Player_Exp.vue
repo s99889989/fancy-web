@@ -78,8 +78,7 @@
   <p class="text-2xl dark:text-white">增加原生經驗值。</p>
   <p class="text-2xl dark:text-white">Increase the original experience value.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Exp1:
+    <code class="dark:text-white">Exp1:
   Action:
   - Exp[a=100]</code>
   </pre>
@@ -88,8 +87,7 @@ Exp1:
   <p class="text-2xl dark:text-white">Increase the level of experience value named base.</p>
 
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Exp2:
+    <code class="dark:text-white">Exp2:
   Action:
   - Exp[type=base;a=100]</code>
   </pre>

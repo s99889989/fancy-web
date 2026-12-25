@@ -25,7 +25,7 @@ const fancyCoreSidebar = useFancyCorePages();
       <tbody>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Classes_AttributePoint')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Classes_AttributePoint')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Classes_AttributePoint')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">AttributePoint</p>
 
         </th>
@@ -36,7 +36,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Classes_CustomPoint')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Classes_CustomPoint')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Classes_CustomPoint')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">CustomPoint</p>
 
         </th>
@@ -47,7 +47,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Classes_SetSkillLevel')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Classes_SetSkillLevel')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Classes_SetSkillLevel')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">SetSkillLevel</p>
 
         </th>

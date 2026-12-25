@@ -112,8 +112,7 @@
   <p class="text-2xl dark:text-white">使用ModelEngine的範例模型作為範例。</p>
   <p class="text-2xl dark:text-white">Use ModelEngine's example model as an example.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-ModelDemo:
+    <code class="dark:text-white">ModelDemo:
   Action:
   - Model[mid=kindletronjr] @LocTarget{LA=0|&attack_number_height&|0}
   - Delay[Ticks=20]

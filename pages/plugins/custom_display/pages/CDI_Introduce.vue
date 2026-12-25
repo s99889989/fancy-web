@@ -1,27 +1,21 @@
 <script setup lang="ts">
-
+import { products } from '~/utils/docs'
+const { t } = useLang()
+const series = products.filter(p => p.kind === 'series')
 </script>
 
 <template>
-  <p class="text-2xl text-orange-300 mt-5">CustomDisplay is not updated on the workmanship, and will be mainly repaired.</p>
-  <p class="text-2xl text-orange-300">The CustomDisplay function will be split into Fancy series plugins. Those who are interested can follow my plugin list.</p>
-  <p class="text-2xl dark:text-white mt-5">Required Plugins：HolographicDisplays、PlaceholderAPI、ProtocolLib</p>
-  <p class="text-2xl text-red-500 mt-5">As long as there is no problem with the current version, it is not necessary to update to the latest version.</p>
-  <p class="text-2xl text-red-500">The example uses the Player extension of PlaceholderAPI, so the Player extension must be installed to display normally.</p>
+  <h1>CustomDisplay</h1>
+  <p class="callout">{{ t(['CustomDisplay no longer gets new features, only repairs. Its functions are being split into the Fancy series.', 'CustomDisplay 不再新增功能，只做修復。功能會拆分到 Fancy 系列插件。', 'CustomDisplay 不再新增功能，只做修复。功能会拆分到 Fancy 系列插件。']) }}</p>
 
-  <div class="grid grid-cols-1 lg:grid-cols-2">
-    <div class="m-10">
-      <img class="w-100" src="/plugins/custom_display/idtroduce/custom_display_1.png" alt="">
-    </div>
-    <div class="m-10">
-      <img class="w-100" src="/plugins/custom_display/idtroduce/custom_display_2.png" alt="">
-    </div>
+  <img src="/plugins/custom_display/idtroduce/custom_display_1.png" alt="CustomDisplay">
+  <img src="/plugins/custom_display/idtroduce/custom_display_2.png" alt="CustomDisplay">
 
+  <h2>{{ t(['Required plugins', '前置插件', '前置插件']) }}</h2>
+  <ul><li>HolographicDisplays</li><li>PlaceholderAPI</li><li>ProtocolLib</li></ul>
+  <p>{{ t(['The examples use the Player expansion of PlaceholderAPI. Install it, or they will not display correctly.', '範例使用了 PlaceholderAPI 的 Player 擴充，必須安裝才能正常顯示。', '示例使用了 PlaceholderAPI 的 Player 扩展，必须安装才能正常显示。']) }}</p>
+  <p>{{ t(['If your current version works, you do not need to update.', '目前的版本沒有問題的話，不一定要更新到最新版。', '目前的版本没有问题的话，不一定要更新到最新版。']) }}</p>
 
-  </div>
-
+  <h2>{{ t(['Fancy series', 'Fancy 系列', 'Fancy 系列']) }}</h2>
+  <ul><li v-for="p in series" :key="p.id"><NuxtLink :to="p.path">{{ p.name }}</NuxtLink>：{{ t(p.summary) }}</li></ul>
 </template>
-
-<style scoped>
-
-</style>

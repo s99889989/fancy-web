@@ -11,8 +11,7 @@
   <p class="text-2xl dark:text-white">因為只需要顯示一個，所以必須用mark標記，不然會出現好幾個。</p>
   <p class="text-2xl dark:text-white">Because only one needs to be displayed, it must be marked with a mark, otherwise several will appear.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Action:
+    <code class="dark:text-white">Action:
 
 - Action[a=EntityTopDisplayMonster;mark=&hd_target_uuid&amp;EntityTopDisplayMonster;nt=true] ~onAttack @Target{Filters=Monster}
 
@@ -26,8 +25,7 @@ Action:
   <p class="text-2xl dark:text-white">目標為怪物列表內的生物。</p>
   <p class="text-2xl dark:text-white">The target is the creature in the monster list.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-EntityTopDisplayMonster:
+    <code class="dark:text-white">EntityTopDisplayMonster:
   Action:
   - Loop[onStart=EntityTopDisplayMonster-Start;onTime=EntityTopDisplayMonster-Time;onEnd=EntityTopDisplayMonster-End;period=10;duration=200]
 
@@ -51,8 +49,7 @@ EntityTopDisplayMonster-End:
   <p class="text-2xl dark:text-white">目標為動物列表內的生物。</p>
   <p class="text-2xl dark:text-white">The target is the creature in the animal list.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-EntityTopDisplayAnimal:
+    <code class="dark:text-white">EntityTopDisplayAnimal:
   Action:
   - Loop[onStart=EntityTopDisplayAnimal-Start;onTime=EntityTopDisplayAnimal-Time;onEnd=EntityTopDisplayAnimal-End;period=10;duration=200]
 
@@ -76,8 +73,7 @@ EntityTopDisplayAnimal-End:
   <p class="text-2xl dark:text-white">目標為為玩家列表內的生物。</p>
   <p class="text-2xl dark:text-white">The target is the creature in the player list.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-EntityTopDisplayPlayer:
+    <code class="dark:text-white">EntityTopDisplayPlayer:
   Action:
   - Loop[onStart=EntityTopDisplayPlayer-Start;onTime=EntityTopDisplayPlayer-Time;onEnd=EntityTopDisplayPlayer-End;period=20;duration=200]
 
@@ -102,8 +98,7 @@ EntityTopDisplayPlayer-End:
 
   <p class="text-3xl text-red-500 mt-10">Character:</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-#目標的UUID
+    <code class="dark:text-white">#目標的UUID
 #UUID of the target
 hd_target_uuid:
   message:

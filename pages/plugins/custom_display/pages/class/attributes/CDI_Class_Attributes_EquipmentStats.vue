@@ -80,8 +80,7 @@
   <p class="text-3xl text-red-500 mt-10">範例Examples</p>
 
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-#Must be the same as the file name.
+    <code class="dark:text-white">#Must be the same as the file name.
 Stats_Equipment:
 #If equipped with'§7 Attack attribute : Fire%'.
   #Value is read: The value on the right is preset to blank and %, so the value becomes'fire'.
@@ -95,8 +94,7 @@ Stats_Equipment:
   </pre>
 
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-#必須跟文件名稱相同。
+    <code class="dark:text-white">#必須跟文件名稱相同。
 Stats_Equipment:
   #如果裝備有 '§7攻擊屬性 : 火%'。
   #值為讀取 : 右邊的值，預設去空白和%，所以值就變成'火'。
@@ -113,8 +111,7 @@ Stats_Equipment:
   <p class="text-2xl dark:text-white">Example of getting the value.</p>
 
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-#名稱看個人，但不要重複(比對是整個Character資料夾內的文件)
+    <code class="dark:text-white">#名稱看個人，但不要重複(比對是整個Character資料夾內的文件)
 #重複就會以最後讀取到的為主。
 #The name depends on the individual, but don’t repeat it (the comparison is the file in the entire Character folder)
 #Repeat will be based on the last read.
@@ -129,7 +126,7 @@ self_LLLLUUUUUKKKKK:
   - CCharacter[&lt;cd_eqm_stats_Eq_Luk>]</code>
   </pre>
 
-  <img class="w-100" src="/plugins/custom_display/class/custom_display_class_5.png" alt="">
+  <img loading="lazy" class="w-100" src="/plugins/custom_display/class/custom_display_class_5.png" alt="">
 </template>
 
 <style scoped>

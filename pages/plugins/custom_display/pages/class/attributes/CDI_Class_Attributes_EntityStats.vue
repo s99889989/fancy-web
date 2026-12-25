@@ -6,7 +6,7 @@
   <p class="text-4xl dark:text-white">EntityStats</p>
 
   <p class="text-3xl text-red-500 mt-5">實體狀態EntityStats</p>
-  <img class="w-100" src="/plugins/custom_display/class/custom_display_class_4.png" alt="">
+  <img loading="lazy" class="w-100" src="/plugins/custom_display/class/custom_display_class_4.png" alt="">
 
 
   <p class="text-3xl text-red-500 mt-10">設定Config</p>
@@ -91,8 +91,7 @@
 
   <p class="text-3xl text-red-500 mt-10">範例Examples</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-#必須跟文件名稱相同。
+    <code class="dark:text-white">#必須跟文件名稱相同。
 #Must be the same as the file name.
 Stats_Default:
 #此設定為增加原版的血量。

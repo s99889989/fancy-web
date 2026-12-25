@@ -16,8 +16,7 @@
   <p class="text-2xl dark:text-white">Put the PlaceholderAPI content.</p>
   <p class="text-2xl dark:text-white">Because PlaceholderAPI itself cannot specify an object, you must specify the target. If you don't specify an object, you represent yourself.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-target_name:#名稱自行命名，不要重複就好。
+    <code class="dark:text-white">target_name:#名稱自行命名，不要重複就好。
   message:
   - content[%player_name%] @=target
 
@@ -33,8 +32,7 @@ self_name:#Name the name yourself, don’t repeat it.
   <p class="text-2xl dark:text-white">There is no need to specify the object because it is specified in the placeholder.</p>
   <p class="text-2xl dark:text-white">If you want to put information on both sides, you can only use built-in placeholders.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-self_target_name:
+    <code class="dark:text-white">self_target_name:
   message:
   - content[&lt;cd_self_name>&lt;cd_target_name>]</code>
   </pre>
@@ -44,8 +42,7 @@ self_target_name:
   <p class="text-2xl dark:text-white">Put the converted content.</p>
   <p class="text-2xl dark:text-white">You can use custom placeholders to convert multiple times.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-self_target_name_cc:
+    <code class="dark:text-white">self_target_name_cc:
   message:
   - content[&self_target_name&&self_target_name&]</code>
   </pre>

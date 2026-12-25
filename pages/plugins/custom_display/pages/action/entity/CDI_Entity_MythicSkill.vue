@@ -62,8 +62,7 @@
 
   <p class="text-3xl text-red-500 pt-10">範例Examples</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-MythicSkillHomer:
+    <code class="dark:text-white">MythicSkillHomer:
   Action:
   - MythicSkill[s=Homer] @Target{D=5}</code>
   </pre>
@@ -71,8 +70,7 @@ MythicSkillHomer:
   <p class="text-2xl dark:text-white pt-5">這邊是MythicMobs的技能。</p>
   <p class="text-2xl dark:text-white">Here are the skills of MythicMobs.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Homer:
+    <code class="dark:text-white">Homer:
   Skills:
   - missile{hnp=true;ot=Homer_TICK;oh=Homer_HIT;v=4;i=1;hR=1;vR=1;in=0.75}
 Homer_TICK:

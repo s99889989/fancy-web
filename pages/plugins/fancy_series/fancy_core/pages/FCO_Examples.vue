@@ -32,7 +32,7 @@ const fancyCoreSidebar = useFancyCorePages();
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
         <th scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
-          <p class="text-base" @click="fancyCoreSidebar.setPage('FC_Example_1')">1</p>
+          <p class="text-base" @click="fancyCoreSidebar.setPage('FCO_Example_1')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Example_1')" data-doc-link role="link" tabindex="0">1</p>
         </th>
 
         <td class="px-6 py-4">
@@ -43,7 +43,7 @@ const fancyCoreSidebar = useFancyCorePages();
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
         <th scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
-          <p class="text-base" @click="fancyCoreSidebar.setPage('FC_Example_2')">2</p>
+          <p class="text-base" @click="fancyCoreSidebar.setPage('FCO_Example_2')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Example_2')" data-doc-link role="link" tabindex="0">2</p>
         </th>
 
         <td class="px-6 py-4">
@@ -54,7 +54,7 @@ const fancyCoreSidebar = useFancyCorePages();
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
         <th scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
-          <p class="text-base" @click="fancyCoreSidebar.setPage('FC_Example_3')">3</p>
+          <p class="text-base" @click="fancyCoreSidebar.setPage('FCO_Example_3')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Example_3')" data-doc-link role="link" tabindex="0">3</p>
         </th>
 
         <td class="px-6 py-4">
@@ -65,7 +65,7 @@ const fancyCoreSidebar = useFancyCorePages();
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
         <th scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
-          <p class="text-base" @click="fancyCoreSidebar.setPage('FC_Example_4')">4</p>
+          <p class="text-base" @click="fancyCoreSidebar.setPage('FCO_Example_4')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Example_4')" data-doc-link role="link" tabindex="0">4</p>
         </th>
 
         <td class="px-6 py-4">
@@ -76,7 +76,7 @@ const fancyCoreSidebar = useFancyCorePages();
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
         <th scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
-          <p class="text-base" @click="fancyCoreSidebar.setPage('FC_Example_5')">5</p>
+          <p class="text-base" @click="fancyCoreSidebar.setPage('FCO_Example_5')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Example_5')" data-doc-link role="link" tabindex="0">5</p>
         </th>
 
         <td class="px-6 py-4">
@@ -87,7 +87,7 @@ const fancyCoreSidebar = useFancyCorePages();
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
         <th scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
-          <p class="text-base" @click="fancyCoreSidebar.setPage('FC_Example_6')">6</p>
+          <p class="text-base" @click="fancyCoreSidebar.setPage('FCO_Example_6')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Example_6')" data-doc-link role="link" tabindex="0">6</p>
         </th>
 
         <td class="px-6 py-4">
@@ -98,7 +98,7 @@ const fancyCoreSidebar = useFancyCorePages();
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
         <th scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
-          <p class="text-base" @click="fancyCoreSidebar.setPage('FC_Example_7')">7</p>
+          <p class="text-base" @click="fancyCoreSidebar.setPage('FCO_Example_7')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Example_7')" data-doc-link role="link" tabindex="0">7</p>
         </th>
 
         <td class="px-6 py-4">
@@ -109,7 +109,7 @@ const fancyCoreSidebar = useFancyCorePages();
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
         <th scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
-          <p class="text-base" @click="fancyCoreSidebar.setPage('FC_Example_8')">8</p>
+          <p class="text-base" @click="fancyCoreSidebar.setPage('FCO_Example_8')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Example_8')" data-doc-link role="link" tabindex="0">8</p>
         </th>
 
         <td class="px-6 py-4">
@@ -120,7 +120,7 @@ const fancyCoreSidebar = useFancyCorePages();
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
         <th scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
-          <p class="text-base" @click="fancyCoreSidebar.setPage('FC_Example_9')">9</p>
+          <p class="text-base" @click="fancyCoreSidebar.setPage('FCO_Example_9')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Example_9')" data-doc-link role="link" tabindex="0">9</p>
         </th>
 
         <td class="px-6 py-4">
@@ -131,7 +131,7 @@ const fancyCoreSidebar = useFancyCorePages();
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
         <th scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
-          <p class="text-base" @click="fancyCoreSidebar.setPage('FC_Example_10')">10</p>
+          <p class="text-base" @click="fancyCoreSidebar.setPage('FCO_Example_10')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Example_10')" data-doc-link role="link" tabindex="0">10</p>
         </th>
 
         <td class="px-6 py-4">
@@ -142,7 +142,7 @@ const fancyCoreSidebar = useFancyCorePages();
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
         <th scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
-          <p class="text-base" @click="fancyCoreSidebar.setPage('FC_Example_11')">11</p>
+          <p class="text-base" @click="fancyCoreSidebar.setPage('FCO_Example_11')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Example_11')" data-doc-link role="link" tabindex="0">11</p>
         </th>
 
         <td class="px-6 py-4">
@@ -153,7 +153,7 @@ const fancyCoreSidebar = useFancyCorePages();
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
         <th scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
-          <p class="text-base" @click="fancyCoreSidebar.setPage('FC_Example_12')">12</p>
+          <p class="text-base" @click="fancyCoreSidebar.setPage('FCO_Example_12')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Example_12')" data-doc-link role="link" tabindex="0">12</p>
         </th>
 
         <td class="px-6 py-4">
@@ -164,7 +164,7 @@ const fancyCoreSidebar = useFancyCorePages();
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
         <th scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
-          <p class="text-base" @click="fancyCoreSidebar.setPage('FC_Example_13')">13</p>
+          <p class="text-base" @click="fancyCoreSidebar.setPage('FCO_Example_13')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Example_13')" data-doc-link role="link" tabindex="0">13</p>
         </th>
 
         <td class="px-6 py-4">
@@ -175,7 +175,7 @@ const fancyCoreSidebar = useFancyCorePages();
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
         <th scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
-          <p class="text-base" @click="fancyCoreSidebar.setPage('FC_Example_14')">14</p>
+          <p class="text-base" @click="fancyCoreSidebar.setPage('FCO_Example_14')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Example_14')" data-doc-link role="link" tabindex="0">14</p>
         </th>
 
         <td class="px-6 py-4">
@@ -186,7 +186,7 @@ const fancyCoreSidebar = useFancyCorePages();
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
         <th scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
-          <p class="text-base" @click="fancyCoreSidebar.setPage('FC_Example_15')">15</p>
+          <p class="text-base" @click="fancyCoreSidebar.setPage('FCO_Example_15')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Example_15')" data-doc-link role="link" tabindex="0">15</p>
         </th>
 
         <td class="px-6 py-4">

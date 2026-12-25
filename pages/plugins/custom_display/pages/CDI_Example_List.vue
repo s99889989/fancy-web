@@ -28,7 +28,7 @@ const customDisplayPages = useCustomDisplayPages();
       <tbody>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="customDisplayPages.setPage('CDI_Example_1')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="customDisplayPages.setPage('CDI_Example_1')" @keydown.enter="customDisplayPages.setPage('CDI_Example_1')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base dark:text-white">1</p>
         </th>
         <td class="px-6 py-4">
@@ -38,7 +38,7 @@ const customDisplayPages = useCustomDisplayPages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="customDisplayPages.setPage('CDI_Example_2')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="customDisplayPages.setPage('CDI_Example_2')" @keydown.enter="customDisplayPages.setPage('CDI_Example_2')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base dark:text-white">2</p>
         </th>
         <td class="px-6 py-4">
@@ -48,7 +48,7 @@ const customDisplayPages = useCustomDisplayPages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="customDisplayPages.setPage('CDI_Example_3')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="customDisplayPages.setPage('CDI_Example_3')" @keydown.enter="customDisplayPages.setPage('CDI_Example_3')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base dark:text-white">3</p>
         </th>
         <td class="px-6 py-4">
@@ -58,7 +58,7 @@ const customDisplayPages = useCustomDisplayPages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="customDisplayPages.setPage('CDI_Example_4')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="customDisplayPages.setPage('CDI_Example_4')" @keydown.enter="customDisplayPages.setPage('CDI_Example_4')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base dark:text-white">4</p>
         </th>
         <td class="px-6 py-4">
@@ -68,7 +68,7 @@ const customDisplayPages = useCustomDisplayPages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="customDisplayPages.setPage('CDI_Example_5')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="customDisplayPages.setPage('CDI_Example_5')" @keydown.enter="customDisplayPages.setPage('CDI_Example_5')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base dark:text-white">5</p>
         </th>
         <td class="px-6 py-4">
@@ -78,7 +78,7 @@ const customDisplayPages = useCustomDisplayPages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="customDisplayPages.setPage('CDI_Example_6')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="customDisplayPages.setPage('CDI_Example_6')" @keydown.enter="customDisplayPages.setPage('CDI_Example_6')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base dark:text-white">6</p>
         </th>
         <td class="px-6 py-4">
@@ -88,7 +88,7 @@ const customDisplayPages = useCustomDisplayPages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="customDisplayPages.setPage('CDI_Example_7')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="customDisplayPages.setPage('CDI_Example_7')" @keydown.enter="customDisplayPages.setPage('CDI_Example_7')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base dark:text-white">7</p>
         </th>
         <td class="px-6 py-4">
@@ -98,7 +98,7 @@ const customDisplayPages = useCustomDisplayPages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="customDisplayPages.setPage('CDI_Example_8')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="customDisplayPages.setPage('CDI_Example_8')" @keydown.enter="customDisplayPages.setPage('CDI_Example_8')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base dark:text-white">8</p>
         </th>
         <td class="px-6 py-4">
@@ -108,7 +108,7 @@ const customDisplayPages = useCustomDisplayPages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="customDisplayPages.setPage('CDI_Example_9')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="customDisplayPages.setPage('CDI_Example_9')" @keydown.enter="customDisplayPages.setPage('CDI_Example_9')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base dark:text-white">9</p>
         </th>
         <td class="px-6 py-4">
@@ -118,7 +118,7 @@ const customDisplayPages = useCustomDisplayPages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="customDisplayPages.setPage('CDI_Example_10')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="customDisplayPages.setPage('CDI_Example_10')" @keydown.enter="customDisplayPages.setPage('CDI_Example_10')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base dark:text-white">10</p>
         </th>
         <td class="px-6 py-4">
@@ -128,7 +128,7 @@ const customDisplayPages = useCustomDisplayPages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="customDisplayPages.setPage('CDI_Example_11')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="customDisplayPages.setPage('CDI_Example_11')" @keydown.enter="customDisplayPages.setPage('CDI_Example_11')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base dark:text-white">11</p>
         </th>
         <td class="px-6 py-4">
@@ -138,7 +138,7 @@ const customDisplayPages = useCustomDisplayPages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="customDisplayPages.setPage('CDI_Example_12')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="customDisplayPages.setPage('CDI_Example_12')" @keydown.enter="customDisplayPages.setPage('CDI_Example_12')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base dark:text-white">12</p>
         </th>
         <td class="px-6 py-4">
@@ -148,7 +148,7 @@ const customDisplayPages = useCustomDisplayPages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="customDisplayPages.setPage('CDI_Example_13')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="customDisplayPages.setPage('CDI_Example_13')" @keydown.enter="customDisplayPages.setPage('CDI_Example_13')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base dark:text-white">13</p>
         </th>
         <td class="px-6 py-4">
@@ -158,7 +158,7 @@ const customDisplayPages = useCustomDisplayPages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="customDisplayPages.setPage('CDI_Example_14')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="customDisplayPages.setPage('CDI_Example_14')" @keydown.enter="customDisplayPages.setPage('CDI_Example_14')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base dark:text-white">14</p>
         </th>
         <td class="px-6 py-4">
@@ -168,7 +168,7 @@ const customDisplayPages = useCustomDisplayPages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="customDisplayPages.setPage('CDI_Example_15')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="customDisplayPages.setPage('CDI_Example_15')" @keydown.enter="customDisplayPages.setPage('CDI_Example_15')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base dark:text-white">15</p>
         </th>
         <td class="px-6 py-4">

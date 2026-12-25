@@ -25,7 +25,7 @@ const fancyCoreSidebar = useFancyCorePages();
       <tbody>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Player_ActionBar')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Player_ActionBar')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Player_ActionBar')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">ActionBar</p>
 
         </th>
@@ -36,7 +36,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Player_BossBar')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Player_BossBar')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Player_BossBar')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">BossBar</p>
 
         </th>
@@ -47,7 +47,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Player_Command')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Player_Command')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Player_Command')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Command</p>
 
         </th>
@@ -58,7 +58,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Player_Exp')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Player_Exp')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Player_Exp')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Exp</p>
 
         </th>
@@ -69,7 +69,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Player_Item')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Player_Item')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Player_Item')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Item</p>
 
         </th>
@@ -80,7 +80,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Player_Inventory')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Player_Inventory')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Player_Inventory')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Inventory</p>
 
         </th>
@@ -91,7 +91,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Player_Level')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Player_Level')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Player_Level')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Level</p>
 
         </th>
@@ -102,7 +102,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Player_Mana')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Player_Mana')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Player_Mana')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Mana</p>
 
         </th>
@@ -113,7 +113,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Player_Money')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Player_Money')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Player_Money')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Money</p>
 
         </th>
@@ -124,7 +124,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Player_Title')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Player_Title')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Player_Title')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Title</p>
 
         </th>

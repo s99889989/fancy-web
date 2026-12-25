@@ -109,8 +109,7 @@
 
   <p class="text-3xl text-red-500 pt-10">範例Examples</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-OpenExpGui:
+    <code class="dark:text-white">OpenExpGui:
   Action:
   - Break[ConditionType=Equals;ConditionContent=&self_class_command&~expgui]
   - Inventory[fc=close]

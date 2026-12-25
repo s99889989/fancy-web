@@ -1,17 +1,7 @@
 <script setup lang="ts">
-import {useFancyHUDPages} from "~/stores/plugins/fancy_series/fancy_hud/useFancyHUDPages";
-const fancyHUDPages = useFancyHUDPages();
-import FancyHUDSidebar from "~/pages/plugins/fancy_series/fancy_hud/FancyHUDSidebar.vue";
-
+const pages = import.meta.glob('./pages/**/*.vue', { import: 'default' }) as Record<string, () => Promise<any>>
 </script>
 
 <template>
-  <FancyHUDSidebar/>
-  <div class="dark:bg-dark p-4 sm:ml-64 container-top">
-    <p class="dark:text-white">HUD</p>
-  </div>
+  <DocsShell product="fancy_hud" :pages="pages" />
 </template>
-
-<style scoped>
-
-</style>

@@ -407,8 +407,7 @@ const language_computed = computed(()=>{
 
   <p class="text-3xl text-red-500 mt-5">{{languageControl.data.attributes.example}}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-  SelectExample:
+    <code class="dark:text-white">  SelectExample:
     Type: Select
     Position: 5
     X: -5

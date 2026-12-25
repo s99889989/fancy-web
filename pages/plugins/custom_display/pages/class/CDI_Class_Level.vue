@@ -7,7 +7,7 @@
   <p class="text-3xl text-red-500 mt-5">等級Level</p>
   <p class="text-2xl dark:text-white">等級和經驗的設定.</p>
   <p class="text-2xl dark:text-white">Setting of level and experience.</p>
-  <img class="w-100" src="/plugins/custom_display/class/custom_display_class_6.png" alt="">
+  <img loading="lazy" class="w-100" src="/plugins/custom_display/class/custom_display_class_6.png" alt="">
 
   <p class="text-3xl text-red-500 mt-10">設定Config</p>
   <div class="relative overflow-x-auto shadow-md sm:rounded-lg">
@@ -65,8 +65,7 @@
 
   <p class="text-3xl text-red-500 mt-10">範例Examples</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Exp-Amount:
+    <code class="dark:text-white">Exp-Amount:
   1: 100
   2: 200
   3: 300

@@ -79,8 +79,7 @@
   <p class="text-2xl dark:text-white">把目標以面對自己的反方向拋出去。</p>
   <p class="text-2xl dark:text-white">Throw the target in the opposite direction of facing yourself.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Move1:
+    <code class="dark:text-white">Move1:
   Action:
   - Move[da=SelfAway|false|false|0|0|1;ah=1] @Target{D=5}</code>
   </pre>
@@ -88,8 +87,7 @@ Move1:
   <br/>
 
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Move2:
+    <code class="dark:text-white">Move2:
   Action:
   - Move[da=Self|false|false|90|0|1] @Target{D=5}</code>
   </pre>

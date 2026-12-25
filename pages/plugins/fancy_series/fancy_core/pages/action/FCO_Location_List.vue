@@ -25,7 +25,7 @@ const fancyCoreSidebar = useFancyCorePages();
       <tbody>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Location_Block')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Location_Block')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Location_Block')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Block</p>
 
         </th>
@@ -36,7 +36,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Location_FloatMessage')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Location_FloatMessage')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Location_FloatMessage')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">FloatMessage</p>
 
         </th>
@@ -47,7 +47,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Location_Guise')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Location_Guise')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Location_Guise')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Guise</p>
 
         </th>
@@ -58,7 +58,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Location_Light')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Location_Light')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Location_Light')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Light</p>
 
         </th>
@@ -69,7 +69,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Location_Model')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Location_Model')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Location_Model')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Model</p>
 
         </th>
@@ -80,7 +80,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Location_Particle')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Location_Particle')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Location_Particle')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Particle</p>
 
         </th>
@@ -91,7 +91,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Location_Sound')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Location_Sound')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Location_Sound')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Sound</p>
 
         </th>

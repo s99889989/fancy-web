@@ -112,8 +112,8 @@ const fancyItemPages = useFancyItemPages();
           <p class="text-base dark:text-white">Enchantments</p>
         </th>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">附魔。 <a @click="fancyItemPages.setPage('FIT_Enchantments')">(連結)</a></p>
-          <p class="text-base dark:text-white">Enchant. <a @click="fancyItemPages.setPage('FIT_Enchantments')">(Link)</a></p>
+          <p class="text-base dark:text-white">附魔。 <a @click="fancyItemPages.setPage('FIT_Enchantments')" @keydown.enter="fancyItemPages.setPage('FIT_Enchantments')" data-doc-link role="link" tabindex="0">(連結)</a></p>
+          <p class="text-base dark:text-white">Enchant. <a @click="fancyItemPages.setPage('FIT_Enchantments')" @keydown.enter="fancyItemPages.setPage('FIT_Enchantments')" data-doc-link role="link" tabindex="0">(Link)</a></p>
         </td>
         <td class="px-6 py-4">
           <p class="text-base dark:text-white">none</p>
@@ -232,8 +232,7 @@ const fancyItemPages = useFancyItemPages();
   <p class="text-2xl dark:text-white">Examples</p>
   <hr class="h-px my-8 bg-gray-200 border-0 dark:bg-gray-700">
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Test_item:
+    <code class="dark:text-white">Test_item:
   Material: 'PLAYER_HEAD' #Wooden_Sword
   Data: 0
   CustomModelData: 0

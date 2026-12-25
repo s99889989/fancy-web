@@ -13,13 +13,12 @@
   <p class="text-2xl dark:text-white">Path UnrealCore/audio_config.yml</p>
   <p class="text-2xl dark:text-white">Name: The path of the file in the UnrealCore resource package</p>
   <p class="text-2xl dark:text-white">Music currently only supports .mp3</p>
-  <img class="w-100" src="/plugins/unreal_core/api/audio/audio-1.png" alt="">
+  <img loading="lazy" class="w-100" src="/plugins/unreal_core/api/audio/audio-1.png" alt="">
 
   <p class="text-3xl dark:text-white mt-5">播放聲音。</p>
   <p class="text-3xl dark:text-white">Play sound.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-package com.daxton.testplugin;
+    <code class="dark:text-white">package com.daxton.testplugin;
 
 import com.daxton.unrealcore.io.AudioUtil;
 import org.bukkit.Bukkit;

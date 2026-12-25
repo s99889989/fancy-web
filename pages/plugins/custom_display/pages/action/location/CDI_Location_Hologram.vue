@@ -9,7 +9,7 @@
   <hr class="h-px my-8 bg-gray-200 border-0 dark:bg-gray-700">
   <p class="text-2xl dark:text-white">全息顯示的操控.</p>
   <p class="text-2xl dark:text-white">The manipulation of holographic display.</p>
-  <img class="w-100" src="/plugins/custom_display/action/location/hologram.png" alt="">
+  <img loading="lazy" class="w-100" src="/plugins/custom_display/action/location/hologram.png" alt="">
 
   <p class="text-3xl text-red-500 pt-10">屬性Attributes</p>
   <div class="relative overflow-x-auto shadow-md sm:rounded-lg">
@@ -161,8 +161,7 @@
 
   <p class="text-3xl text-red-500 pt-10">範例Examples</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-AttackDisplayUp:
+    <code class="dark:text-white">AttackDisplayUp:
   Action:
   - Loop[onStart=AttackDisplayUp-Start;onTime=AttackDisplayUp-Time;onEnd=AttackDisplayUp-End;period=3;duration=20]
 AttackDisplayUp-Start:

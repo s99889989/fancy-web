@@ -63,8 +63,7 @@
 
   <p class="text-3xl text-red-500 pt-10">範例Examples</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-AddMoney:
+    <code class="dark:text-white">AddMoney:
   Action:
   - Money[a=50]</code>
   </pre>
@@ -72,8 +71,7 @@ AddMoney:
   <br/>
 
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-CutMoney:
+    <code class="dark:text-white">CutMoney:
   Action:
   - Money[a=-150]</code>
   </pre>

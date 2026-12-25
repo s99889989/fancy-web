@@ -8,8 +8,7 @@
 
   <p class="text-2xl dark:text-white">建立一個介面，並顯示在畫面中間。</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-ModGUI modGUI = ModGUI.ModGUIBuilder.getInstance()
+    <code class="dark:text-white">ModGUI modGUI = ModGUI.ModGUIBuilder.getInstance()
 			.setGui_id("Test")
 			.setPosition(5)
 			.setImage("https://i.imgur.com/Rf9Tizv.png")
@@ -18,8 +17,7 @@ ModGUI modGUI = ModGUI.ModGUIBuilder.getInstance()
 
   <p class="text-2xl dark:text-white">建立按鈕並執行按下動作</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-ModButton modButton = ModButton.ModButtonBuilder.getInstance()
+    <code class="dark:text-white">ModButton modButton = ModButton.ModButtonBuilder.getInstance()
 			.setImage_on("https://i.imgur.com/9q8FpAt.png")
 			.setImage_off("https://i.imgur.com/VmfhCq2.png")
 			.setDisplay_name("Click on")
@@ -34,8 +32,7 @@ ModButton modButton = ModButton.ModButtonBuilder.getInstance()
 
   <p class="text-2xl dark:text-white">建立圖片</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-ModImage modImage = ModImage.ModImageBuilder.getInstance()
+    <code class="dark:text-white">ModImage modImage = ModImage.ModImageBuilder.getInstance()
 			.setImage("https://i.imgur.com/5B9nsam.png")
 			.setPosition(5)
 			.setWidth(40)
@@ -45,8 +42,7 @@ ModImage modImage = ModImage.ModImageBuilder.getInstance()
 
   <p class="text-2xl dark:text-white">建立文字列表</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-ModText modText = ModText.ModTextBuilder.getInstance()
+    <code class="dark:text-white">ModText modText = ModText.ModTextBuilder.getInstance()
 			.addTextList("§3Add content:")
 			.setScale(2F)
 			.setAlign(1)
@@ -58,8 +54,7 @@ ModText modText = ModText.ModTextBuilder.getInstance()
 
   <p class="text-2xl dark:text-white">建立輸入框並查看輸入</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-ModTextField modTextField = ModTextField.ModTextFieldBuilder.getInstance()
+    <code class="dark:text-white">ModTextField modTextField = ModTextField.ModTextFieldBuilder.getInstance()
 			.setObject_name("text1")
 			.setImage("https://i.imgur.com/wh32c81.png")
 			.setPosition(1)
@@ -74,8 +69,7 @@ ModTextField modTextField = ModTextField.ModTextFieldBuilder.getInstance()
 
   <p class="text-2xl dark:text-white">建立1個物品並把顯示位置放在靠右上、左、右、左下、下、右下。</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-ItemStack itemStack = new ItemStack(Material.COAL_ORE);
+    <code class="dark:text-white">ItemStack itemStack = new ItemStack(Material.COAL_ORE);
 		List&lt;String> arrayList = new ArrayList&lt;>();
 		arrayList.add("1");
 		arrayList.add("2");
@@ -92,8 +86,7 @@ ItemStack itemStack = new ItemStack(Material.COAL_ORE);
 
   <p class="text-2xl dark:text-white">把組件加入介面並顯示在指定玩家的畫面上</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-modGUI
+    <code class="dark:text-white">modGUI
 			.addComponent(modButton)
 			.addComponent(modImage)
 			.addComponent(modText)
@@ -106,8 +99,7 @@ modGUI
 
   <p class="text-2xl dark:text-white">如果要更新打開的GUI。</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-modGUI
+    <code class="dark:text-white">modGUI
 			.addComponent(modButton)
 			.addComponent(modImage)
 			.addComponent(modText)
@@ -120,12 +112,11 @@ modGUI
 
   <p class="text-2xl dark:text-white">關閉GUI。</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-modGUI.close(player);</code>
+    <code class="dark:text-white">modGUI.close(player);</code>
   </pre>
 
   <div class="flex justify-center">
-    <img class="w-100" src="/plugins/fancy_series/fancy_gui/menu.png" alt="">
+    <img loading="lazy" class="w-100" src="/plugins/fancy_series/fancy_gui/menu.png" alt="">
   </div>
 
 

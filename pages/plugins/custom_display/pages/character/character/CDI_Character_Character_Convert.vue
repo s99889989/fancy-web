@@ -151,8 +151,7 @@
   <p class="text-2xl dark:text-white">If the content of your own name contains a, convert a to b, and convert d to c.</p>
   <p class="text-2xl dark:text-white">Example: adidas  -->  bdicbs</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-self_conver_name:
+    <code class="dark:text-white">self_conver_name:
   message:
   - content[%player_name%]
   - Conver[function=Contain;m=a>b,d>c]</code>
@@ -163,8 +162,7 @@ self_conver_name:
   <p class="text-2xl dark:text-white">If the content of one's own name contains a, convert the content to c.</p>
   <p class="text-2xl dark:text-white">Example: adidas  ->  c</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-self_converAll_name:
+    <code class="dark:text-white">self_converAll_name:
   message:
   - content[%player_name%]
   - Conver[function=ContainAll;m=a>c]</code>
@@ -177,8 +175,7 @@ self_converAll_name:
   <p class="text-2xl dark:text-white">Example: adidas  ->  adidas</p>
   <p class="text-2xl dark:text-white">Example: a  ->  c</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-self_exSame_name:
+    <code class="dark:text-white">self_exSame_name:
   message:
   - content[%player_name%]
   - Conver[function=ExSame;m=a>c]</code>
@@ -189,8 +186,7 @@ self_exSame_name:
   <p class="text-2xl dark:text-white">If the prefix of your name is a, change a to c.</p>
   <p class="text-2xl dark:text-white">Example: adidas  ->  cdidas</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-self_converHead_name:
+    <code class="dark:text-white">self_converHead_name:
   message:
   - content[%player_name%]
   - Conver[function=ConverHead;m=a>c]</code>
@@ -201,8 +197,7 @@ self_converHead_name:
   <p class="text-2xl dark:text-white">If the unit number of the content contains a or b, it is converted, excluding the prefix.</p>
   <p class="text-2xl dark:text-white">Example: adidas  ->   adidcs</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-self_converUnits_name:
+    <code class="dark:text-white">self_converUnits_name:
   message:
   - content[%player_name%]
   - Conver[function=ConverHead;m=a>c,m=b>d]</code>
@@ -213,8 +208,7 @@ self_converUnits_name:
   <p class="text-2xl dark:text-white">If the double-digit number of the content contains a or b, it is converted, excluding the prefix.</p>
   <p class="text-2xl dark:text-white">Example: playerwalk  ->   playerwclk</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-self_converDouble_name:
+    <code class="dark:text-white">self_converDouble_name:
   message:
   - content[%player_name%]
   - Conver[function=ConverDouble;m=a>c,m=b>d]</code>
@@ -225,8 +219,7 @@ self_converDouble_name:
   <p class="text-2xl dark:text-white">Add words to the left and right of each word. (On the left is a small font, on the right is a larger font (Chinese and other fonts))</p>
   <p class="text-2xl dark:text-white">Example:  你知道adidas是什麼  ->   x你kx知kx道kyazydzyizydzyazyszx是kx什kx麼k</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-self_converAddRL_name:
+    <code class="dark:text-white">self_converAddRL_name:
   message:
   - content[%player_name%]
   - Conver[function=ConverAddRL;m=y>z,x>k]</code>

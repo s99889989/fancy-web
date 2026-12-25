@@ -135,8 +135,7 @@
   <hr class="h-px my-8 bg-gray-200 border-0 dark:bg-gray-700">
 
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Action:
+    <code class="dark:text-white">Action:
 - Action[a=Class_ActionBarDisplay;mark=&self_name&Class_ActionBarDisplay] ~onJoin
 - Action[mark=&self_name&amp;Class_ActionBarDisplay;stop=true] ~onQuit</code>
   </pre>

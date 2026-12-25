@@ -94,8 +94,7 @@
   <p class="text-2xl dark:text-white">給予指定玩家兩個指定物品。</p>
   <p class="text-2xl dark:text-white">Give the designated player two designated items.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Item1:
+    <code class="dark:text-white">Item1:
   Action:
   - Item[ItemID=SkillEffect.Arrow1;a=2]</code>
   </pre>
@@ -103,8 +102,7 @@ Item1:
   <p class="text-2xl dark:text-white pt-5">移除指定玩家身上的指定兩個物品。</p>
   <p class="text-2xl dark:text-white">Remove the specified two items from the specified player.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Item2:
+    <code class="dark:text-white">Item2:
   Action:
   - Item[ItemID=SkillEffect.Arrow1;a=2;remove=true]</code>
   </pre>

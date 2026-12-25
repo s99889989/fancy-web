@@ -1,16 +1,3 @@
-import { defineStore } from 'pinia'
+import { useDocPages } from '~/composables/useDocPages'
 
-export const useUnrealCoreModPages = defineStore('useUnrealCoreModPages', () => {
-    const pageName = ref('UCM_Commands')
-
-    const setPage = (data) => {
-        pageName.value = data;
-        localStorage.setItem("useUnrealCoreModPages", data);
-    }
-
-    onMounted(() => {
-        pageName.value = localStorage.getItem("useUnrealCoreModPages");
-    })
-
-    return { pageName, setPage }
-})
+export const useUnrealCoreModPages = useDocPages

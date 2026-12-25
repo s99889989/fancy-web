@@ -25,7 +25,7 @@ const fancyCoreSidebar = useFancyCorePages();
       <tbody>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Meta_Action')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Meta_Action')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Meta_Action')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Action</p>
 
         </th>
@@ -36,7 +36,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Meta_Break')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Meta_Break')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Meta_Break')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Break</p>
 
         </th>
@@ -47,7 +47,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Meta_Delay')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Meta_Delay')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Meta_Delay')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Delay</p>
 
         </th>
@@ -58,7 +58,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Meta_FixedPoint')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Meta_FixedPoint')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Meta_FixedPoint')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">FixedPoint</p>
 
         </th>
@@ -69,7 +69,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Meta_Loop')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Meta_Loop')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Meta_Loop')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Loop</p>
 
         </th>
@@ -80,7 +80,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Meta_LocPng')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Meta_LocPng')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Meta_LocPng')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">LocPng</p>
 
         </th>
@@ -91,7 +91,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Meta_Orbital')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Meta_Orbital')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Meta_Orbital')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Orbital</p>
 
         </th>
@@ -102,7 +102,7 @@ const fancyCoreSidebar = useFancyCorePages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="fancyCoreSidebar.setPage('FCO_Meta_SwitchAction')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="fancyCoreSidebar.setPage('FCO_Meta_SwitchAction')" @keydown.enter="fancyCoreSidebar.setPage('FCO_Meta_SwitchAction')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">SwitchAction</p>
 
         </th>

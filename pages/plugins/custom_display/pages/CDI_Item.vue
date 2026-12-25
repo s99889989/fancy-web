@@ -238,8 +238,7 @@
   <p class="text-3xl dark:text-white mt-10">範例 Examples</p>
 
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Test_item:
+    <code class="dark:text-white">Test_item:
   Material: 'PLAYER_HEAD' #Wooden_Sword
   Data: 0
   CustomModelData: 0

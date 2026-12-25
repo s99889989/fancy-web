@@ -63,8 +63,7 @@
 
   <p class="text-3xl text-red-500 pt-10">範例Examples</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Swordman_Provoke:
+    <code class="dark:text-white">Swordman_Provoke:
   Action:
   - Threat[amount=20] @SelfRadius{Filters=Monster;R=3}</code>
   </pre>

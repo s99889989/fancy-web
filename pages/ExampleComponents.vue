@@ -6,7 +6,7 @@
 
   <div class="grid grid-cols-1 lg:grid-cols-2">
     <div class="aspect-w-16 aspect-h-9">
-      <iframe src="https://www.youtube.com/embed/c_j6Nt-iwcQ?si=Ek15M3ZJOUuNOsgR" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      <iframe loading="lazy" title="YouTube" src="https://www.youtube.com/embed/c_j6Nt-iwcQ?si=Ek15M3ZJOUuNOsgR" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </div>
   </div>
 
@@ -18,7 +18,7 @@
   </div>
 
   <div class="flex justify-center">
-    <img class="w-100" src="/plugins/fancy_series/fancy_gui/menu.png" alt="">
+    <img loading="lazy" class="w-100" src="/plugins/fancy_series/fancy_gui/menu.png" alt="">
   </div>
 
   <div class="flex justify-center">
@@ -39,8 +39,7 @@
   <p class="text-2xl text-red-500"></p>
 
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-</code>
+    <code class="dark:text-white"></code>
   </pre>
 
   <hr class="h-px my-8 bg-gray-200 border-0 dark:bg-gray-700">

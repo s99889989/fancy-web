@@ -166,8 +166,7 @@
   <hr class="h-px my-8 bg-gray-200 border-0 dark:bg-gray-700">
 
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Command: 'exp'
+    <code class="dark:text-white">Command: 'exp'
 
 Permission: 'exp'
 

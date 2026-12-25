@@ -9,14 +9,12 @@
 
   <p class="text-3xl text-red-500 mt-10">Action:</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Action:
+    <code class="dark:text-white">Action:
 - Action[a=EmojiHelpHD] ~onCommand</code>
   </pre>
   <p class="text-2xl dark:text-white">如果輸入/cd cast !help就在頭上顯示想要顯示的字</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-EmojiHelpHD:
+    <code class="dark:text-white">EmojiHelpHD:
   Action:
   - Break[ct=Equals;cp=&hd_emoji_command&~!help]
   - Hologram[m=䂞] @LocSelf{LA=0|&hd_emoji_height&|0}
@@ -82,8 +80,7 @@ EmojiHelpHD:
 
   <p class="text-3xl text-red-500 mt-10">Character:</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-#表情符號的顯示高度(以自身身高+0.5)
+    <code class="dark:text-white">#表情符號的顯示高度(以自身身高+0.5)
 #The display height of the emoji (with your own height +0.5)
 hd_emoji_height:
   message:

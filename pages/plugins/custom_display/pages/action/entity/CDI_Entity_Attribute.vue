@@ -110,8 +110,7 @@
 
   <p class="text-3xl text-red-500 pt-10">範例Examples</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Swordman_Endure:
+    <code class="dark:text-white">Swordman_Endure:
   Action:
   - Attribute[Attr=GENERIC_KNOCKBACK_RESISTANCE;a=1;dt=100]</code>
   </pre>

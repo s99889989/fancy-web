@@ -1,102 +1,51 @@
-
 import { defineStore } from 'pinia'
 
+const display = {
+  english: 'English',
+  chinese_traditional: '繁體中文',
+  chinese_simplified: '简体中文',
+}
+
+const attributes = {
+  english: { head: 'Attributes', attribute: 'Attribute', description: 'Description', example: 'Example', default: 'Default' },
+  chinese_traditional: { head: '屬性', attribute: '屬性名稱', description: '描述', example: '範例', default: '預設值' },
+  chinese_simplified: { head: '属性', attribute: '属性名称', description: '描述', example: '示例', default: '默认值' },
+}
+
+const isLanguage = (value) => Object.hasOwn(display, value ?? '')
+
+//第一次來訪時，依瀏覽器語言決定
+const detect = (header = '') => {
+  const first = header.split(',')[0].toLowerCase()
+  if (!first.startsWith('zh')) return 'english'
+  return /hans|cn|sg/.test(first) ? 'chinese_simplified' : 'chinese_traditional'
+}
 
 export const useLanguageControl = defineStore('useLanguageControl', () => {
+  //存在 cookie，伺服器端就能直接輸出正確語言
+  const cookie = useCookie('language', { maxAge: 60 * 60 * 24 * 365, sameSite: 'lax' })
+  const initial = isLanguage(cookie.value) ? cookie.value : detect(useRequestHeaders(['accept-language'])['accept-language'])
 
   const data = reactive({
-    language: 'english',
-    display: 'English (US)',
-    navbar:{
-      home: '',
-      plugins: '',
-      mods: '',
-    },
-    attributes:{
-      head: '',
-      attribute: '',
-      description: '',
-      example: '',
-      default: '',
-    },
+    language: initial,
+    display: display[initial],
+    attributes: attributes[initial],
   })
 
-  const english = reactive({
-    navbar:{
-      home: 'Home',
-      plugins: 'Plugins',
-      mods: 'Mods',
-    },
-    attributes:{
-      head: 'Attributes',
-      attribute: 'Attribute',
-      description: 'Description',
-      example: 'Example',
-      default: 'Default',
-    },
-  })
-
-  const chinese_traditional = reactive({
-    navbar:{
-      home: '首頁',
-      plugins: '插件',
-      mods: '模組',
-    },
-    attributes:{
-      head: '屬性',
-      attribute: '屬性名稱',
-      description: '描述',
-      example: '範例',
-      default: '預設值',
-    },
-  })
-
-  const chinese_simplified = reactive({
-    navbar:{
-      home: '首页',
-      plugins: '插件',
-      mods: '模组',
-    },
-    attributes:{
-      head: '属性',
-      attribute: '属性名称',
-      description: '描述',
-      example: '范例',
-      default: '默认值',
-    },
-  })
-
-  //改變語言
-  const setLanguage = (set_language) => {
-    data.language = set_language;
-    localStorage.setItem("language", data.language);
-    if(set_language === 'english'){
-      data.display = "English (US)";
-      data.navbar = english.navbar;
-      data.attributes = english.attributes;
-    }
-    if(set_language === 'chinese_traditional'){
-      data.display = "中文 (繁體)";
-      data.navbar = chinese_traditional.navbar;
-      data.attributes = chinese_traditional.attributes;
-    }
-    if(set_language === 'chinese_simplified'){
-      data.display = "中文 (簡體)";
-      data.navbar = chinese_simplified.navbar;
-      data.attributes = chinese_simplified.attributes;
-    }
-  }
-  const setLocalLanguage = () => {
-    const language_local = localStorage.getItem("language");
-    if(language_local == null){
-      localStorage.setItem("language", data.language);
-    }else {
-      data.language = language_local;
-    }
-    setLanguage(data.language);
+  const setLanguage = (language) => {
+    if (!isLanguage(language)) return
+    data.language = language
+    data.display = display[language]
+    data.attributes = attributes[language]
+    cookie.value = language
   }
 
-  return {
-    data, setLanguage, setLocalLanguage,
+  //舊版把語言存在 localStorage，第一次載入時搬過來
+  const migrateLocalLanguage = () => {
+    const saved = localStorage.getItem('language')
+    if (saved && !cookie.value) setLanguage(saved)
+    localStorage.removeItem('language')
   }
+
+  return { data, languages: display, setLanguage, migrateLocalLanguage }
 })

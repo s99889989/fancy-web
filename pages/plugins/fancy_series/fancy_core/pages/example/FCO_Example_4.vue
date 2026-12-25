@@ -8,8 +8,7 @@
 
   <p class="text-2xl dark:text-white">Action:</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-TitleHealthDisplay:
+    <code class="dark:text-white">TitleHealthDisplay:
   Action:
   - Loop[onTime=TitleHealthDisplay-Time;period=30;duration=0]
 
@@ -25,8 +24,7 @@ TitleHealthDisplay-Time:
 
   <p class="text-2xl dark:text-white">Character:</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-#用自己的名子作為任務標記。
+    <code class="dark:text-white">#用自己的名子作為任務標記。
 #Use your name as the task tag.
 title_self_name:
   message:

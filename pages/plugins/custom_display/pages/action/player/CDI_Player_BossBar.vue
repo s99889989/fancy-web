@@ -11,7 +11,7 @@
   <p class="text-2xl dark:text-white">BossBar display</p>
   <p class="text-2xl dark:text-white">創BossBar的初始，必須包含Message、Style、Color這三項設置。</p>
   <p class="text-2xl dark:text-white">The initial creation of BossBar must include the three settings of Message, Style, and Color.</p>
-  <img class="w-100" src="/plugins/custom_display/action/player/BossBar.png" alt="">
+  <img loading="lazy" class="w-100" src="/plugins/custom_display/action/player/BossBar.png" alt="">
 
   <p class="text-3xl text-red-500 pt-10">屬性Attributes</p>
   <div class="relative overflow-x-auto shadow-md sm:rounded-lg">
@@ -158,8 +158,7 @@
 
   <p class="text-3xl text-red-500 pt-10">範例Examples</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-BoosBarDisplayShow:
+    <code class="dark:text-white">BoosBarDisplayShow:
   Action:
   - Loop[onStart=BoosBarDisplayShow-Start;onTime=BoosBarDisplayShow-Time;period=20;duration=0]
 BoosBarDisplayShow-Start:

@@ -9,7 +9,7 @@
   <hr class="h-px my-8 bg-gray-200 border-0 dark:bg-gray-700">
   <p class="text-2xl dark:text-white">標題顯示</p>
   <p class="text-2xl dark:text-white">Title display</p>
-  <img class="w-100" src="/plugins/custom_display/action/player/Title.png" alt="">
+  <img loading="lazy" class="w-100" src="/plugins/custom_display/action/player/Title.png" alt="">
 
   <p class="text-3xl text-red-500 pt-10">屬性Attributes</p>
   <div class="relative overflow-x-auto shadow-md sm:rounded-lg">
@@ -127,8 +127,7 @@
 
   <p class="text-3xl text-red-500 pt-10">範例Examples</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Title1:
+    <code class="dark:text-white">Title1:
   Action:
   - Title[title=§0䂁,subtitle=§0䂁,fadeIn=1,duration=5,fadeOut=1]</code>
   </pre>

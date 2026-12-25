@@ -13,14 +13,13 @@ const fancyCoreSidebar = useFancyCorePages();
   <p class="text-2xl dark:text-white">Turn on when logging in, and turn off after logging out.</p>
   <p class="text-2xl dark:text-white">Turn off when the F key is pressed, and turn on when the F key is pressed again.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Action:
+    <code class="dark:text-white">Action:
 - Action[a=BoosBarDisplayShow;mark=&self_name_bossbar&BoosBarDisplayShow] ~onJoin
 - Action[mark=&self_name_bossbar&amp;BoosBarDisplayShow;stop=true] ~onQuit
 - Action[a=BoosBarDisplayShow;mark=&self_name_bossbar&BoosBarDisplayShow] ~onKeyFOFF
 - Action[mark=&self_name_bossbar&amp;BoosBarDisplayShow;stop=true] ~onKeyFON</code>
   </pre>
-  <a @click="fancyCoreSidebar.setPage('FC_Example_13')" href="/plugins/fancy_series/fancy_core/FancyCoreIndex" target="_blank" class="flex items-center p-2 text-gray-900 rounded-lg dark:text-white hover:bg-gray-100 dark:hover:bg-gray-700 group">
+  <a href="/plugins/fancy_series/fancy_core/FancyCoreIndex?page=FCO_Example_13" target="_blank" class="flex items-center p-2 text-gray-900 rounded-lg dark:text-white hover:bg-gray-100 dark:hover:bg-gray-700 group">
     <span class="ml-3">CoreAction13</span>
   </a>
 </template>

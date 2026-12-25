@@ -24,7 +24,7 @@ const customDisplayPages = useCustomDisplayPages();
       </thead>
       <tbody>
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="customDisplayPages.setPage('CDI_Entity_Attribute')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="customDisplayPages.setPage('CDI_Entity_Attribute')" @keydown.enter="customDisplayPages.setPage('CDI_Entity_Attribute')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Attribute</p>
         </th>
         <td class="px-6 py-4">
@@ -34,7 +34,7 @@ const customDisplayPages = useCustomDisplayPages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="customDisplayPages.setPage('CDI_Entity_Damage')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="customDisplayPages.setPage('CDI_Entity_Damage')" @keydown.enter="customDisplayPages.setPage('CDI_Entity_Damage')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Damage</p>
 
         </th>
@@ -45,7 +45,7 @@ const customDisplayPages = useCustomDisplayPages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="customDisplayPages.setPage('CDI_Entity_DCMessage')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="customDisplayPages.setPage('CDI_Entity_DCMessage')" @keydown.enter="customDisplayPages.setPage('CDI_Entity_DCMessage')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">DCMessage</p>
 
         </th>
@@ -56,7 +56,7 @@ const customDisplayPages = useCustomDisplayPages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="customDisplayPages.setPage('CDI_Entity_Glow')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="customDisplayPages.setPage('CDI_Entity_Glow')" @keydown.enter="customDisplayPages.setPage('CDI_Entity_Glow')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Glow</p>
 
         </th>
@@ -67,7 +67,7 @@ const customDisplayPages = useCustomDisplayPages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="customDisplayPages.setPage('CDI_Entity_Heal')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="customDisplayPages.setPage('CDI_Entity_Heal')" @keydown.enter="customDisplayPages.setPage('CDI_Entity_Heal')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Heal</p>
 
         </th>
@@ -78,7 +78,7 @@ const customDisplayPages = useCustomDisplayPages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="customDisplayPages.setPage('CDI_Entity_Invisible')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="customDisplayPages.setPage('CDI_Entity_Invisible')" @keydown.enter="customDisplayPages.setPage('CDI_Entity_Invisible')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Invisible</p>
 
         </th>
@@ -89,7 +89,7 @@ const customDisplayPages = useCustomDisplayPages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="customDisplayPages.setPage('CDI_Entity_LoggerInfo')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="customDisplayPages.setPage('CDI_Entity_LoggerInfo')" @keydown.enter="customDisplayPages.setPage('CDI_Entity_LoggerInfo')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">LoggerInfo</p>
 
         </th>
@@ -100,7 +100,7 @@ const customDisplayPages = useCustomDisplayPages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="customDisplayPages.setPage('CDI_Entity_Message')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="customDisplayPages.setPage('CDI_Entity_Message')" @keydown.enter="customDisplayPages.setPage('CDI_Entity_Message')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Message</p>
 
         </th>
@@ -111,7 +111,7 @@ const customDisplayPages = useCustomDisplayPages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="customDisplayPages.setPage('CDI_Entity_Move')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="customDisplayPages.setPage('CDI_Entity_Move')" @keydown.enter="customDisplayPages.setPage('CDI_Entity_Move')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Move</p>
 
         </th>
@@ -122,7 +122,7 @@ const customDisplayPages = useCustomDisplayPages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="customDisplayPages.setPage('CDI_Entity_MythicSkill')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="customDisplayPages.setPage('CDI_Entity_MythicSkill')" @keydown.enter="customDisplayPages.setPage('CDI_Entity_MythicSkill')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">MythicSkill</p>
 
         </th>
@@ -133,7 +133,7 @@ const customDisplayPages = useCustomDisplayPages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="customDisplayPages.setPage('CDI_Entity_Name')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="customDisplayPages.setPage('CDI_Entity_Name')" @keydown.enter="customDisplayPages.setPage('CDI_Entity_Name')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Name</p>
 
         </th>
@@ -144,7 +144,7 @@ const customDisplayPages = useCustomDisplayPages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="customDisplayPages.setPage('CDI_Entity_PotionEffect')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="customDisplayPages.setPage('CDI_Entity_PotionEffect')" @keydown.enter="customDisplayPages.setPage('CDI_Entity_PotionEffect')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">PotionEffect</p>
 
         </th>
@@ -155,7 +155,7 @@ const customDisplayPages = useCustomDisplayPages();
       </tr>
 
       <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-        <th @click="customDisplayPages.setPage('CDI_Entity_Teleport')" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+        <th @click="customDisplayPages.setPage('CDI_Entity_Teleport')" @keydown.enter="customDisplayPages.setPage('CDI_Entity_Teleport')" data-doc-link role="link" tabindex="0" scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
           <p class="text-base">Teleport</p>
 
         </th>

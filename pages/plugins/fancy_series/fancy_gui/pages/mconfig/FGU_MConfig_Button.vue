@@ -167,8 +167,7 @@
   <p class="text-4xl text-red-500">範例Examples</p>
   <hr class="h-px my-8 bg-gray-200 border-0 dark:bg-gray-700">
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-ButtonExample:
+    <code class="dark:text-white">ButtonExample:
   Type: Button
   DisplayName: '§e關閉視窗'
   ImageOn: 'https://i.imgur.com/VmfhCq2.png'

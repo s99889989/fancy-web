@@ -133,8 +133,7 @@
   <p class="text-2xl dark:text-white">範例Examples</p>
   <hr class="h-px my-8 bg-gray-200 border-0 dark:bg-gray-700">
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Filt1:
+    <code class="dark:text-white">Filt1:
   TargetFilters:
   - Add=EntityTypeList=Monster
   - Remove=Factions=新生
@@ -142,8 +141,7 @@ Filt1:
   - Add=MythicTypeList=MMTest</code>
   </pre>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Test2:
+    <code class="dark:text-white">Test2:
   TargetFilters:
   - Add=EntityTypeList=Animal</code>
   </pre>

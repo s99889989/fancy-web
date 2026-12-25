@@ -9,13 +9,11 @@
 
   <p class="text-3xl text-red-500 mt-10">Action:</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Action:
+    <code class="dark:text-white">Action:
 - Action[a=Particle-Remove] ~onJoin</code>
   </pre>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Particle-Remove:
+    <code class="dark:text-white">Particle-Remove:
   Action:
   - Particle[Function=remove;particle=DAMAGE_INDICATOR] @Self</code>
   </pre>

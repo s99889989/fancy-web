@@ -8,8 +8,7 @@
 
   <p class="text-2xl dark:text-white">Action:</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-ActionBarDisplay:
+    <code class="dark:text-white">ActionBarDisplay:
   Action:
   - Loop[onTime=ActionBarDisplay-Time;period=40;duration=0]
 ActionBarDisplay-Time:
@@ -23,8 +22,7 @@ ActionBarDisplayFalse:
 
   <p class="text-2xl dark:text-white">Character:</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-#用自己的名子作為任務標記。
+    <code class="dark:text-white">#用自己的名子作為任務標記。
 #Use your name as the task tag.
 acb_self_name:
   message:

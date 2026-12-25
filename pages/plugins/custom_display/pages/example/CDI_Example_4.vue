@@ -11,15 +11,13 @@
   <p class="text-2xl dark:text-white">因為使用無限時間任務，必須在離開時關閉。</p>
   <p class="text-2xl dark:text-white">Because it uses an infinite time mission, it must be closed when leaving.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Action:
+    <code class="dark:text-white">Action:
 - Action[a=TitleHealthDisplay;mark=&title_self_name&TitleHealthDisplay] ~onJoin
 - Action[mark=&title_self_name&amp;TitleHealthDisplay;stop=true] ~onQuit</code>
   </pre>
 
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-TitleHealthDisplay:
+    <code class="dark:text-white">TitleHealthDisplay:
   Action:
   - Loop[onTime=TitleHealthDisplay-Time;period=30;duration=0]
 
@@ -35,8 +33,7 @@ TitleHealthDisplay-Time:
 
   <p class="text-3xl text-red-500 mt-10">Character:</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-#用自己的名子作為任務標記。
+    <code class="dark:text-white">#用自己的名子作為任務標記。
 #Use your name as the task tag.
 title_self_name:
   message:

@@ -73,12 +73,11 @@
       </tbody>
     </table>
   </div>
-  <img class="w-100 pt-5" src="/plugins/custom_display/action/mod/modMessage.png" alt="">
+  <img loading="lazy" class="w-100 pt-5" src="/plugins/custom_display/action/mod/modMessage.png" alt="">
 
   <p class="text-3xl text-red-500 pt-10">範例Examples</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-ModMessage1:
+    <code class="dark:text-white">ModMessage1:
   Action:
   - ModMessage[m=䀁;p=1]
   - ModMessage[m=䀂;p=2]

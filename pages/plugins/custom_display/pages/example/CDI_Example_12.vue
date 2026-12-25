@@ -12,16 +12,14 @@
   <p class="text-2xl dark:text-white">用指令觸發，打開GUI。</p>
   <p class="text-2xl dark:text-white">Use the command to trigger and open the GUI.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Action:
+    <code class="dark:text-white">Action:
 - Action[a=OpenExpGui] ~onCommand</code>
   </pre>
 
   <p class="text-2xl dark:text-white">判斷指令為/cd cast expgui，並打開9格的介面。</p>
   <p class="text-2xl dark:text-white">Judge the command as /cd cast expgui, and open the 9-frame interface.</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-OpenExpGui:
+    <code class="dark:text-white">OpenExpGui:
   Action:
   - Break[ConditionType=Equals;ConditionContent=&self_class_command&~expgui]
   - Inventory[fc=close]
@@ -30,8 +28,7 @@ OpenExpGui:
 
   <p class="text-3xl text-red-500 mt-10">Character:</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-#最後使用的/cd cast ??指令內容
+    <code class="dark:text-white">#最後使用的/cd cast ??指令內容
 #The last used /cd cast ?? command content
 gui_command:
   message:
@@ -42,8 +39,7 @@ gui_command:
   <p class="text-2xl dark:text-white">顯示個人一些資訊，和左鍵點擊後頭上顯示表情符號(範例8)。</p>
   <p class="text-2xl dark:text-white">Show some personal information, and left-click to show emoticons on the head (Example 8).</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-    <code class="dark:text-white">
-Title: 'Basic character status'
+    <code class="dark:text-white">Title: 'Basic character status'
 
 Sort:
 - 'Stats.ClassTable.DefaultClass.3.4.5.6.7.Class_Default|Close'

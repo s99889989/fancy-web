@@ -15,7 +15,7 @@
   <p class="text-2xl dark:text-white">clear_item - Whether to clean up items.</p>
   <p class="text-2xl dark:text-white">greater_item_amount - The number of items must be greater than this value before the items will be cleaned.</p>
   <div class="flex justify-center">
-    <img class="w-100" src="/mods/fancy_clear/fancyclear_config.png" alt="">
+    <img loading="lazy" class="w-100" src="/mods/fancy_clear/fancyclear_config.png" alt="">
   </div>
 </template>
 
