@@ -53,7 +53,7 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: Build only (Netlify secrets not set)
+      - name: Build only (not master, or Netlify secrets not set)
         if: env.CAN_DEPLOY != 'true'
         run: pnpm run build
 
