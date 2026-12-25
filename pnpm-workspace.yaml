@@ -1,0 +1,6 @@
+shamefullyHoist: true
+strictPeerDependencies: false
+onlyBuiltDependencies:
+  - '@parcel/watcher'
+  - esbuild
+  - vue-demi
