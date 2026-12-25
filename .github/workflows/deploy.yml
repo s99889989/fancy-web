@@ -1,0 +1,65 @@
+# 在 GitHub Actions 建置並部署到 Netlify（正式站），做法參考 holy-mother-farm。
+# 用 Netlify CLI 上傳已建置好的檔案，不使用 Netlify 的建置分鐘數。
+#
+# 部署需要先在 GitHub repo → Settings → Secrets and variables → Actions 新增：
+#   NETLIFY_AUTH_TOKEN：Netlify → User settings → Applications → Personal access tokens 產生
+#   NETLIFY_SITE_ID：Netlify → 網站 → Site configuration → Site details → Site ID
+# 兩個都還沒設定時只會編譯，不會部署。
+# 設定好並確認部署成功後，在 Netlify 後台 Build settings 選「Stopped builds」，避免 Netlify 又建置一次。
+
+name: deploy
+
+on:
+  push:
+    branches: [master]
+    paths-ignore:
+      - '**/*.md'
+  # 手動執行：GitHub → Actions → deploy →「Run workflow」
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# 短時間內連續推送時，只處理最新的一次
+concurrency:
+  group: netlify-production
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      # 固定版本，要升級時改這裡
+      NETLIFY_CLI_VERSION: 27.33.0
+      # 只有 master 而且兩個 secret 都有設定時才部署
+      CAN_DEPLOY: ${{ github.ref == 'refs/heads/master' && secrets.NETLIFY_AUTH_TOKEN != '' && secrets.NETLIFY_SITE_ID != '' }}
+      # 在 GitHub 上偵測不到 Netlify，要指定 preset 才會輸出 dist
+      NITRO_PRESET: netlify
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Install node
+        uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build only (Netlify secrets not set)
+        if: env.CAN_DEPLOY != 'true'
+        run: pnpm run build
+
+      - name: Build and deploy to Netlify
+        if: env.CAN_DEPLOY == 'true'
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+        run: npx -y netlify-cli@${{ env.NETLIFY_CLI_VERSION }} deploy --build --prod --message "GitHub ${{ github.sha }}"
