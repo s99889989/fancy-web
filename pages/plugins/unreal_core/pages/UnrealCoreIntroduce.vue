@@ -22,6 +22,7 @@ const page = (id: string) => ({ path: '/plugins/unreal_core/UnrealCoreIndex', qu
   <ol>
     <li>{{ t(['Choose matching versions on', '選擇互相搭配的版本：', '选择互相搭配的版本：']) }} <NuxtLink :to="page('UnrealCoreDownLoad')">{{ t(['Versions & download', '版本與下載', '版本与下载']) }}</NuxtLink></li>
     <li>{{ t(['Server: put the plugin in the plugins folder and restart.', '伺服器：把插件放進 plugins 資料夾並重新啟動。', '服务器：把插件放进 plugins 文件夹并重新启动。']) }}</li>
+    <li>{{ t(['Server: the plugin itself is an API. For GUIs, HUDs and other features, install', '伺服器：插件本身是 API，要使用 GUI、HUD 等功能，還要安裝', '服务器：插件本身是 API，要使用 GUI、HUD 等功能，还要安装']) }} <NuxtLink :to="page('UCP_Addons')">{{ t(['add-ons', '附屬插件', '附属插件']) }}</NuxtLink></li>
     <li>{{ t(['Players: put the mod in the mods folder.', '玩家：把模組放進 mods 資料夾。', '玩家：把模组放进 mods 文件夹。']) }} <NuxtLink :to="mod.path">{{ t(['About the mod', '模組說明', '模组说明']) }}</NuxtLink></li>
     <li>{{ t(['Set Language in config.yml to English, Chinese_TW or Chinese_CN, then run', '把 config.yml 的 Language 設成 English、Chinese_TW 或 Chinese_CN，然後執行', '把 config.yml 的 Language 设成 English、Chinese_TW 或 Chinese_CN，然后执行']) }} <code>/uc reload</code></li>
   </ol>

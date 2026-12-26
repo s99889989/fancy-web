@@ -70,6 +70,7 @@ export const products: Product[] = [
         { id: 'UnrealCoreIntroduce', label: L.intro },
         { id: 'UnrealCoreDownLoad', label: ['Versions & download', '版本與下載', '版本与下载'] },
         { id: 'UnrealCoreCommand', label: L.commands },
+        { id: 'UCP_Addons', label: ['Add-ons', '附屬插件', '附属插件'] },
         { id: 'UCP_Video', label: L.video },
       ] },
       { label: ['Display', '畫面設定', '画面设置'], items: [
@@ -282,6 +283,7 @@ export const findNavItem = (product: Product, page: string) => {
 }
 
 export const contact = {
+  forum: 'https://forum.karltw.com/',
   discord: 'https://discord.gg/dXee2YTpbn',
   qq: 'https://qm.qq.com/q/2w8E6ZBDGQ',
 }

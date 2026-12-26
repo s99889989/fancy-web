@@ -1,7 +1,10 @@
 /**
  * UnrealCore 已發布的版本。
- * 載入器與 Minecraft 版本取自各發布 jar 的 mods.toml / fabric.mod.json / plugin.yml。
+ * 模組的載入器與 Minecraft 版本取自各發布 jar 的 mods.toml / fabric.mod.json，
+ * 插件支援版本依論壇說明與已發布的模組整理。
  */
+import { resource } from './addons'
+
 export type Loader = 'Forge' | 'Fabric' | 'NeoForge'
 export interface ModRelease { loader: Loader; minecraft: string; line: '2.0' | '3.0'; version: string; loaderVersion: string }
 
@@ -22,9 +25,12 @@ export const modReleases: ModRelease[] = [
 ]
 
 export const pluginReleases = [
-  { line: '2.0', version: '2.0-beta82', minecraft: '1.16 - 1.21.4', server: 'Spigot / Paper / Folia', url: 'https://www.spigotmc.org/resources/unrealcore-plugin.114185/' },
-  { line: '3.0', version: '3.0-beta1', minecraft: '1.16 - 1.21.5', server: 'Spigot / Paper', url: '' },
+  { line: '2.0', version: '2.0-beta82', minecraft: '1.16.5 - 1.21.4', server: 'Spigot / Paper / Folia / Arclight / MultiPaper / CatServer / Mohist', url: resource(1) },
+  { line: '3.0', version: '3.0-beta1', minecraft: '1.20.1', server: 'Spigot / Paper', url: resource(71) },
 ]
+
+/** 模組在論壇的下載頁 */
+export const modDownload = { '2.0': resource(2), '3.0': resource(71) }
 
 export const dependencies = {
   fabricApi: 'https://modrinth.com/mod/fabric-api',

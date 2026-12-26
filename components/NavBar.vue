@@ -28,6 +28,7 @@ onBeforeUnmount(() => { document.removeEventListener('click', close); document.r
       </button>
 
       <div class="site-header-end">
+        <a class="nav-btn nav-external" :href="contact.forum" target="_blank" rel="noopener">{{ t(['Forum', '論壇', '论坛']) }}</a>
         <a class="nav-btn nav-external" :href="contact.discord" target="_blank" rel="noopener">Discord</a>
         <a class="nav-btn nav-external" :href="contact.qq" target="_blank" rel="noopener">QQ</a>
         <div class="relative">
@@ -57,6 +58,7 @@ onBeforeUnmount(() => { document.removeEventListener('click', close); document.r
       <section class="menu-contact">
         <h2>{{ t(['Community', '社群', '社群']) }}</h2>
         <ul>
+          <li><a :href="contact.forum" target="_blank" rel="noopener">{{ t(['Forum', '論壇', '论坛']) }}</a></li>
           <li><a :href="contact.discord" target="_blank" rel="noopener">Discord</a></li>
           <li><a :href="contact.qq" target="_blank" rel="noopener">QQ</a></li>
         </ul>

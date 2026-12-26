@@ -184,3 +184,4 @@ body {
 .filter-row button[aria-pressed='true'] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); font-weight: 600; }
 .doc-content table.compact :is(th, td) { min-width: 0; white-space: nowrap; }
 @media (max-width: 860px) { .filter-row span { width: 100%; } }
+.doc-content table.compact td.wrap { min-width: 14em; white-space: normal; }

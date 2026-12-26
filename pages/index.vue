@@ -15,6 +15,7 @@ useSeoMeta({ description: () => t(['Documentation for the UnrealCore and Fancy M
       <p>{{ t(['Documentation for the UnrealCore and Fancy Minecraft plugins and mods.', 'UnrealCore 與 Fancy 系列 Minecraft 插件、模組的說明文件。', 'UnrealCore 与 Fancy 系列 Minecraft 插件、模组的说明文档。']) }}</p>
       <div class="hero-actions">
         <NuxtLink class="btn btn-primary" :to="unreal.path">{{ t(['Start with UnrealCore', '從 UnrealCore 開始', '从 UnrealCore 开始']) }}</NuxtLink>
+        <a class="btn" :href="contact.forum" target="_blank" rel="noopener">{{ t(['Forum', '論壇', '论坛']) }}</a>
         <a class="btn" :href="contact.discord" target="_blank" rel="noopener">Discord</a>
         <a class="btn" :href="contact.qq" target="_blank" rel="noopener">QQ</a>
       </div>
