@@ -1,5 +1,5 @@
 <script setup lang="ts">
-
+const { t } = useLang()
 </script>
 
 <template>
@@ -12,27 +12,23 @@
   <p class="text-2xl dark:text-white"></p>
   <p class="text-2xl dark:text-white"></p>
 
-  <p class="text-3xl text-red-500 pt-10">屬性Attributes</p>
+  <p class="text-3xl text-red-500 pt-10">{{ t(['Attributes', '屬性', '属性', '属性', '속성']) }}</p>
   <div class="relative overflow-x-auto shadow-md sm:rounded-lg">
     <table class="w-full text-sm text-left text-gray-500 dark:text-gray-400">
       <thead class="text-xs text-gray-700 bg-gray-50 dark:bg-gray-700 dark:text-gray-400">
 
       <tr>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">屬性名稱</p>
-          <p class="text-base dark:text-white">Attribute</p>
+          <p class="text-base dark:text-white">{{ t(['Attribute', '屬性名稱', '属性名称', '属性名', '속성 이름']) }}</p>
         </th>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">縮寫</p>
-          <p class="text-base dark:text-white">Aliases</p>
+          <p class="text-base dark:text-white">{{ t(['Aliases', '縮寫', '缩写', '省略形', '약어']) }}</p>
         </th>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">描述</p>
-          <p class="text-base dark:text-white">Description</p>
+          <p class="text-base dark:text-white">{{ t(['Description', '描述', '描述', '説明', '설명']) }}</p>
         </th>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">預設值</p>
-          <p class="text-base dark:text-white">Default</p>
+          <p class="text-base dark:text-white">{{ t(['Default', '預設值', '默认值', 'デフォルト値', '기본값']) }}</p>
         </th>
       </tr>
 
@@ -61,7 +57,7 @@
   </div>
 
 
-  <p class="text-3xl text-red-500 pt-10">範例Examples</p>
+  <p class="text-3xl text-red-500 pt-10">{{ t(['Examples', '範例', '示例', '例', '예시']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white"></code>
   </pre>

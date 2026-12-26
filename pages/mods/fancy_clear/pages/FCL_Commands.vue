@@ -1,9 +1,9 @@
 <script setup lang="ts">
-
+const { t } = useLang()
 </script>
 
 <template>
-  <p class="text-4xl dark:text-white">Command</p>
+  <p class="text-4xl dark:text-white">{{ t(['Commands', '指令', '指令', 'コマンド', '명령어']) }}</p>
 
   <div class="relative overflow-x-auto shadow-md sm:rounded-lg py-5">
     <table class="w-full text-sm text-left text-gray-500 dark:text-gray-400">
@@ -11,12 +11,10 @@
 
       <tr>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">指令</p>
-          <p class="text-base dark:text-white">Commands</p>
+          <p class="text-base dark:text-white">{{ t(['Commands', '指令', '指令', 'コマンド', '명령어']) }}</p>
         </th>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">描述</p>
-          <p class="text-base dark:text-white">Description</p>
+          <p class="text-base dark:text-white">{{ t(['Description', '描述', '描述', '説明', '설명']) }}</p>
         </th>
       </tr>
 
@@ -28,8 +26,7 @@
           <p class="text-base dark:text-white">/fancyclear reload</p>
         </th>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">重新讀取設置。</p>
-          <p class="text-base dark:text-white">Re-read the settings.</p>
+          <p class="text-base dark:text-white">{{ t(['Reload the settings.', '重新讀取設置。', '重新读取设置。', '設定を再読み込みします。', '설정을 다시 불러옵니다.']) }}</p>
         </td>
       </tr>
 
@@ -38,8 +35,7 @@
           <p class="text-base dark:text-white">/fancyclear kill</p>
         </th>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">根據設置，刪除實體。</p>
-          <p class="text-base dark:text-white">According to the setting, delete the entity.</p>
+          <p class="text-base dark:text-white">{{ t(['Remove entities according to the settings.', '根據設置，刪除實體。', '根据设置，删除实体。', '設定に従ってエンティティを削除します。', '설정에 따라 엔티티를 제거합니다.']) }}</p>
         </td>
       </tr>
 
@@ -48,8 +44,7 @@
           <p class="text-base dark:text-white">/fancyclear look mob</p>
         </th>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">查看當前存在的生物，並將信息保存在mob-list.json中。</p>
-          <p class="text-base dark:text-white">View the currently existing creatures and save the information in mob-list.json.</p>
+          <p class="text-base dark:text-white">{{ t(['List the current mobs and save the result to mob-list.json.', '查看當前存在的生物，並將信息保存在mob-list.json中。', '查看当前存在的生物，并将信息保存在mob-list.json中。', '現在存在するモブを確認し、結果を mob-list.json に保存します。', '현재 존재하는 몹을 확인하고 결과를 mob-list.json에 저장합니다.']) }}</p>
         </td>
       </tr>
 
@@ -58,8 +53,7 @@
           <p class="text-base dark:text-white">/fancyclear look item</p>
         </th>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">檢查當前存在的項目並將消息保存在 item-list.json 中。</p>
-          <p class="text-base dark:text-white">Check the currently existing items and save the message in item-list.json.</p>
+          <p class="text-base dark:text-white">{{ t(['List the current items and save the result to item-list.json.', '檢查當前存在的項目並將消息保存在 item-list.json 中。', '检查当前存在的项目并将消息保存在 item-list.json 中。', '現在存在するアイテムを確認し、結果を item-list.json に保存します。', '현재 존재하는 아이템을 확인하고 결과를 item-list.json에 저장합니다.']) }}</p>
         </td>
       </tr>
 
@@ -68,8 +62,7 @@
           <p class="text-base dark:text-white">/fancyclear look pet</p>
         </th>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">檢查現有寵物並將消息保存在 pet-list.json 中。</p>
-          <p class="text-base dark:text-white">Check the existing pets and save the message in pet-list.json.</p>
+          <p class="text-base dark:text-white">{{ t(['List the current pets and save the result to pet-list.json.', '檢查現有寵物並將消息保存在 pet-list.json 中。', '检查现有宠物并将消息保存在 pet-list.json 中。', '現在存在するペットを確認し、結果を pet-list.json に保存します。', '현재 존재하는 펫을 확인하고 결과를 pet-list.json에 저장합니다.']) }}</p>
         </td>
       </tr>
 

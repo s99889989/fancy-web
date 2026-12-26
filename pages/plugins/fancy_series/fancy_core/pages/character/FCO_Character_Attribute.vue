@@ -1,22 +1,22 @@
 <script setup lang="ts">
-
+const { t } = useLang()
 </script>
 
 <template>
-  <p class="text-2xl dark:text-white">Attribute</p>
-  <p class="text-2xl dark:text-white">實體屬性</p>
+  <p class="text-2xl dark:text-white">{{ t(['Attributes', '屬性', '属性', '属性', '속성']) }}</p>
+  <p class="text-2xl dark:text-white">{{ t(['Entity attributes', '實體屬性', '实体属性', 'エンティティの属性', '엔티티 속성']) }}</p>
 
   <div class="relative overflow-x-auto shadow-md sm:rounded-lg">
     <table class="w-full text-left text-gray-500 dark:text-gray-400">
       <thead class="text-xs text-gray-700 uppercase bg-gray-50 dark:bg-gray-700 dark:text-gray-400">
       <tr>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base" >屬性名稱 Attribute name</p>
+          <p class="text-base" >{{ t(['Attribute name', '屬性名稱', '属性名称', '属性名', '속성 이름']) }}</p>
 
         </th>
 
         <th scope="col" class="px-6 py-3">
-          <p class="text-base">描述 Description</p>
+          <p class="text-base">{{ t(['Description', '描述', '描述', '説明', '설명']) }}</p>
         </th>
 
 
@@ -31,8 +31,7 @@
         </th>
 
         <td class="px-6 py-4">
-          <p class="text-base">生物的最大血量。</p>
-          <p class="text-base">The maximum blood volume of a creature.</p>
+          <p class="text-base">{{ t(['Maximum health of a mob.', '生物的最大血量。', '生物的最大血量。', 'モブの最大体力。', '생물의 최대 체력.']) }}</p>
         </td>
 
       </tr>
@@ -44,8 +43,7 @@
         </th>
 
         <td class="px-6 py-4">
-          <p class="text-base">當一個生物正在跟隨其他生物/人的時候的跟隨範圍。</p>
-          <p class="text-base">The following range when a creature is following other creatures/people.</p>
+          <p class="text-base">{{ t(['The range in which a mob follows other mobs or players.', '當一個生物正在跟隨其他生物/人的時候的跟隨範圍。', '当一个生物正在跟随其他生物/人的时候的跟随范围。', 'モブがほかのモブや人を追いかける範囲。', '생물이 다른 생물이나 사람을 따라가는 범위.']) }}</p>
         </td>
 
       </tr>
@@ -57,8 +55,7 @@
         </th>
 
         <td class="px-6 py-4">
-          <p class="text-base">當生物被攻擊的時候的擊退抗性。</p>
-          <p class="text-base">Knockback resistance when the creature is attacked.</p>
+          <p class="text-base">{{ t(['Knockback resistance when a mob is attacked.', '當生物被攻擊的時候的擊退抗性。', '当生物被攻击的时候的击退抗性。', 'モブが攻撃されたときのノックバック耐性。', '생물이 공격받을 때의 밀치기 저항.']) }}</p>
         </td>
 
       </tr>
@@ -70,8 +67,7 @@
         </th>
 
         <td class="px-6 py-4">
-          <p class="text-base">生物的移動速度。</p>
-          <p class="text-base">The movement speed of the creature.</p>
+          <p class="text-base">{{ t(['Movement speed of a mob.', '生物的移動速度。', '生物的移动速度。', 'モブの移動速度。', '생물의 이동 속도.']) }}</p>
         </td>
 
       </tr>
@@ -83,8 +79,7 @@
         </th>
 
         <td class="px-6 py-4">
-          <p class="text-base">實體的飛行速度。</p>
-          <p class="text-base">The flight speed of the entity.</p>
+          <p class="text-base">{{ t(['Flying speed of the entity.', '實體的飛行速度。', '实体的飞行速度。', 'エンティティの飛行速度。', '엔티티의 비행 속도.']) }}</p>
         </td>
 
       </tr>
@@ -96,8 +91,7 @@
         </th>
 
         <td class="px-6 py-4">
-          <p class="text-base">當生物攻擊其他生物/實體時所造成的傷害。</p>
-          <p class="text-base">The damage caused when a creature attacks other creatures/entities.</p>
+          <p class="text-base">{{ t(['Damage dealt when a mob attacks other mobs or entities.', '當生物攻擊其他生物/實體時所造成的傷害。', '当生物攻击其他生物/实体时所造成的伤害。', 'モブがほかのモブやエンティティを攻撃したときのダメージ。', '생물이 다른 생물이나 엔티티를 공격할 때 주는 피해.']) }}</p>
         </td>
 
       </tr>
@@ -109,8 +103,7 @@
         </th>
 
         <td class="px-6 py-4">
-          <p class="text-base">生物的攻擊擊退力度。</p>
-          <p class="text-base">The attack of the creature repels the strength.</p>
+          <p class="text-base">{{ t(['Attack knockback of a mob.', '生物的攻擊擊退力度。', '生物的攻击击退力度。', 'モブの攻撃によるノックバックの強さ。', '생물의 공격 밀치기 세기.']) }}</p>
         </td>
 
       </tr>
@@ -122,8 +115,7 @@
         </th>
 
         <td class="px-6 py-4">
-          <p class="text-base">生物的攻擊速率。</p>
-          <p class="text-base">The attack rate of the creature.</p>
+          <p class="text-base">{{ t(['Attack speed of a mob.', '生物的攻擊速率。', '生物的攻击速率。', 'モブの攻撃速度。', '생물의 공격 속도.']) }}</p>
         </td>
 
       </tr>
@@ -135,8 +127,7 @@
         </th>
 
         <td class="px-6 py-4">
-          <p class="text-base">護甲的防禦值。</p>
-          <p class="text-base">The defense value of the armor.</p>
+          <p class="text-base">{{ t(['Armor value.', '護甲的防禦值。', '护甲的防御值。', '防具の防御力。', '갑옷의 방어력.']) }}</p>
         </td>
 
       </tr>
@@ -148,8 +139,7 @@
         </th>
 
         <td class="px-6 py-4">
-          <p class="text-base">護甲的韌性。</p>
-          <p class="text-base">The toughness of the armor.</p>
+          <p class="text-base">{{ t(['Armor toughness.', '護甲的韌性。', '护甲的韧性。', '防具の強度。', '갑옷의 강인함.']) }}</p>
         </td>
 
       </tr>
@@ -161,8 +151,7 @@
         </th>
 
         <td class="px-6 py-4">
-          <p class="text-base">掉落物品的運氣。</p>
-          <p class="text-base">Luck of dropped items.</p>
+          <p class="text-base">{{ t(['Luck for dropped items.', '掉落物品的運氣。', '掉落物品的运气。', 'ドロップアイテムの幸運。', '아이템 드롭 행운.']) }}</p>
         </td>
 
       </tr>
@@ -174,8 +163,7 @@
         </th>
 
         <td class="px-6 py-4">
-          <p class="text-base">馬跳起來的蓄力條。</p>
-          <p class="text-base">The charge bar for the horse to jump up.</p>
+          <p class="text-base">{{ t(['Jump strength of a horse.', '馬跳起來的蓄力條。', '马跳起来的蓄力条。', '馬のジャンプ力。', '말의 점프력.']) }}</p>
         </td>
 
       </tr>
@@ -187,8 +175,7 @@
         </th>
 
         <td class="px-6 py-4">
-          <p class="text-base">殭屍增援的機率。</p>
-          <p class="text-base">The probability of zombie reinforcements.</p>
+          <p class="text-base">{{ t(['Chance of zombie reinforcements.', '殭屍增援的機率。', '僵尸增援的机率。', 'ゾンビの増援が出現する確率。', '좀비 증원 확률.']) }}</p>
         </td>
 
       </tr>

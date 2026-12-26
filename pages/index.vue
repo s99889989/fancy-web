@@ -4,7 +4,7 @@ import { contact, findProduct, kinds, products } from '~/utils/docs'
 const { t } = useLang()
 const unreal = findProduct('unreal_core')
 useHead({ title: 'FancyWeb' })
-const description = () => t(['Documentation for the UnrealCore and Fancy Minecraft plugins and mods.', 'UnrealCore 與 Fancy 系列 Minecraft 插件、模組的說明文件。', 'UnrealCore 与 Fancy 系列 Minecraft 插件、模组的说明文档。'])
+const description = () => t(['Documentation for the UnrealCore and Fancy Minecraft plugins and mods.', 'UnrealCore 與 Fancy 系列 Minecraft 插件、模組的說明文件。', 'UnrealCore 与 Fancy 系列 Minecraft 插件、模组的说明文档。', 'UnrealCore と Fancy シリーズの Minecraft プラグイン・MOD のドキュメントです。', 'UnrealCore 및 Fancy 시리즈 Minecraft 플러그인과 모드의 문서입니다.'])
 useSeoMeta({ description, ogTitle: 'FancyWeb', ogDescription: description })
 </script>
 
@@ -13,10 +13,10 @@ useSeoMeta({ description, ogTitle: 'FancyWeb', ogDescription: description })
     <section class="hero">
       <img src="/icon.svg" alt="" width="72" height="72">
       <h1>FancyWeb</h1>
-      <p>{{ t(['Documentation for the UnrealCore and Fancy Minecraft plugins and mods.', 'UnrealCore 與 Fancy 系列 Minecraft 插件、模組的說明文件。', 'UnrealCore 与 Fancy 系列 Minecraft 插件、模组的说明文档。']) }}</p>
+      <p>{{ t(['Documentation for the UnrealCore and Fancy Minecraft plugins and mods.', 'UnrealCore 與 Fancy 系列 Minecraft 插件、模組的說明文件。', 'UnrealCore 与 Fancy 系列 Minecraft 插件、模组的说明文档。', 'UnrealCore と Fancy シリーズの Minecraft プラグイン・MOD のドキュメントです。', 'UnrealCore 및 Fancy 시리즈 Minecraft 플러그인과 모드의 문서입니다.']) }}</p>
       <div class="hero-actions">
-        <NuxtLink class="btn btn-primary" :to="unreal.path">{{ t(['Start with UnrealCore', '從 UnrealCore 開始', '从 UnrealCore 开始']) }}</NuxtLink>
-        <a class="btn" :href="contact.forum" target="_blank" rel="noopener">{{ t(['Forum', '論壇', '论坛']) }}</a>
+        <NuxtLink class="btn btn-primary" :to="unreal.path">{{ t(['Start with UnrealCore', '從 UnrealCore 開始', '从 UnrealCore 开始', 'UnrealCore から始める', 'UnrealCore로 시작하기']) }}</NuxtLink>
+        <a class="btn" :href="contact.forum" target="_blank" rel="noopener">{{ t(['Forum', '論壇', '论坛', 'フォーラム', '포럼']) }}</a>
         <a class="btn" :href="contact.discord" target="_blank" rel="noopener">Discord</a>
         <a class="btn" :href="contact.qq" target="_blank" rel="noopener">QQ</a>
       </div>

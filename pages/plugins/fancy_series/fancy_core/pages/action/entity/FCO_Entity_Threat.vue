@@ -1,38 +1,31 @@
 <script setup lang="ts">
-
+const { t } = useLang()
 </script>
 
 <template>
   <p class="text-4xl dark:text-white">Threat</p>
-  <p class="text-2xl text-red-500">動作: 仇恨值</p>
-  <p class="text-2xl text-red-500">Action: Threat</p>
+  <p class="text-2xl text-red-500">{{ t(['Action: Threat', '動作: 仇恨值', '动作: 仇恨值', 'アクション: ヘイト値', '액션: 위협 수준']) }}</p>
   <hr class="h-px my-8 bg-gray-200 border-0 dark:bg-gray-700">
-  <p class="text-2xl dark:text-white">需要MythicMobs</p>
-  <p class="text-2xl dark:text-white">Requires MythicMobs</p>
-  <p class="text-2xl dark:text-white">對指定生物增加對目標玩家的仇很值。</p>
-  <p class="text-2xl dark:text-white">It is worth increasing the hatred of the target player against the specified creature.</p>
+  <p class="text-2xl dark:text-white">{{ t(['Requires MythicMobs', '需要MythicMobs', '需要MythicMobs', 'MythicMobs が必要です', 'MythicMobs가 필요합니다']) }}</p>
+  <p class="text-2xl dark:text-white">{{ t(['Increase the threat a mob has towards the target player.', '增加指定生物對目標玩家的仇恨值。', '增加指定生物对目标玩家的仇恨值。', '指定したモブの、対象プレイヤーへのヘイト値を増やします。', '지정한 생물이 대상 플레이어에게 갖는 위협 수준을 높입니다.']) }}</p>
 
-  <p class="text-3xl text-red-500 pt-10">屬性Attributes</p>
+  <p class="text-3xl text-red-500 pt-10">{{ t(['Attributes', '屬性', '属性', '属性', '속성']) }}</p>
   <div class="relative overflow-x-auto shadow-md sm:rounded-lg">
     <table class="w-full text-sm text-left text-gray-500 dark:text-gray-400">
       <thead class="text-xs text-gray-700 bg-gray-50 dark:bg-gray-700 dark:text-gray-400">
 
       <tr>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">屬性名稱</p>
-          <p class="text-base dark:text-white">Attribute</p>
+          <p class="text-base dark:text-white">{{ t(['Attribute', '屬性名稱', '属性名称', '属性名', '속성 이름']) }}</p>
         </th>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">縮寫</p>
-          <p class="text-base dark:text-white">Aliases</p>
+          <p class="text-base dark:text-white">{{ t(['Aliases', '縮寫', '缩写', '省略形', '약어']) }}</p>
         </th>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">描述</p>
-          <p class="text-base dark:text-white">Description</p>
+          <p class="text-base dark:text-white">{{ t(['Description', '描述', '描述', '説明', '설명']) }}</p>
         </th>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">預設值</p>
-          <p class="text-base dark:text-white">Default</p>
+          <p class="text-base dark:text-white">{{ t(['Default', '預設值', '默认值', 'デフォルト値', '기본값']) }}</p>
         </th>
       </tr>
 
@@ -47,8 +40,7 @@
           <p class="text-base dark:text-white">a</p>
         </td>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">量.</p>
-          <p class="text-base dark:text-white">the amount.</p>
+          <p class="text-base dark:text-white">{{ t(['The amount.', '量。', '量。', '量。', '양.']) }}</p>
         </td>
         <td class="px-6 py-4">
           <p class="text-base dark:text-white">1</p>
@@ -61,7 +53,7 @@
   </div>
 
 
-  <p class="text-3xl text-red-500 pt-10">範例Examples</p>
+  <p class="text-3xl text-red-500 pt-10">{{ t(['Examples', '範例', '示例', '例', '예시']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">Swordman_Provoke:
   Action:

@@ -1,36 +1,30 @@
 <script setup lang="ts">
-
+const { t } = useLang()
 </script>
 
 <template>
-  <p class="text-4xl dark:text-white">Item</p>
-  <p class="text-2xl text-red-500">動作: 物品</p>
-  <p class="text-2xl text-red-500">Action: Item</p>
+  <p class="text-4xl dark:text-white">{{ t(['Item', '物品', '物品', 'アイテム', '아이템']) }}</p>
+  <p class="text-2xl text-red-500">{{ t(['Action: Item', '動作: 物品', '动作: 物品', 'アクション: アイテム', '액션: 아이템']) }}</p>
   <hr class="h-px my-8 bg-gray-200 border-0 dark:bg-gray-700">
-  <p class="text-2xl dark:text-white">物品相關的操作.</p>
-  <p class="text-2xl dark:text-white">Item-related operations.</p>
+  <p class="text-2xl dark:text-white">{{ t(['Item operations.', '物品相關的操作。', '物品相关的操作。', 'アイテム関連の操作。', '아이템 관련 작업.']) }}</p>
 
-  <p class="text-3xl text-red-500 pt-10">屬性Attributes</p>
+  <p class="text-3xl text-red-500 pt-10">{{ t(['Attributes', '屬性', '属性', '属性', '속성']) }}</p>
   <div class="relative overflow-x-auto shadow-md sm:rounded-lg">
     <table class="w-full text-sm text-left text-gray-500 dark:text-gray-400">
       <thead class="text-xs text-gray-700 bg-gray-50 dark:bg-gray-700 dark:text-gray-400">
 
       <tr>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">屬性名稱</p>
-          <p class="text-base dark:text-white">Attribute</p>
+          <p class="text-base dark:text-white">{{ t(['Attribute', '屬性名稱', '属性名称', '属性名', '속성 이름']) }}</p>
         </th>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">縮寫</p>
-          <p class="text-base dark:text-white">Aliases</p>
+          <p class="text-base dark:text-white">{{ t(['Aliases', '縮寫', '缩写', '省略形', '약어']) }}</p>
         </th>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">描述</p>
-          <p class="text-base dark:text-white">Description</p>
+          <p class="text-base dark:text-white">{{ t(['Description', '描述', '描述', '説明', '설명']) }}</p>
         </th>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">預設值</p>
-          <p class="text-base dark:text-white">Default</p>
+          <p class="text-base dark:text-white">{{ t(['Default', '預設值', '默认值', 'デフォルト値', '기본값']) }}</p>
         </th>
       </tr>
 
@@ -45,8 +39,7 @@
           <p class="text-base dark:text-white">iid</p>
         </td>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">物品的ID。(類別.物品名稱)</p>
-          <p class="text-base dark:text-white">The ID of the item. (Category. Item name)</p>
+          <p class="text-base dark:text-white">{{ t(['The item ID. (Category.Item name)', '物品的ID。(類別.物品名稱)', '物品的ID。(类别.物品名称)', 'アイテムの ID。(カテゴリ.アイテム名)', '아이템 ID. (분류.아이템 이름)']) }}</p>
         </td>
         <td class="px-6 py-4">
           <p class="text-base dark:text-white">Default</p>
@@ -61,8 +54,7 @@
           <p class="text-base dark:text-white">a</p>
         </td>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">物品的數量。</p>
-          <p class="text-base dark:text-white">The number of items.</p>
+          <p class="text-base dark:text-white">{{ t(['The number of items.', '物品的數量。', '物品的数量。', 'アイテムの数。', '아이템 수량.']) }}</p>
         </td>
         <td class="px-6 py-4">
           <p class="text-base dark:text-white">1</p>
@@ -77,8 +69,7 @@
           <p class="text-base dark:text-white">r</p>
         </td>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">是否為移除物品。</p>
-          <p class="text-base dark:text-white">Whether it is a removal item.</p>
+          <p class="text-base dark:text-white">{{ t(['Whether to remove the item.', '是否為移除物品。', '是否为移除物品。', 'アイテムを取り除くかどうか。', '아이템을 제거할지 여부.']) }}</p>
         </td>
         <td class="px-6 py-4">
           <p class="text-base dark:text-white">false</p>
@@ -90,17 +81,15 @@
   </div>
 
 
-  <p class="text-3xl text-red-500 pt-10">範例Examples</p>
-  <p class="text-2xl dark:text-white">給予指定玩家兩個指定物品。</p>
-  <p class="text-2xl dark:text-white">Give the designated player two designated items.</p>
+  <p class="text-3xl text-red-500 pt-10">{{ t(['Examples', '範例', '示例', '例', '예시']) }}</p>
+  <p class="text-2xl dark:text-white">{{ t(['Give the player two of the item.', '給予指定玩家兩個指定物品。', '给予指定玩家两个指定物品。', '指定したプレイヤーに指定アイテムを 2 個与えます。', '지정한 플레이어에게 지정한 아이템 2개를 줍니다.']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">Item1:
   Action:
   - Item[ItemID=SkillEffect.Arrow1;a=2]</code>
   </pre>
 
-  <p class="text-2xl dark:text-white pt-5">移除指定玩家身上的指定兩個物品。</p>
-  <p class="text-2xl dark:text-white">Remove the specified two items from the specified player.</p>
+  <p class="text-2xl dark:text-white pt-5">{{ t(['Remove two of the item from the player.', '移除指定玩家身上的指定兩個物品。', '移除指定玩家身上的指定两个物品。', '指定したプレイヤーから指定アイテムを 2 個取り除きます。', '지정한 플레이어에게서 지정한 아이템 2개를 제거합니다.']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">Item2:
   Action:

@@ -1,14 +1,12 @@
 <script setup lang="ts">
-
+const { t } = useLang()
 </script>
 
 <template>
-  <p class="text-2xl dark:text-white">使用指令觸發，在頭上顯示表情符號。</p>
-  <p class="text-2xl dark:text-white">Use command trigger to display emoticons on the head.</p>
+  <p class="text-2xl dark:text-white">{{ t(['Show an emoji above the head with a command.', '使用指令觸發，在頭上顯示表情符號。', '使用指令触发，在头上显示表情符号。', 'コマンドで頭上に絵文字を表示します。', '명령어로 머리 위에 이모티콘을 표시합니다.']) }}</p>
 
-  <p class="text-2xl dark:text-white">Action:</p>
-  <p class="text-2xl dark:text-white">cast 指令等於!help才執行。</p>
-  <p class="text-2xl dark:text-white">The cast instruction is equal to !help before it is executed.</p>
+  <p class="text-2xl dark:text-white">{{ t(['Action:', '動作：', '动作：', 'アクション：', '액션:']) }}</p>
+  <p class="text-2xl dark:text-white">{{ t(['Only runs when the cast command is !help.', 'cast 指令等於!help才執行。', 'cast 指令等于!help才执行。', 'cast コマンドが !help のときだけ実行します。', 'cast 명령어가 !help일 때만 실행합니다.']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">EmojiHelpHD:
   Action:
@@ -74,7 +72,7 @@
   - FloatMessage[delete=true]</code>
   </pre>
 
-  <p class="text-2xl dark:text-white">Character:</p>
+  <p class="text-2xl dark:text-white">{{ t(['Characters:', '字元：', '字符：', 'キャラクター：', '문자:']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">#表情符號的顯示高度(以自身身高+0.5)
 #The display height of the emoji (with your own height +0.5)

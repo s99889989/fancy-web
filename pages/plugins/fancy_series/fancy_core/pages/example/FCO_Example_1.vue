@@ -1,16 +1,14 @@
 <script setup lang="ts">
-
+const { t } = useLang()
 </script>
 
 <template>
   <div class="dark:bg-dark">
-    <p class="text-2xl dark:text-white">攻擊顯示傷害。</p>
-    <p class="text-2xl dark:text-white">Attack shows damage.</p>
+    <p class="text-2xl dark:text-white">{{ t(['Show damage when attacking.', '攻擊顯示傷害。', '攻击显示伤害。', '攻撃時にダメージを表示します。', '공격할 때 피해를 표시합니다.']) }}</p>
 
-    <p class="text-2xl dark:text-white">Action:</p>
+    <p class="text-2xl dark:text-white">{{ t(['Action:', '動作：', '动作：', 'アクション：', '액션:']) }}</p>
     <hr class="h-px my-8 bg-gray-200 border-0 dark:bg-gray-700">
-    <p class="text-2xl dark:text-white">數字往上移動。</p>
-    <p class="text-2xl dark:text-white">The numbers move up.</p>
+    <p class="text-2xl dark:text-white">{{ t(['The numbers move up.', '數字往上移動。', '数字往上移动。', '数字が上に移動します。', '숫자가 위로 움직입니다.']) }}</p>
     <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">AttackDisplayUp:
   Action:
@@ -25,7 +23,7 @@ AttackDisplayUp-End:
   Action:
   - FloatMessage[deleteAll=true]</code>
   </pre>
-    <p class="text-2xl dark:text-white">Character:</p>
+    <p class="text-2xl dark:text-white">{{ t(['Characters:', '字元：', '字符：', 'キャラクター：', '문자:']) }}</p>
     <hr class="h-px my-8 bg-gray-200 border-0 dark:bg-gray-700">
     <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">#自己攻擊的傷害數字

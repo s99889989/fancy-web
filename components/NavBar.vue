@@ -23,12 +23,12 @@ onBeforeUnmount(() => { document.removeEventListener('click', close); document.r
       <NuxtLink to="/" class="brand"><img src="/icon.svg" alt="" width="28" height="28">FancyWeb</NuxtLink>
 
       <button type="button" class="nav-btn" :aria-expanded="open === 'products'" aria-controls="products-menu" @click="toggle('products')">
-        {{ t(['Docs', '文件', '文档']) }}
+        {{ t(['Docs', '文件', '文档', 'ドキュメント', '문서']) }}
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
       </button>
 
       <div class="site-header-end">
-        <a class="nav-btn nav-external" :href="contact.forum" target="_blank" rel="noopener">{{ t(['Forum', '論壇', '论坛']) }}</a>
+        <a class="nav-btn nav-external" :href="contact.forum" target="_blank" rel="noopener">{{ t(['Forum', '論壇', '论坛', 'フォーラム', '포럼']) }}</a>
         <a class="nav-btn nav-external" :href="contact.discord" target="_blank" rel="noopener">Discord</a>
         <a class="nav-btn nav-external" :href="contact.qq" target="_blank" rel="noopener">QQ</a>
         <div class="relative">
@@ -46,7 +46,7 @@ onBeforeUnmount(() => { document.removeEventListener('click', close); document.r
       </div>
     </div>
 
-    <nav v-show="open === 'products'" id="products-menu" class="menu-panel products-menu" :aria-label="t(['Products', '產品', '产品'])">
+    <nav v-show="open === 'products'" id="products-menu" class="menu-panel products-menu" :aria-label="t(['Products', '產品', '产品', '製品', '제품'])">
       <section v-for="kind in kinds" :key="kind.id" :class="`menu-${kind.id}`">
         <h2>{{ t(kind.label) }}</h2>
         <ul>
@@ -56,9 +56,9 @@ onBeforeUnmount(() => { document.removeEventListener('click', close); document.r
         </ul>
       </section>
       <section class="menu-contact">
-        <h2>{{ t(['Community', '社群', '社群']) }}</h2>
+        <h2>{{ t(['Community', '社群', '社群', 'コミュニティ', '커뮤니티']) }}</h2>
         <ul>
-          <li><a :href="contact.forum" target="_blank" rel="noopener">{{ t(['Forum', '論壇', '论坛']) }}</a></li>
+          <li><a :href="contact.forum" target="_blank" rel="noopener">{{ t(['Forum', '論壇', '论坛', 'フォーラム', '포럼']) }}</a></li>
           <li><a :href="contact.discord" target="_blank" rel="noopener">Discord</a></li>
           <li><a :href="contact.qq" target="_blank" rel="noopener">QQ</a></li>
         </ul>

@@ -1,23 +1,21 @@
 <script setup lang="ts">
 import {useCustomDisplayPages} from "~/stores/plugins/custom_display/useCustomDisplayPages";
 const customDisplayPages = useCustomDisplayPages();
+const { t } = useLang()
 </script>
 
 <template>
-  <p class="text-4xl dark:text-white">目標為座標</p>
-  <p class="text-2xl dark:text-white">Target as coordinates</p>
+  <p class="text-4xl dark:text-white">{{ t(['Targets a location', '目標為座標', '目标为座标', '対象が座標', '대상이 좌표']) }}</p>
 
   <div class="relative overflow-x-auto shadow-md sm:rounded-lg py-5">
     <table class="w-full text-left text-gray-500 dark:text-gray-400">
       <thead class="text-xs text-gray-700 uppercase bg-gray-50 dark:bg-gray-700 dark:text-gray-400">
       <tr>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base" >動作</p>
-          <p class="text-base" >Actions</p>
+          <p class="text-base" >{{ t(['Actions', '動作', '动作', 'アクション', '액션']) }}</p>
         </th>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base">描述</p>
-          <p class="text-base">Description</p>
+          <p class="text-base">{{ t(['Description', '描述', '描述', '説明', '설명']) }}</p>
         </th>
 
       </tr>
@@ -30,8 +28,7 @@ const customDisplayPages = useCustomDisplayPages();
 
         </th>
         <td class="px-6 py-4">
-          <p class="text-base">放置方塊。</p>
-          <p class="text-base">Place the block.</p>
+          <p class="text-base">{{ t(['Place a block.', '放置方塊。', '放置方块。', 'ブロックを設置します。', '블록을 설치합니다.']) }}</p>
         </td>
       </tr>
 
@@ -43,8 +40,7 @@ const customDisplayPages = useCustomDisplayPages();
 
         </th>
         <td class="px-6 py-4">
-          <p class="text-base">偽裝物品。</p>
-          <p class="text-base">The effect of placing items on the head of the armor stand.</p>
+          <p class="text-base">{{ t(['Disguised item, such as an item on an armor stand\'s head.', '偽裝物品。', '伪装物品。', '偽装アイテム。', '위장 아이템.']) }}</p>
         </td>
       </tr>
 
@@ -54,8 +50,7 @@ const customDisplayPages = useCustomDisplayPages();
 
         </th>
         <td class="px-6 py-4">
-          <p class="text-base">全息顯示。</p>
-          <p class="text-base">HolographicDisplays.</p>
+          <p class="text-base">{{ t(['Show a hologram.', '全息顯示。', '全息显示。', 'ホログラム表示。', '홀로그램 표시.']) }}</p>
         </td>
       </tr>
 
@@ -65,8 +60,7 @@ const customDisplayPages = useCustomDisplayPages();
 
         </th>
         <td class="px-6 py-4">
-          <p class="text-base">發出類似火把的亮光。</p>
-          <p class="text-base">Glows like a torch.</p>
+          <p class="text-base">{{ t(['Glows like a torch.', '發出類似火把的亮光。', '发出类似火把的亮光。', '松明のような光を発します。', '횃불 같은 빛을 냅니다.']) }}</p>
         </td>
       </tr>
 
@@ -76,8 +70,7 @@ const customDisplayPages = useCustomDisplayPages();
 
         </th>
         <td class="px-6 py-4">
-          <p class="text-base">ModelEngine實體。</p>
-          <p class="text-base">ModelEngine entity.</p>
+          <p class="text-base">{{ t(['ModelEngine entity.', 'ModelEngine實體。', 'ModelEngine实体。', 'ModelEngine のエンティティ。', 'ModelEngine 엔티티.']) }}</p>
         </td>
       </tr>
 
@@ -87,8 +80,7 @@ const customDisplayPages = useCustomDisplayPages();
 
         </th>
         <td class="px-6 py-4">
-          <p class="text-base">粒子。</p>
-          <p class="text-base">Particle</p>
+          <p class="text-base">{{ t(['Particles.', '粒子。', '粒子。', 'パーティクル。', '파티클.']) }}</p>
         </td>
       </tr>
 
@@ -98,8 +90,7 @@ const customDisplayPages = useCustomDisplayPages();
 
         </th>
         <td class="px-6 py-4">
-          <p class="text-base">聲音。</p>
-          <p class="text-base">Sound</p>
+          <p class="text-base">{{ t(['Sound.', '聲音。', '声音。', 'サウンド。', '소리.']) }}</p>
         </td>
       </tr>
 

@@ -1,16 +1,14 @@
 <script setup lang="ts">
 import {useFancyCorePages} from "~/stores/plugins/fancy_series/fancy_core/useFancyCorePages";
 const fancyCoreSidebar = useFancyCorePages();
+const { t } = useLang()
 </script>
 
 <template>
-  <p class="text-2xl dark:text-white">在ActionBar顯示個人血量和魔量。</p>
-  <p class="text-2xl dark:text-white">Show personal health and magic power in ActionBar.</p>
-  <p class="text-2xl dark:text-white">Action:</p>
-  <p class="text-2xl dark:text-white">在登入時開啟，在登出後關閉。</p>
-  <p class="text-2xl dark:text-white">在按下F鍵時關閉，再按下F鍵時開啟。</p>
-  <p class="text-2xl dark:text-white">Turn on when logging in, and turn off after logging out.</p>
-  <p class="text-2xl dark:text-white">Turn off when the F key is pressed, and turn on when the F key is pressed again.</p>
+  <p class="text-2xl dark:text-white">{{ t(['Show your health and mana in the ActionBar.', '在ActionBar顯示個人血量和魔量。', '在ActionBar显示个人血量和魔量。', 'ActionBar に自分の体力とマナを表示します。', 'ActionBar에 자신의 체력과 마나를 표시합니다.']) }}</p>
+  <p class="text-2xl dark:text-white">{{ t(['Action:', '動作：', '动作：', 'アクション：', '액션:']) }}</p>
+  <p class="text-2xl dark:text-white">{{ t(['Turn on when logging in and off when logging out.', '在登入時開啟，在登出後關閉。', '在登录时开启，在登出后关闭。', 'ログイン時に開始し、ログアウト時に停止します。', '접속할 때 켜고 접속을 종료할 때 끕니다.']) }}</p>
+  <p class="text-2xl dark:text-white">{{ t(['Press F to turn it off, and press F again to turn it on.', '在按下F鍵時關閉，再按下F鍵時開啟。', '在按下F键时关闭，再按下F键时开启。', 'F キーを押すとオフになり、もう一度押すとオンになります。', 'F 키를 누르면 꺼지고, 다시 누르면 켜집니다.']) }}</p>
   <hr class="h-px my-8 bg-gray-200 border-0 dark:bg-gray-700">
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">Action:

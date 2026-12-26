@@ -1,27 +1,24 @@
 <script setup lang="ts">
-
+const { t } = useLang()
 </script>
 
 <template>
-  <p class="text-4xl dark:text-white">Convert</p>
+  <p class="text-4xl dark:text-white">{{ t(['Convert', '轉換', '转换', '変換', '변환']) }}</p>
 
-  <p class="text-3xl text-red-500 mt-5">字的轉換Word conversion</p>
-  <p class="text-2xl dark:text-white">對內容做變換。</p>
-  <p class="text-2xl dark:text-white">Change the content.</p>
+  <p class="text-3xl text-red-500 mt-5">{{ t(['Text conversion', '字的轉換', '字的转换', '文字の変換', '글자 변환']) }}</p>
+  <p class="text-2xl dark:text-white">{{ t(['Convert the content.', '對內容做變換。', '对内容做变换。', '内容を変換します。', '내용을 변환합니다.']) }}</p>
 
-  <p class="text-3xl dark:text-white mt-5">屬性Attributes</p>
+  <p class="text-3xl dark:text-white mt-5">{{ t(['Attributes', '屬性', '属性', '属性', '속성']) }}</p>
   <div class="relative overflow-x-auto shadow-md sm:rounded-lg">
     <table class="w-full text-sm text-left text-gray-500 dark:text-gray-400">
       <thead class="text-xs text-gray-700 bg-gray-50 dark:bg-gray-700 dark:text-gray-400">
 
       <tr>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">屬性名稱</p>
-          <p class="text-base dark:text-white">Attribute</p>
+          <p class="text-base dark:text-white">{{ t(['Attribute', '屬性名稱', '属性名称', '属性名', '속성 이름']) }}</p>
         </th>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">描述</p>
-          <p class="text-base dark:text-white">Description</p>
+          <p class="text-base dark:text-white">{{ t(['Description', '描述', '描述', '説明', '설명']) }}</p>
         </th>
       </tr>
 
@@ -33,8 +30,7 @@
           <p class="text-base dark:text-white">Function</p>
         </th>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">要使用的轉換功能。</p>
-          <p class="text-base dark:text-white">The conversion function to be used.</p>
+          <p class="text-base dark:text-white">{{ t(['The conversion function to use.', '要使用的轉換功能。', '要使用的转换功能。', '使用する変換機能。', '사용할 변환 기능.']) }}</p>
         </td>
       </tr>
 
@@ -43,8 +39,7 @@
           <p class="text-base dark:text-white">message</p>
         </th>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">要轉換的內容。</p>
-          <p class="text-base dark:text-white">The content to be converted.</p>
+          <p class="text-base dark:text-white">{{ t(['The content to convert.', '要轉換的內容。', '要转换的内容。', '変換する内容。', '변환할 내용.']) }}</p>
         </td>
       </tr>
 
@@ -52,19 +47,17 @@
     </table>
   </div>
 
-  <p class="text-3xl dark:text-white mt-5">功能Features</p>
+  <p class="text-3xl dark:text-white mt-5">{{ t(['Functions', '功能', '功能', '機能', '기능']) }}</p>
   <div class="relative overflow-x-auto shadow-md sm:rounded-lg">
     <table class="w-full text-sm text-left text-gray-500 dark:text-gray-400">
       <thead class="text-xs text-gray-700 bg-gray-50 dark:bg-gray-700 dark:text-gray-400">
 
       <tr>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">功能名稱</p>
-          <p class="text-base dark:text-white">Function</p>
+          <p class="text-base dark:text-white">{{ t(['Function', '功能名稱', '功能名称', '機能名', '기능 이름']) }}</p>
         </th>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">描述</p>
-          <p class="text-base dark:text-white">Description</p>
+          <p class="text-base dark:text-white">{{ t(['Description', '描述', '描述', '説明', '설명']) }}</p>
         </th>
       </tr>
 
@@ -76,8 +69,7 @@
           <p class="text-base dark:text-white">Contain</p>
         </th>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">只要包含該內容，就把指定字，轉換成指定內容。</p>
-          <p class="text-base dark:text-white">As long as the content is included, the specified word is converted into the specified content.</p>
+          <p class="text-base dark:text-white">{{ t(['If the content contains the given text, that text is replaced.', '只要包含該內容，就把指定字，轉換成指定內容。', '只要包含该内容，就把指定字，转换成指定内容。', '指定した内容が含まれていれば、その文字を指定した内容に変換します。', '지정한 내용이 포함되어 있으면 그 글자를 지정한 내용으로 바꿉니다.']) }}</p>
         </td>
       </tr>
 
@@ -86,8 +78,7 @@
           <p class="text-base dark:text-white">ContainAll</p>
         </th>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">只要包含該內容，就全部內容轉換成指定內容。</p>
-          <p class="text-base dark:text-white">As long as the content is included, the entire content is converted to the specified content.</p>
+          <p class="text-base dark:text-white">{{ t(['If the content contains the given text, the whole content is replaced.', '只要包含該內容，就全部內容轉換成指定內容。', '只要包含该内容，就全部内容转换成指定内容。', '指定した内容が含まれていれば、全体を指定した内容に変換します。', '지정한 내용이 포함되어 있으면 전체를 지정한 내용으로 바꿉니다.']) }}</p>
         </td>
       </tr>
 
@@ -96,8 +87,7 @@
           <p class="text-base dark:text-white">ExSame</p>
         </th>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">整個內容完全相同，就轉換成指定內容。</p>
-          <p class="text-base dark:text-white">If the entire content is exactly the same, it is converted to the specified content.</p>
+          <p class="text-base dark:text-white">{{ t(['If the whole content is exactly the same, it is replaced.', '整個內容完全相同，就轉換成指定內容。', '整个内容完全相同，就转换成指定内容。', '内容が完全に一致すれば、指定した内容に変換します。', '내용이 완전히 같으면 지정한 내용으로 바꿉니다.']) }}</p>
         </td>
       </tr>
 
@@ -106,8 +96,7 @@
           <p class="text-base dark:text-white">ConverHead</p>
         </th>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">只要字首包含指定字，就轉換成指定內容。</p>
-          <p class="text-base dark:text-white">As long as the prefix contains the specified word, it will be converted into the specified content.</p>
+          <p class="text-base dark:text-white">{{ t(['If the first character matches, it is replaced.', '只要字首包含指定字，就轉換成指定內容。', '只要字首包含指定字，就转换成指定内容。', '先頭が指定した文字なら、指定した内容に変換します。', '첫 글자가 지정한 글자이면 지정한 내용으로 바꿉니다.']) }}</p>
         </td>
       </tr>
 
@@ -116,8 +105,7 @@
           <p class="text-base dark:text-white">ConverUnits</p>
         </th>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">只要內容的單位數字，包含指定內容，就轉成指定內容。</p>
-          <p class="text-base dark:text-white">As long as the unit number of the content contains the specified content, it will be converted to the specified content.</p>
+          <p class="text-base dark:text-white">{{ t(['If the ones digit matches, it is replaced.', '只要內容的單位數字，包含指定內容，就轉成指定內容。', '只要内容的单位数字，包含指定内容，就转成指定内容。', '内容の一の位が指定した内容なら、指定した内容に変換します。', '내용의 일의 자리에 지정한 내용이 있으면 지정한 내용으로 바꿉니다.']) }}</p>
         </td>
       </tr>
 
@@ -126,8 +114,7 @@
           <p class="text-base dark:text-white">ConverDouble</p>
         </th>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">只要內容的雙位數字，包含指定內容，就轉成指定內容。</p>
-          <p class="text-base dark:text-white">As long as the double-digit number of the content contains the specified content, it will be converted to the specified content.</p>
+          <p class="text-base dark:text-white">{{ t(['If the tens digit matches, it is replaced.', '只要內容的雙位數字，包含指定內容，就轉成指定內容。', '只要内容的双位数字，包含指定内容，就转成指定内容。', '内容の十の位が指定した内容なら、指定した内容に変換します。', '내용의 십의 자리에 지정한 내용이 있으면 지정한 내용으로 바꿉니다.']) }}</p>
         </td>
       </tr>
 
@@ -136,8 +123,7 @@
           <p class="text-base dark:text-white">ConverAddRL</p>
         </th>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">在每個字的兩邊加上想要加的內容。</p>
-          <p class="text-base dark:text-white">Add the content you want to add on both sides of each word.</p>
+          <p class="text-base dark:text-white">{{ t(['Add text on both sides of each character.', '在每個字的兩邊加上想要加的內容。', '在每个字的两边加上想要加的内容。', '各文字の両側に指定した内容を追加します。', '각 글자의 양쪽에 원하는 내용을 추가합니다.']) }}</p>
         </td>
       </tr>
 
@@ -145,11 +131,9 @@
     </table>
   </div>
 
-  <p class="text-3xl text-red-500 mt-10">範例Examples</p>
-  <p class="text-2xl dark:text-white mt-5">如果自內容，有包含a就把a轉成b，有包含d就轉成c。</p>
-  <p class="text-2xl dark:text-white">例如：adidas  ->   bdicbs</p>
-  <p class="text-2xl dark:text-white">If the content of your own name contains a, convert a to b, and convert d to c.</p>
-  <p class="text-2xl dark:text-white">Example: adidas  -->  bdicbs</p>
+  <p class="text-3xl text-red-500 mt-10">{{ t(['Examples', '範例', '示例', '例', '예시']) }}</p>
+  <p class="text-2xl dark:text-white mt-5">{{ t(['Every a in the content becomes b, and every d becomes c.', '如果內容有包含a就把a轉成b，有包含d就轉成c。', '如果内容有包含a就把a转成b，有包含d就转成c。', '内容に a が含まれていれば b に、d が含まれていれば c に変換します。', '내용에 a가 있으면 b로, d가 있으면 c로 바꿉니다.']) }}</p>
+  <p class="text-2xl dark:text-white">{{ t(['Example: adidas -> bdicbs', '例如：adidas -> bdicbs', '例如：adidas -> bdicbs', '例: adidas -> bdicbs', '예: adidas -> bdicbs']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">self_conver_name:
   message:
@@ -157,10 +141,8 @@
   - Conver[function=Contain;m=a>b,d>c]</code>
   </pre>
 
-  <p class="text-2xl dark:text-white mt-5">如果內容，有包含a就內把容轉成c。</p>
-  <p class="text-2xl dark:text-white">例如：adidas  ->   c</p>
-  <p class="text-2xl dark:text-white">If the content of one's own name contains a, convert the content to c.</p>
-  <p class="text-2xl dark:text-white">Example: adidas  ->  c</p>
+  <p class="text-2xl dark:text-white mt-5">{{ t(['If the content contains a, the whole content becomes c.', '如果內容有包含a，就把內容轉成c。', '如果内容有包含a，就把内容转成c。', '内容に a が含まれていれば、全体を c に変換します。', '내용에 a가 있으면 내용을 c로 바꿉니다.']) }}</p>
+  <p class="text-2xl dark:text-white">{{ t(['Example: adidas -> c', '例如：adidas -> c', '例如：adidas -> c', '例: adidas -> c', '예: adidas -> c']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">self_converAll_name:
   message:
@@ -168,12 +150,9 @@
   - Conver[function=ContainAll;m=a>c]</code>
   </pre>
 
-  <p class="text-2xl dark:text-white mt-5">如果內容只有a，就把內容轉成c。</p>
-  <p class="text-2xl dark:text-white">例如：adidas  ->   adidas</p>
-  <p class="text-2xl dark:text-white">例如：a  ->   c</p>
-  <p class="text-2xl dark:text-white">If the content is only a, convert the content to c.</p>
-  <p class="text-2xl dark:text-white">Example: adidas  ->  adidas</p>
-  <p class="text-2xl dark:text-white">Example: a  ->  c</p>
+  <p class="text-2xl dark:text-white mt-5">{{ t(['If the content is only a, it becomes c.', '如果內容只有a，就把內容轉成c。', '如果内容只有a，就把内容转成c。', '内容が a だけなら c に変換します。', '내용이 a뿐이면 c로 바꿉니다.']) }}</p>
+  <p class="text-2xl dark:text-white">{{ t(['Example: adidas -> adidas', '例如：adidas -> adidas', '例如：adidas -> adidas', '例: adidas -> adidas', '예: adidas -> adidas']) }}</p>
+  <p class="text-2xl dark:text-white">{{ t(['Example: a -> c', '例如：a -> c', '例如：a -> c', '例: a -> c', '예: a -> c']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">self_exSame_name:
   message:
@@ -181,10 +160,8 @@
   - Conver[function=ExSame;m=a>c]</code>
   </pre>
 
-  <p class="text-2xl dark:text-white mt-5">如果內容的字首是a，就把a轉成c。</p>
-  <p class="text-2xl dark:text-white">例如：adidas  ->   cdidas</p>
-  <p class="text-2xl dark:text-white">If the prefix of your name is a, change a to c.</p>
-  <p class="text-2xl dark:text-white">Example: adidas  ->  cdidas</p>
+  <p class="text-2xl dark:text-white mt-5">{{ t(['If the content starts with a, that a becomes c.', '如果內容的字首是a，就把a轉成c。', '如果内容的字首是a，就把a转成c。', '内容の先頭が a なら、その a を c に変換します。', '내용의 첫 글자가 a이면 그 a를 c로 바꿉니다.']) }}</p>
+  <p class="text-2xl dark:text-white">{{ t(['Example: adidas -> cdidas', '例如：adidas -> cdidas', '例如：adidas -> cdidas', '例: adidas -> cdidas', '예: adidas -> cdidas']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">self_converHead_name:
   message:
@@ -192,10 +169,8 @@
   - Conver[function=ConverHead;m=a>c]</code>
   </pre>
 
-  <p class="text-2xl dark:text-white mt-5">如果內容的單位數包含a或b就轉換，不包含字首。</p>
-  <p class="text-2xl dark:text-white">例如：adidas  ->   adidcs</p>
-  <p class="text-2xl dark:text-white">If the unit number of the content contains a or b, it is converted, excluding the prefix.</p>
-  <p class="text-2xl dark:text-white">Example: adidas  ->   adidcs</p>
+  <p class="text-2xl dark:text-white mt-5">{{ t(['Converts a or b in the ones place, not counting the first character.', '如果內容的單位數包含a或b就轉換，不包含字首。', '如果内容的单位数包含a或b就转换，不包含字首。', '一の位の文字が a または b なら変換します。先頭の文字は含みません。', '일의 자리에 a나 b가 있으면 변환하며, 첫 글자는 제외합니다.']) }}</p>
+  <p class="text-2xl dark:text-white">{{ t(['Example: adidas -> adidcs', '例如：adidas -> adidcs', '例如：adidas -> adidcs', '例: adidas -> adidcs', '예: adidas -> adidcs']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">self_converUnits_name:
   message:
@@ -203,10 +178,8 @@
   - Conver[function=ConverHead;m=a>c,m=b>d]</code>
   </pre>
 
-  <p class="text-2xl dark:text-white mt-5">如果內容的雙位數包含a或b就轉換，不包含字首。</p>
-  <p class="text-2xl dark:text-white">例如：playerwalk  ->   playerwclk</p>
-  <p class="text-2xl dark:text-white">If the double-digit number of the content contains a or b, it is converted, excluding the prefix.</p>
-  <p class="text-2xl dark:text-white">Example: playerwalk  ->   playerwclk</p>
+  <p class="text-2xl dark:text-white mt-5">{{ t(['Converts a or b in the tens place, not counting the first character.', '如果內容的雙位數包含a或b就轉換，不包含字首。', '如果内容的双位数包含a或b就转换，不包含字首。', '十の位の文字が a または b なら変換します。先頭の文字は含みません。', '십의 자리에 a나 b가 있으면 변환하며, 첫 글자는 제외합니다.']) }}</p>
+  <p class="text-2xl dark:text-white">{{ t(['Example: playerwalk -> playerwclk', '例如：playerwalk -> playerwclk', '例如：playerwalk -> playerwclk', '例: playerwalk -> playerwclk', '예: playerwalk -> playerwclk']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">self_converDouble_name:
   message:
@@ -214,10 +187,8 @@
   - Conver[function=ConverDouble;m=a>c,m=b>d]</code>
   </pre>
 
-  <p class="text-2xl dark:text-white mt-5">在每個字的左右邊加上字。(左邊為小字體，右邊為比較大的字體(中文等字體))</p>
-  <p class="text-2xl dark:text-white">例如：你知道adidas是什麼  ->   x你kx知kx道kyazydzyizydzyazyszx是kx什kx麼k</p>
-  <p class="text-2xl dark:text-white">Add words to the left and right of each word. (On the left is a small font, on the right is a larger font (Chinese and other fonts))</p>
-  <p class="text-2xl dark:text-white">Example:  你知道adidas是什麼  ->   x你kx知kx道kyazydzyizydzyazyszx是kx什kx麼k</p>
+  <p class="text-2xl dark:text-white mt-5">{{ t(['Add text to the left and right of each character. (Left is for narrow characters, right is for wide ones such as Chinese)', '在每個字的左右邊加上字。(左邊為小字體，右邊為比較大的字體(中文等字體))', '在每个字的左右边加上字。(左边为小字体，右边为比较大的字体(中文等字体))', '各文字の左右に文字を追加します。(左は小さい文字用、右は中国語などの大きい文字用)', '각 글자의 좌우에 글자를 추가합니다. (왼쪽은 작은 글꼴, 오른쪽은 중국어 같은 큰 글꼴용)']) }}</p>
+  <p class="text-2xl dark:text-white">{{ t(['Example: 你知道adidas是什麼 -> x你kx知kx道kyazydzyizydzyazyszx是kx什kx麼k', '例如：你知道adidas是什麼 -> x你kx知kx道kyazydzyizydzyazyszx是kx什kx麼k', '例如：你知道adidas是什麽 -> x你kx知kx道kyazydzyizydzyazyszx是kx什kx麽k', '例: 你知道adidas是什麼 -> x你kx知kx道kyazydzyizydzyazyszx是kx什kx麼k', '예: 你知道adidas是什麼 -> x你kx知kx道kyazydzyizydzyazyszx是kx什kx麼k']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">self_converAddRL_name:
   message:

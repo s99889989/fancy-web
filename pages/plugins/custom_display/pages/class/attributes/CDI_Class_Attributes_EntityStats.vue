@@ -1,31 +1,28 @@
 <script setup lang="ts">
-
+const { t } = useLang()
 </script>
 
 <template>
   <p class="text-4xl dark:text-white">EntityStats</p>
 
-  <p class="text-3xl text-red-500 mt-5">實體狀態EntityStats</p>
+  <p class="text-3xl text-red-500 mt-5">{{ t(['EntityStats', '實體狀態EntityStats', '实体状态EntityStats', 'エンティティステータス', '엔티티 능력치']) }}</p>
   <img loading="lazy" class="w-100" src="/plugins/custom_display/class/custom_display_class_4.png" alt="">
 
 
-  <p class="text-3xl text-red-500 mt-10">設定Config</p>
+  <p class="text-3xl text-red-500 mt-10">{{ t(['Configuration', '設定', '设置', '設定', '설정']) }}</p>
   <div class="relative overflow-x-auto shadow-md sm:rounded-lg">
     <table class="w-full text-sm text-left text-gray-500 dark:text-gray-400">
       <thead class="text-xs text-gray-700 bg-gray-50 dark:bg-gray-700 dark:text-gray-400">
 
       <tr>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">屬性名稱</p>
-          <p class="text-base dark:text-white">Attribute</p>
+          <p class="text-base dark:text-white">{{ t(['Attribute', '屬性名稱', '属性名称', '属性名', '속성 이름']) }}</p>
         </th>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">描述</p>
-          <p class="text-base dark:text-white">Description</p>
+          <p class="text-base dark:text-white">{{ t(['Description', '描述', '描述', '説明', '설명']) }}</p>
         </th>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">預設值</p>
-          <p class="text-base dark:text-white">Default</p>
+          <p class="text-base dark:text-white">{{ t(['Default', '預設值', '默认值', 'デフォルト値', '기본값']) }}</p>
         </th>
       </tr>
 
@@ -37,8 +34,7 @@
           <p class="text-base dark:text-white">Name</p>
         </th>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">增加的屬性名稱。</p>
-          <p class="text-base dark:text-white">The name of the added attribute.</p>
+          <p class="text-base dark:text-white">{{ t(['The name of the attribute to add.', '增加的屬性名稱。', '增加的属性名称。', '増やす属性の名前。', '추가할 속성 이름.']) }}</p>
         </td>
         <td class="px-6 py-4">
           <p class="text-base dark:text-white">none</p>
@@ -50,8 +46,7 @@
           <p class="text-base dark:text-white">formula</p>
         </th>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">屬性的公式。</p>
-          <p class="text-base dark:text-white">The formula of the attribute.</p>
+          <p class="text-base dark:text-white">{{ t(['The formula of the attribute.', '屬性的公式。', '属性的公式。', '属性の計算式。', '속성 공식.']) }}</p>
         </td>
         <td class="px-6 py-4">
           <p class="text-base dark:text-white">0</p>
@@ -63,8 +58,7 @@
           <a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/attribute/Attribute.html" target="_blank" class="text-base dark:text-white">inherit</a>
         </th>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">原版的屬性名稱.</p>
-          <p class="text-base dark:text-white">The original attribute name.</p>
+          <p class="text-base dark:text-white">{{ t(['The vanilla attribute name.', '原版的屬性名稱。', '原版的属性名称。', 'バニラの属性名。', '바닐라 속성 이름.']) }}</p>
         </td>
         <td class="px-6 py-4">
           <p class="text-base dark:text-white">none</p>
@@ -76,8 +70,7 @@
           <a href="https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/attribute/AttributeModifier.Operation.html" target="_blank" class="text-base dark:text-white">operation</a>
         </th>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">要對原版屬性進行的操作。</p>
-          <p class="text-base dark:text-white">The operation to be performed on the original properties.</p>
+          <p class="text-base dark:text-white">{{ t(['The operation applied to the vanilla attribute.', '要對原版屬性進行的操作。', '要对原版属性进行的操作。', 'バニラの属性に対する操作。', '바닐라 속성에 적용할 작업.']) }}</p>
         </td>
         <td class="px-6 py-4">
           <p class="text-base dark:text-white">none</p>
@@ -89,7 +82,7 @@
   </div>
 
 
-  <p class="text-3xl text-red-500 mt-10">範例Examples</p>
+  <p class="text-3xl text-red-500 mt-10">{{ t(['Examples', '範例', '示例', '例', '예시']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">#必須跟文件名稱相同。
 #Must be the same as the file name.

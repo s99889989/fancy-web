@@ -1,38 +1,31 @@
 <script setup lang="ts">
-
+const { t } = useLang()
 </script>
 
 <template>
   <p class="text-4xl dark:text-white">AttributePoint</p>
-  <p class="text-2xl text-red-500">動作: 屬性點</p>
-  <p class="text-2xl text-red-500">Action: AttributePoint</p>
+  <p class="text-2xl text-red-500">{{ t(['Action: AttributePoint', '動作: 屬性點', '动作: 属性点', 'アクション: ステータスポイント', '액션: 능력치 포인트']) }}</p>
   <hr class="h-px my-8 bg-gray-200 border-0 dark:bg-gray-700">
-  <p class="text-2xl dark:text-white">屬性點的修改.</p>
-  <p class="text-2xl dark:text-white">人物的一項統計屬性，可以把此屬性的佔位符放到Damage動作，來增加技能攻擊。</p>
-  <p class="text-2xl dark:text-white">Modification of attribute points.</p>
-  <p class="text-2xl dark:text-white">A statistical attribute of a character. You can put the placeholder of this attribute in the Damage action to increase the skill attack.</p>
+  <p class="text-2xl dark:text-white">{{ t(['Change attribute points.', '屬性點的修改。', '属性点的修改。', 'ステータスポイントを変更します。', '능력치 포인트를 변경합니다.']) }}</p>
+  <p class="text-2xl dark:text-white">{{ t(['A character statistic. Put its placeholder in the Damage action to increase skill damage.', '人物的一項統計屬性，可以把此屬性的佔位符放到Damage動作，來增加技能攻擊。', '人物的一项统计属性，可以把此属性的占位符放到Damage动作，来增加技能攻击。', 'キャラクターの統計ステータスです。このプレースホルダーを Damage アクションに入れるとスキル攻撃を強化できます。', '캐릭터의 통계 능력치입니다. 이 플레이스홀더를 Damage 액션에 넣어 스킬 공격을 높일 수 있습니다.']) }}</p>
 
-  <p class="text-3xl text-red-500 pt-10">屬性Attributes</p>
+  <p class="text-3xl text-red-500 pt-10">{{ t(['Attributes', '屬性', '属性', '属性', '속성']) }}</p>
   <div class="relative overflow-x-auto shadow-md sm:rounded-lg">
     <table class="w-full text-sm text-left text-gray-500 dark:text-gray-400">
       <thead class="text-xs text-gray-700 bg-gray-50 dark:bg-gray-700 dark:text-gray-400">
 
       <tr>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">屬性名稱</p>
-          <p class="text-base dark:text-white">Attribute</p>
+          <p class="text-base dark:text-white">{{ t(['Attribute', '屬性名稱', '属性名称', '属性名', '속성 이름']) }}</p>
         </th>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">縮寫</p>
-          <p class="text-base dark:text-white">Aliases</p>
+          <p class="text-base dark:text-white">{{ t(['Aliases', '縮寫', '缩写', '省略形', '약어']) }}</p>
         </th>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">描述</p>
-          <p class="text-base dark:text-white">Description</p>
+          <p class="text-base dark:text-white">{{ t(['Description', '描述', '描述', '説明', '설명']) }}</p>
         </th>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">預設值</p>
-          <p class="text-base dark:text-white">Default</p>
+          <p class="text-base dark:text-white">{{ t(['Default', '預設值', '默认值', 'デフォルト値', '기본값']) }}</p>
         </th>
       </tr>
 
@@ -47,12 +40,10 @@
           <p class="text-base dark:text-white"></p>
         </td>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">點數的類型.</p>
-          <p class="text-base dark:text-white">The type of points.</p>
+          <p class="text-base dark:text-white">{{ t(['The type of points.', '點數的類型。', '点数的类型。', 'ポイントの種類。', '포인트 종류.']) }}</p>
         </td>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">無</p>
-          <p class="text-base dark:text-white">None</p>
+          <p class="text-base dark:text-white">{{ t(['None', '無', '无', 'なし', '없음']) }}</p>
         </td>
       </tr>
 
@@ -64,8 +55,7 @@
           <p class="text-base dark:text-white"></p>
         </td>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">量.</p>
-          <p class="text-base dark:text-white">the amount.</p>
+          <p class="text-base dark:text-white">{{ t(['The amount.', '量。', '量。', '量。', '양.']) }}</p>
         </td>
         <td class="px-6 py-4">
           <p class="text-base dark:text-white">1</p>
@@ -78,7 +68,7 @@
   </div>
 
 
-  <p class="text-3xl text-red-500 pt-10">範例Examples</p>
+  <p class="text-3xl text-red-500 pt-10">{{ t(['Examples', '範例', '示例', '例', '예시']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">AttributePoint1:
   Action:

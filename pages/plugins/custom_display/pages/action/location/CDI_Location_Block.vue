@@ -1,36 +1,30 @@
 <script setup lang="ts">
-
+const { t } = useLang()
 </script>
 
 <template>
   <p class="text-4xl dark:text-white">Block</p>
-  <p class="text-2xl text-red-500">動作: 方塊</p>
-  <p class="text-2xl text-red-500">Action: Block</p>
+  <p class="text-2xl text-red-500">{{ t(['Action: Block', '動作: 方塊', '动作: 方块', 'アクション: ブロック', '액션: 블록']) }}</p>
   <hr class="h-px my-8 bg-gray-200 border-0 dark:bg-gray-700">
-  <p class="text-2xl dark:text-white">在指定位置放置方塊。</p>
-  <p class="text-2xl dark:text-white">Place the square at the specified location.</p>
+  <p class="text-2xl dark:text-white">{{ t(['Place a block at the specified location.', '在指定位置放置方塊。', '在指定位置放置方块。', '指定した位置にブロックを設置します。', '지정한 위치에 블록을 설치합니다.']) }}</p>
 
-  <p class="text-3xl text-red-500 pt-10">屬性Attributes</p>
+  <p class="text-3xl text-red-500 pt-10">{{ t(['Attributes', '屬性', '属性', '属性', '속성']) }}</p>
   <div class="relative overflow-x-auto shadow-md sm:rounded-lg">
     <table class="w-full text-sm text-left text-gray-500 dark:text-gray-400">
       <thead class="text-xs text-gray-700 bg-gray-50 dark:bg-gray-700 dark:text-gray-400">
 
       <tr>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">屬性名稱</p>
-          <p class="text-base dark:text-white">Attribute</p>
+          <p class="text-base dark:text-white">{{ t(['Attribute', '屬性名稱', '属性名称', '属性名', '속성 이름']) }}</p>
         </th>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">縮寫</p>
-          <p class="text-base dark:text-white">Aliases</p>
+          <p class="text-base dark:text-white">{{ t(['Aliases', '縮寫', '缩写', '省略形', '약어']) }}</p>
         </th>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">描述</p>
-          <p class="text-base dark:text-white">Description</p>
+          <p class="text-base dark:text-white">{{ t(['Description', '描述', '描述', '説明', '설명']) }}</p>
         </th>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">預設值</p>
-          <p class="text-base dark:text-white">Default</p>
+          <p class="text-base dark:text-white">{{ t(['Default', '預設值', '默认值', 'デフォルト値', '기본값']) }}</p>
         </th>
       </tr>
 
@@ -45,12 +39,10 @@
           <p class="text-base dark:text-white">bdata</p>
         </td>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">方塊的類型。</p>
-          <p class="text-base dark:text-white">The type of block.</p>
+          <p class="text-base dark:text-white">{{ t(['The type of block.', '方塊的類型。', '方块的类型。', 'ブロックの種類。', '블록 종류.']) }}</p>
         </td>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">無</p>
-          <p class="text-base dark:text-white">None</p>
+          <p class="text-base dark:text-white">{{ t(['None', '無', '无', 'なし', '없음']) }}</p>
         </td>
       </tr>
 
@@ -62,14 +54,11 @@
           <p class="text-base dark:text-white"></p>
         </td>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">要使用的圖片類型，把圖片轉為方塊顯示。</p>
-          <p class="text-base dark:text-white">會依照Other/BlockColor.yml內的設定檔轉換。</p>
-          <p class="text-base dark:text-white">The type of picture you want to use, turn the picture into a square display.</p>
-          <p class="text-base dark:text-white">It will be converted according to the configuration file in Other/BlockColor.yml.</p>
+          <p class="text-base dark:text-white">{{ t(['The image to use. It is converted to blocks.', '要使用的圖片類型，把圖片轉為方塊顯示。', '要使用的图片类型，把图片转为方块显示。', '使用する画像。画像をブロックに変換して表示します。', '사용할 이미지. 이미지를 블록으로 바꿔 표시합니다.']) }}</p>
+          <p class="text-base dark:text-white">{{ t(['The conversion follows the settings in Other/BlockColor.yml.', '會依照Other/BlockColor.yml內的設定檔轉換。', '会依照Other/BlockColor.yml内的配置文件转换。', 'Other/BlockColor.yml の設定に従って変換されます。', 'Other/BlockColor.yml의 설정에 따라 변환됩니다.']) }}</p>
         </td>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">無</p>
-          <p class="text-base dark:text-white">None</p>
+          <p class="text-base dark:text-white">{{ t(['None', '無', '无', 'なし', '없음']) }}</p>
         </td>
       </tr>
 
@@ -81,8 +70,7 @@
           <p class="text-base dark:text-white">ira</p>
         </td>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">圖片要選轉的角度，基準目標(Self、Target)、是否加上基準目標仰角、是否加上基準目標面相角、X軸旋轉、Y軸旋轉、Z軸旋轉。(旋轉角為0~359)</p>
-          <p class="text-base dark:text-white">The angle at which the picture needs to be rotated, the reference target (Self, Target), whether to add the reference target elevation angle, whether to add the reference target surface phase angle, X-axis rotation, Y-axis rotation, Z-axis rotation. (The rotation angle is 0~359)</p>
+          <p class="text-base dark:text-white">{{ t(['Image rotation. In order: reference target (Self, Target), add the reference target\'s pitch, add the reference target\'s yaw, X rotation, Y rotation, Z rotation. (Angles are 0~359)', '圖片要選轉的角度，基準目標(Self、Target)、是否加上基準目標仰角、是否加上基準目標面相角、X軸旋轉、Y軸旋轉、Z軸旋轉。(旋轉角為0~359)', '图片要选转的角度，基准目标(Self、Target)、是否加上基准目标仰角、是否加上基准目标面相角、X轴旋转、Y轴旋转、Z轴旋转。(旋转角为0~359)', '画像の回転角度。順に、基準ターゲット(Self、Target)、基準ターゲットのピッチを加えるか、ヨーを加えるか、X 軸回転、Y 軸回転、Z 軸回転。(回転角は 0~359)', '이미지 회전 각도. 순서대로 기준 대상(Self, Target), 기준 대상의 피치 추가 여부, 요(Yaw) 추가 여부, X축 회전, Y축 회전, Z축 회전입니다. (회전 각도는 0~359)']) }}</p>
         </td>
         <td class="px-6 py-4">
           <p class="text-base dark:text-white">Self|true|true|0|0|0</p>
@@ -94,7 +82,7 @@
   </div>
 
 
-  <p class="text-3xl text-red-500 pt-10">範例Examples</p>
+  <p class="text-3xl text-red-500 pt-10">{{ t(['Examples', '範例', '示例', '例', '예시']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">DoorOpen3:
   Action:

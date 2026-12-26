@@ -1,23 +1,20 @@
 <script setup lang="ts">
-
+const { t } = useLang()
 </script>
 
 <template>
-  <p class="text-4xl dark:text-white">Example</p>
-  <p class="text-2xl dark:text-white">打開GUI並做一些操作。</p>
-  <p class="text-2xl dark:text-white">Open the GUI and do some operations.</p>
+  <p class="text-4xl dark:text-white">{{ t(['Example', '範例', '示例', '例', '예시']) }}</p>
+  <p class="text-2xl dark:text-white">{{ t(['Open a GUI and do things in it.', '打開GUI並做一些操作。', '打开GUI并做一些操作。', 'GUI を開いて操作します。', 'GUI를 열고 작업을 수행합니다.']) }}</p>
 
-  <p class="text-3xl text-red-500 mt-10">Action:</p>
+  <p class="text-3xl text-red-500 mt-10">{{ t(['Action:', '動作：', '动作：', 'アクション：', '액션:']) }}</p>
 
-  <p class="text-2xl dark:text-white">用指令觸發，打開GUI。</p>
-  <p class="text-2xl dark:text-white">Use the command to trigger and open the GUI.</p>
+  <p class="text-2xl dark:text-white">{{ t(['Open a GUI with a command.', '用指令觸發，打開GUI。', '用指令触发，打开GUI。', 'コマンドで GUI を開きます。', '명령어로 GUI를 엽니다.']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">Action:
 - Action[a=OpenExpGui] ~onCommand</code>
   </pre>
 
-  <p class="text-2xl dark:text-white">判斷指令為/cd cast expgui，並打開9格的介面。</p>
-  <p class="text-2xl dark:text-white">Judge the command as /cd cast expgui, and open the 9-frame interface.</p>
+  <p class="text-2xl dark:text-white">{{ t(['Check that the command is /cd cast expgui and open a 9-slot GUI.', '判斷指令為/cd cast expgui，並打開9格的介面。', '判断指令为/cd cast expgui，并打开9格的界面。', 'コマンドが /cd cast expgui かどうかを判定し、9 マスの GUI を開きます。', '명령어가 /cd cast expgui인지 판단하고 9칸 GUI를 엽니다.']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">OpenExpGui:
   Action:
@@ -26,7 +23,7 @@
   - Inventory[fc=gui;GuiID=Example]</code>
   </pre>
 
-  <p class="text-3xl text-red-500 mt-10">Character:</p>
+  <p class="text-3xl text-red-500 mt-10">{{ t(['Characters:', '字元：', '字符：', 'キャラクター：', '문자:']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">#最後使用的/cd cast ??指令內容
 #The last used /cd cast ?? command content
@@ -36,8 +33,7 @@ gui_command:
   </pre>
 
   <p class="text-3xl text-red-500 mt-10">GUI:</p>
-  <p class="text-2xl dark:text-white">顯示個人一些資訊，和左鍵點擊後頭上顯示表情符號(範例8)。</p>
-  <p class="text-2xl dark:text-white">Show some personal information, and left-click to show emoticons on the head (Example 8).</p>
+  <p class="text-2xl dark:text-white">{{ t(['Show some of your information. Left click to show an emoji above the head (example 8).', '顯示個人一些資訊，和左鍵點擊後頭上顯示表情符號(範例8)。', '显示个人一些信息，和左键点击后头上显示表情符号(示例8)。', '自分の情報を表示し、左クリックすると頭上に絵文字を表示します(例 8)。', '개인 정보를 표시하고, 왼쪽 클릭하면 머리 위에 이모티콘을 표시합니다(예시 8).']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">Title: 'Basic character status'
 

@@ -4,12 +4,8 @@ const display = {
   english: 'English',
   chinese_traditional: '繁體中文',
   chinese_simplified: '简体中文',
-}
-
-const attributes = {
-  english: { head: 'Attributes', attribute: 'Attribute', description: 'Description', example: 'Example', default: 'Default' },
-  chinese_traditional: { head: '屬性', attribute: '屬性名稱', description: '描述', example: '範例', default: '預設值' },
-  chinese_simplified: { head: '属性', attribute: '属性名称', description: '描述', example: '示例', default: '默认值' },
+  japanese: '日本語',
+  korean: '한국어',
 }
 
 const isLanguage = (value) => Object.hasOwn(display, value ?? '')
@@ -17,6 +13,8 @@ const isLanguage = (value) => Object.hasOwn(display, value ?? '')
 //第一次來訪時，依瀏覽器語言決定
 const detect = (header = '') => {
   const first = header.split(',')[0].toLowerCase()
+  if (first.startsWith('ja')) return 'japanese'
+  if (first.startsWith('ko')) return 'korean'
   if (!first.startsWith('zh')) return 'english'
   return /hans|cn|sg/.test(first) ? 'chinese_simplified' : 'chinese_traditional'
 }
@@ -29,14 +27,12 @@ export const useLanguageControl = defineStore('useLanguageControl', () => {
   const data = reactive({
     language: initial,
     display: display[initial],
-    attributes: attributes[initial],
   })
 
   const setLanguage = (language) => {
     if (!isLanguage(language)) return
     data.language = language
     data.display = display[language]
-    data.attributes = attributes[language]
     cookie.value = language
   }
 

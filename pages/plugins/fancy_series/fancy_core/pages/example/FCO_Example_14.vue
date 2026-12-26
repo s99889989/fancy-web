@@ -1,14 +1,12 @@
 <script setup lang="ts">
-
+const { t } = useLang()
 </script>
 
 <template>
-  <p class="text-2xl dark:text-white">被攻擊顯示傷害。</p>
-  <p class="text-2xl dark:text-white">Damaged shows damage.</p>
+  <p class="text-2xl dark:text-white">{{ t(['Show damage when attacked.', '被攻擊顯示傷害。', '被攻击显示伤害。', '攻撃を受けたときにダメージを表示します。', '공격받을 때 피해를 표시합니다.']) }}</p>
 
-  <p class="text-2xl dark:text-white">Action:</p>
-  <p class="text-2xl dark:text-white">被攻擊時。</p>
-  <p class="text-2xl dark:text-white">When being Damaged.</p>
+  <p class="text-2xl dark:text-white">{{ t(['Action:', '動作：', '动作：', 'アクション：', '액션:']) }}</p>
+  <p class="text-2xl dark:text-white">{{ t(['When attacked.', '被攻擊時。', '被攻击时。', '攻撃を受けたとき。', '공격받을 때.']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">DamagedDisplayUp:
   Action:
@@ -24,8 +22,7 @@ DamagedDisplayUp-End:
   - FloatMessage[delete=true]</code>
   </pre>
 
-  <p class="text-2xl dark:text-white">被攻擊失敗時。</p>
-  <p class="text-2xl dark:text-white">When the Damaged fails.</p>
+  <p class="text-2xl dark:text-white">{{ t(['When an attack on you fails.', '被攻擊失敗時。', '被攻击失败时。', '受けた攻撃が失敗したとき。', '받은 공격이 실패했을 때.']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">DamagedMissDisplayUp:
   Action:
@@ -41,7 +38,7 @@ DamagedMissDisplayUp-End:
   - FloatMessage[delete=true]</code>
   </pre>
 
-  <p class="text-2xl dark:text-white">Character:</p>
+  <p class="text-2xl dark:text-white">{{ t(['Characters:', '字元：', '字符：', 'キャラクター：', '문자:']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">damaged_number_height:
   message:

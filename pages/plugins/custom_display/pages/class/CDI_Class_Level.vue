@@ -1,31 +1,27 @@
 <script setup lang="ts">
-
+const { t } = useLang()
 </script>
 
 <template>
-  <p class="text-4xl dark:text-white">Level</p>
-  <p class="text-3xl text-red-500 mt-5">等級Level</p>
-  <p class="text-2xl dark:text-white">等級和經驗的設定.</p>
-  <p class="text-2xl dark:text-white">Setting of level and experience.</p>
+  <p class="text-4xl dark:text-white">{{ t(['Level', '等級', '等级', 'レベル', '레벨']) }}</p>
+  <p class="text-3xl text-red-500 mt-5">{{ t(['Level', '等級', '等级', 'レベル', '레벨']) }}</p>
+  <p class="text-2xl dark:text-white">{{ t(['Level and experience settings.', '等級和經驗的設定。', '等级和经验的设置。', 'レベルと経験値の設定です。', '레벨과 경험치 설정입니다.']) }}</p>
   <img loading="lazy" class="w-100" src="/plugins/custom_display/class/custom_display_class_6.png" alt="">
 
-  <p class="text-3xl text-red-500 mt-10">設定Config</p>
+  <p class="text-3xl text-red-500 mt-10">{{ t(['Configuration', '設定', '设置', '設定', '설정']) }}</p>
   <div class="relative overflow-x-auto shadow-md sm:rounded-lg">
     <table class="w-full text-sm text-left text-gray-500 dark:text-gray-400">
       <thead class="text-xs text-gray-700 bg-gray-50 dark:bg-gray-700 dark:text-gray-400">
 
       <tr>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">屬性名稱</p>
-          <p class="text-base dark:text-white">Attribute</p>
+          <p class="text-base dark:text-white">{{ t(['Attribute', '屬性名稱', '属性名称', '属性名', '속성 이름']) }}</p>
         </th>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">描述</p>
-          <p class="text-base dark:text-white">Description</p>
+          <p class="text-base dark:text-white">{{ t(['Description', '描述', '描述', '説明', '설명']) }}</p>
         </th>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">預設值</p>
-          <p class="text-base dark:text-white">Default</p>
+          <p class="text-base dark:text-white">{{ t(['Default', '預設值', '默认值', 'デフォルト値', '기본값']) }}</p>
         </th>
       </tr>
 
@@ -37,8 +33,7 @@
           <p class="text-base dark:text-white">level</p>
         </th>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">範例的左邊，不能中斷，例如10下一個12。</p>
-          <p class="text-base dark:text-white">The left side of the example cannot be interrupted, such as 10 next 12.</p>
+          <p class="text-base dark:text-white">{{ t(['The left side of the example. Numbers cannot be skipped, such as going from 10 to 12.', '範例的左邊，不能中斷，例如10下一個12。', '示例的左边，不能中断，例如10下一个12。', '例の左側。10 の次が 12 のように番号を飛ばすことはできません。', '예시의 왼쪽. 10 다음에 12처럼 번호를 건너뛸 수 없습니다.']) }}</p>
         </td>
         <td class="px-6 py-4">
           <p class="text-base dark:text-white">0</p>
@@ -50,8 +45,7 @@
           <p class="text-base dark:text-white">exp</p>
         </th>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">範例的右邊。</p>
-          <p class="text-base dark:text-white">The right side of the example.</p>
+          <p class="text-base dark:text-white">{{ t(['The right side of the example.', '範例的右邊。', '示例的右边。', '例の右側。', '예시의 오른쪽.']) }}</p>
         </td>
         <td class="px-6 py-4">
           <p class="text-base dark:text-white">0</p>
@@ -63,7 +57,7 @@
   </div>
 
 
-  <p class="text-3xl text-red-500 mt-10">範例Examples</p>
+  <p class="text-3xl text-red-500 mt-10">{{ t(['Examples', '範例', '示例', '例', '예시']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">Exp-Amount:
   1: 100

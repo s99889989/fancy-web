@@ -1,23 +1,23 @@
 <script setup lang="ts">
-
+const { t } = useLang()
 </script>
 
 <template>
-  <p class="text-2xl dark:text-white">定位目標 Location Targeters</p>
+  <p class="text-2xl dark:text-white">{{ t(['Location targeters', '定位目標', '定位目标', '位置ターゲット', '위치 대상']) }}</p>
   <hr class="h-px my-8 bg-gray-200 border-0 dark:bg-gray-700">
-  <p class="text-2xl dark:text-white">單位置 Single-Location Targeters</p>
+  <p class="text-2xl dark:text-white">{{ t(['Single-location targeters', '單位置', '单位置', '単一の位置', '단일 위치']) }}</p>
 
   <div class="relative overflow-x-auto shadow-md sm:rounded-lg">
     <table class="w-full text-left text-gray-500 dark:text-gray-400">
       <thead class="text-xs text-gray-700 uppercase bg-gray-50 dark:bg-gray-700 dark:text-gray-400">
       <tr>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base" >目標 Aims</p>
+          <p class="text-base" >{{ t(['Targets', '目標', '目标', 'ターゲット', '대상']) }}</p>
 
         </th>
 
         <th scope="col" class="px-6 py-3">
-          <p class="text-base">描述 Description</p>
+          <p class="text-base">{{ t(['Description', '描述', '描述', '説明', '설명']) }}</p>
         </th>
 
 
@@ -31,8 +31,7 @@
         </th>
 
         <td class="px-6 py-4">
-          <p class="text-base">自身位置。</p>
-          <p class="text-base">Own position.</p>
+          <p class="text-base">{{ t(['Your location.', '自身位置。', '自身位置。', '自分の位置。', '자신의 위치.']) }}</p>
         </td>
       </tr>
 
@@ -42,8 +41,7 @@
         </th>
 
         <td class="px-6 py-4">
-          <p class="text-base">目標位置。</p>
-          <p class="text-base">target location.</p>
+          <p class="text-base">{{ t(['The target\'s location.', '目標位置。', '目标位置。', 'ターゲットの位置。', '대상의 위치.']) }}</p>
         </td>
       </tr>
 
@@ -53,8 +51,7 @@
         </th>
 
         <td class="px-6 py-4">
-          <p class="text-base">世界位置。</p>
-          <p class="text-base">World location.</p>
+          <p class="text-base">{{ t(['A location in the world.', '世界位置。', '世界位置。', 'ワールドの位置。', '월드 위치.']) }}</p>
         </td>
       </tr>
 
@@ -63,18 +60,18 @@
   </div>
 
 
-  <p class="text-2xl dark:text-white">單位置增加 Single-Location Add</p>
+  <p class="text-2xl dark:text-white">{{ t(['Single-location add', '單位置增加', '单位置增加', '単一の位置の加算', '단일 위치 추가']) }}</p>
   <div class="relative overflow-x-auto shadow-md sm:rounded-lg">
     <table class="w-full text-left text-gray-500 dark:text-gray-400">
       <thead class="text-xs text-gray-700 uppercase bg-gray-50 dark:bg-gray-700 dark:text-gray-400">
       <tr>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base" >目標 Aims</p>
+          <p class="text-base" >{{ t(['Targets', '目標', '目标', 'ターゲット', '대상']) }}</p>
 
         </th>
 
         <th scope="col" class="px-6 py-3">
-          <p class="text-base">描述 Description</p>
+          <p class="text-base">{{ t(['Description', '描述', '描述', '説明', '설명']) }}</p>
         </th>
 
 
@@ -88,8 +85,7 @@
         </th>
 
         <td class="px-6 py-4">
-          <p class="text-base">在原有的位置增加座標量。(必須先有初始座標才有用)</p>
-          <p class="text-base">Increase the amount of coordinates in the original position.(You must have the initial coordinates to be useful)</p>
+          <p class="text-base">{{ t(['Add coordinates to the original location. (Needs a starting location)', '在原有的位置增加座標量。(必須先有初始座標才有用)', '在原有的位置增加座标量。(必须先有初始座标才有用)', '元の位置に座標を加算します。(初期座標がある場合のみ有効)', '원래 위치에 좌표를 더합니다. (초기 좌표가 있어야 작동합니다)']) }}</p>
         </td>
       </tr>
 
@@ -99,25 +95,25 @@
     </table>
   </div>
 
-  <p class="text-2xl dark:text-white">定位副屬性 Location-Secondary attributes</p>
+  <p class="text-2xl dark:text-white">{{ t(['Location secondary attributes', '定位副屬性', '定位副属性', '位置の副属性', '위치 보조 속성']) }}</p>
   <div class="relative overflow-x-auto shadow-md sm:rounded-lg">
     <table class="w-full text-left text-gray-500 dark:text-gray-400">
       <thead class="text-xs text-gray-700 uppercase bg-gray-50 dark:bg-gray-700 dark:text-gray-400">
       <tr>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base" >屬性名稱 Attribute</p>
+          <p class="text-base" >{{ t(['Attribute', '屬性名稱', '属性名称', '属性名', '속성 이름']) }}</p>
         </th>
 
         <th scope="col" class="px-6 py-3">
-          <p class="text-base">縮寫 Aliases</p>
+          <p class="text-base">{{ t(['Aliases', '縮寫', '缩写', '省略形', '약어']) }}</p>
         </th>
 
         <th scope="col" class="px-6 py-3">
-          <p class="text-base">描述 Description</p>
+          <p class="text-base">{{ t(['Description', '描述', '描述', '説明', '설명']) }}</p>
         </th>
 
         <th scope="col" class="px-6 py-3">
-          <p class="text-base">預設值 Default</p>
+          <p class="text-base">{{ t(['Default', '預設值', '默认值', 'デフォルト値', '기본값']) }}</p>
         </th>
 
       </tr>
@@ -134,8 +130,7 @@
         </td>
 
         <td class="px-6 py-4">
-          <p class="text-base">增加向量座標。</p>
-          <p class="text-base">Increase the vector coordinates.</p>
+          <p class="text-base">{{ t(['Add vector coordinates.', '增加向量座標。', '增加向量座标。', 'ベクトル座標を加算します。', '벡터 좌표를 더합니다.']) }}</p>
         </td>
 
         <td class="px-6 py-4">
@@ -153,8 +148,7 @@
         </td>
 
         <td class="px-6 py-4">
-          <p class="text-base">增加座標。</p>
-          <p class="text-base">Increase the coordinates.</p>
+          <p class="text-base">{{ t(['Add coordinates.', '增加座標。', '增加座标。', '座標を加算します。', '좌표를 더합니다.']) }}</p>
         </td>
 
         <td class="px-6 py-4">
@@ -172,8 +166,7 @@
         </td>
 
         <td class="px-6 py-4">
-          <p class="text-base">用於無攻擊目標時，轉為觀看目標的距離。</p>
-          <p class="text-base">When there is no target, it is converted to the distance of the viewing target.</p>
+          <p class="text-base">{{ t(['Distance for finding the target you are looking at when there is no attack target.', '用於無攻擊目標時，轉為觀看目標的距離。', '用于无攻击目标时，转为观看目标的距离。', '攻撃対象がいないときに、見ているターゲットを探す距離。', '공격 대상이 없을 때 바라보는 대상을 찾는 거리.']) }}</p>
         </td>
 
         <td class="px-6 py-4">
@@ -191,8 +184,7 @@
         </td>
 
         <td class="px-6 py-4">
-          <p class="text-base">定點是否要在方塊上。</p>
-          <p class="text-base">Whether the fixed point should be on the square.</p>
+          <p class="text-base">{{ t(['Whether the point must be on top of a block.', '定點是否要在方塊上。', '定点是否要在方块上。', '地点をブロックの上にするかどうか。', '지점을 블록 위로 할지 여부.']) }}</p>
         </td>
 
         <td class="px-6 py-4">
@@ -210,8 +202,7 @@
         </td>
 
         <td class="px-6 py-4">
-          <p class="text-base">世界名稱。(Self自身所在世界)</p>
-          <p class="text-base">World name. (Self's own world)</p>
+          <p class="text-base">{{ t(['World name. (Self is the world you are in)', '世界名稱。(Self自身所在世界)', '世界名称。(Self自身所在世界)', 'ワールド名。(Self は自分がいるワールド)', '월드 이름. (Self는 자신이 있는 월드)']) }}</p>
         </td>
 
         <td class="px-6 py-4">

@@ -1,17 +1,17 @@
 <script setup lang="ts">
-
+const { t } = useLang()
 </script>
 
 <template>
 
   <p class="text-4xl dark:text-white">Entity</p>
-  <p class="text-2xl dark:text-white">功能：</p>
-  <p class="text-2xl dark:text-white">Function:</p>
+  <p class="text-2xl dark:text-white">{{ t(['Function:', '功能：', '功能：', '機能:', '기능:']) }}</p>
+  <p class="text-2xl dark:text-white">{{ t(['Function:', '功能：', '功能：', '機能：', '기능:']) }}</p>
   <hr class="h-px my-8 bg-gray-200 border-0 dark:bg-gray-700">
   <p class="text-2xl dark:text-white"></p>
   <p class="text-2xl dark:text-white"></p>
 
-  <p class="text-4xl text-red-500">屬性Attributes</p>
+  <p class="text-4xl text-red-500">{{ t(['Attributes', '屬性', '属性', '属性', '속성']) }}</p>
 
   <div class="relative overflow-x-auto shadow-md sm:rounded-lg py-5">
     <table class="w-full text-sm text-left text-gray-500 dark:text-gray-400">
@@ -19,13 +19,13 @@
 
       <tr>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">屬性名稱 Attribute</p>
+          <p class="text-base dark:text-white">{{ t(['Attribute', '屬性名稱', '属性名称', '属性名', '속성 이름']) }}</p>
         </th>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">描述 Description</p>
+          <p class="text-base dark:text-white">{{ t(['Description', '描述', '描述', '説明', '설명']) }}</p>
         </th>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">預設值 Default</p>
+          <p class="text-base dark:text-white">{{ t(['Default', '預設值', '默认值', 'デフォルト値', '기본값']) }}</p>
         </th>
       </tr>
 
@@ -101,7 +101,7 @@
     </table>
   </div>
 
-  <p class="text-4xl text-red-500">範例Examples</p>
+  <p class="text-4xl text-red-500">{{ t(['Examples', '範例', '示例', '例', '예시']) }}</p>
 
   <hr class="h-px my-8 bg-gray-200 border-0 dark:bg-gray-700">
 

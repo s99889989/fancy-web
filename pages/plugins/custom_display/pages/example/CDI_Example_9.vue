@@ -1,15 +1,13 @@
 <script setup lang="ts">
-
+const { t } = useLang()
 </script>
 
 <template>
-  <p class="text-4xl dark:text-white">Example</p>
-  <p class="text-2xl dark:text-white">在生物頭上顯示血量等資訊。</p>
-  <p class="text-2xl dark:text-white">Display blood volume and other information on the head of the creature.</p>
+  <p class="text-4xl dark:text-white">{{ t(['Example', '範例', '示例', '例', '예시']) }}</p>
+  <p class="text-2xl dark:text-white">{{ t(['Show health and other information above a mob\'s head.', '在生物頭上顯示血量等資訊。', '在生物头上显示血量等信息。', 'モブの頭上に体力などの情報を表示します。', '몹의 머리 위에 체력 등의 정보를 표시합니다.']) }}</p>
 
-  <p class="text-3xl text-red-500 mt-10">Action:</p>
-  <p class="text-2xl dark:text-white">因為只需要顯示一個，所以必須用mark標記，不然會出現好幾個。</p>
-  <p class="text-2xl dark:text-white">Because only one needs to be displayed, it must be marked with a mark, otherwise several will appear.</p>
+  <p class="text-3xl text-red-500 mt-10">{{ t(['Action:', '動作：', '动作：', 'アクション：', '액션:']) }}</p>
+  <p class="text-2xl dark:text-white">{{ t(['Only one should be shown, so it needs a mark. Without it, several appear.', '因為只需要顯示一個，所以必須用mark標記，不然會出現好幾個。', '因为只需要显示一个，所以必须用mark标记，不然会出现好几个。', '1 つだけ表示したいので、mark でラベルを付ける必要があります。付けないと複数表示されます。', '하나만 표시해야 하므로 mark로 표시해야 합니다. 그렇지 않으면 여러 개가 나타납니다.']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">Action:
 
@@ -20,10 +18,8 @@
 - Action[a=EntityTopDisplayPlayer;mark=&hd_target_uuid&amp;EntityTopDisplayPlayer;nt=true] ~onAttack @Target{Filters=Player}</code>
   </pre>
 
-  <p class="text-2xl dark:text-white">在目標頭上顯示資訊。</p>
-  <p class="text-2xl dark:text-white">Display information on the target head.</p>
-  <p class="text-2xl dark:text-white">目標為怪物列表內的生物。</p>
-  <p class="text-2xl dark:text-white">The target is the creature in the monster list.</p>
+  <p class="text-2xl dark:text-white">{{ t(['Show information above the target\'s head.', '在目標頭上顯示資訊。', '在目标头上显示信息。', '対象の頭上に情報を表示します。', '대상의 머리 위에 정보를 표시합니다.']) }}</p>
+  <p class="text-2xl dark:text-white">{{ t(['The target is a mob in the monster list.', '目標為怪物列表內的生物。', '目标为怪物列表内的生物。', '対象はモンスターリスト内のモブです。', '대상은 몬스터 목록에 있는 생물입니다.']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">EntityTopDisplayMonster:
   Action:
@@ -46,8 +42,7 @@ EntityTopDisplayMonster-End:
   - Hologram[delete=true]</code>
   </pre>
 
-  <p class="text-2xl dark:text-white">目標為動物列表內的生物。</p>
-  <p class="text-2xl dark:text-white">The target is the creature in the animal list.</p>
+  <p class="text-2xl dark:text-white">{{ t(['The target is a mob in the animal list.', '目標為動物列表內的生物。', '目标为动物列表内的生物。', '対象は動物リスト内のモブです。', '대상은 동물 목록에 있는 생물입니다.']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">EntityTopDisplayAnimal:
   Action:
@@ -70,8 +65,7 @@ EntityTopDisplayAnimal-End:
   - Hologram[delete=true]</code>
   </pre>
 
-  <p class="text-2xl dark:text-white">目標為為玩家列表內的生物。</p>
-  <p class="text-2xl dark:text-white">The target is the creature in the player list.</p>
+  <p class="text-2xl dark:text-white">{{ t(['The target is a player in the player list.', '目標為玩家列表內的玩家。', '目标为玩家列表内的玩家。', '対象はプレイヤーリスト内のプレイヤーです。', '대상은 플레이어 목록에 있는 플레이어입니다.']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">EntityTopDisplayPlayer:
   Action:
@@ -96,7 +90,7 @@ EntityTopDisplayPlayer-End:
   - Hologram[delete=true]</code>
   </pre>
 
-  <p class="text-3xl text-red-500 mt-10">Character:</p>
+  <p class="text-3xl text-red-500 mt-10">{{ t(['Characters:', '字元：', '字符：', 'キャラクター：', '문자:']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">#目標的UUID
 #UUID of the target

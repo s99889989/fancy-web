@@ -1,36 +1,30 @@
 <script setup lang="ts">
-
+const { t } = useLang()
 </script>
 
 <template>
   <p class="text-4xl dark:text-white">Message</p>
-  <p class="text-2xl text-red-500">動作: 聊天訊息</p>
-  <p class="text-2xl text-red-500">Action: Message</p>
+  <p class="text-2xl text-red-500">{{ t(['Action: Message', '動作: 聊天訊息', '动作: 聊天消息', 'アクション: チャットメッセージ', '액션: 채팅 메시지']) }}</p>
   <hr class="h-px my-8 bg-gray-200 border-0 dark:bg-gray-700">
-  <p class="text-2xl dark:text-white">在聊天欄發送訊息.</p>
-  <p class="text-2xl dark:text-white">Send a message in the chat bar.</p>
+  <p class="text-2xl dark:text-white">{{ t(['Send a message to the chat.', '在聊天欄發送訊息。', '在聊天栏发送消息。', 'チャット欄にメッセージを送信します。', '채팅창에 메시지를 보냅니다.']) }}</p>
 
-  <p class="text-3xl text-red-500 pt-10">屬性Attributes</p>
+  <p class="text-3xl text-red-500 pt-10">{{ t(['Attributes', '屬性', '属性', '属性', '속성']) }}</p>
   <div class="relative overflow-x-auto shadow-md sm:rounded-lg">
     <table class="w-full text-sm text-left text-gray-500 dark:text-gray-400">
       <thead class="text-xs text-gray-700 bg-gray-50 dark:bg-gray-700 dark:text-gray-400">
 
       <tr>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">屬性名稱</p>
-          <p class="text-base dark:text-white">Attribute</p>
+          <p class="text-base dark:text-white">{{ t(['Attribute', '屬性名稱', '属性名称', '属性名', '속성 이름']) }}</p>
         </th>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">縮寫</p>
-          <p class="text-base dark:text-white">Aliases</p>
+          <p class="text-base dark:text-white">{{ t(['Aliases', '縮寫', '缩写', '省略形', '약어']) }}</p>
         </th>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">描述</p>
-          <p class="text-base dark:text-white">Description</p>
+          <p class="text-base dark:text-white">{{ t(['Description', '描述', '描述', '説明', '설명']) }}</p>
         </th>
         <th scope="col" class="px-6 py-3">
-          <p class="text-base dark:text-white">預設值</p>
-          <p class="text-base dark:text-white">Default</p>
+          <p class="text-base dark:text-white">{{ t(['Default', '預設值', '默认值', 'デフォルト値', '기본값']) }}</p>
         </th>
       </tr>
 
@@ -45,12 +39,10 @@
           <p class="text-base dark:text-white">m</p>
         </td>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">內容</p>
-          <p class="text-base dark:text-white">content</p>
+          <p class="text-base dark:text-white">{{ t(['Content', '內容', '内容', '内容', '내용']) }}</p>
         </td>
         <td class="px-6 py-4">
-          <p class="text-base dark:text-white">無</p>
-          <p class="text-base dark:text-white">None</p>
+          <p class="text-base dark:text-white">{{ t(['None', '無', '无', 'なし', '없음']) }}</p>
         </td>
       </tr>
 
@@ -60,7 +52,7 @@
   </div>
 
 
-  <p class="text-3xl text-red-500 pt-10">範例Examples</p>
+  <p class="text-3xl text-red-500 pt-10">{{ t(['Examples', '範例', '示例', '例', '예시']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">TestMessage:
   Action:

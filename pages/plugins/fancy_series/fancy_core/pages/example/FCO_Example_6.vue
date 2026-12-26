@@ -1,12 +1,11 @@
 <script setup lang="ts">
-
+const { t } = useLang()
 </script>
 
 <template>
-  <p class="text-2xl dark:text-white">攻擊怪物讓怪物名稱顯示血量。</p>
-  <p class="text-2xl dark:text-white">Attack the monster to make the monster's name show its health.</p>
+  <p class="text-2xl dark:text-white">{{ t(['Show a mob\'s health in its name when you attack it.', '攻擊怪物讓怪物名稱顯示血量。', '攻击怪物让怪物名称显示血量。', 'モブを攻撃すると、モブの名前に体力を表示します。', '몹을 공격하면 몹 이름에 체력을 표시합니다.']) }}</p>
 
-  <p class="text-2xl dark:text-white">Action:</p>
+  <p class="text-2xl dark:text-white">{{ t(['Action:', '動作：', '动作：', 'アクション：', '액션:']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">NameDisplayMonster:
   Action:
@@ -35,7 +34,7 @@ NameDisplayAnimal-End:
   - Name[m=;Always=true]</code>
   </pre>
 
-  <p class="text-2xl dark:text-white">Character:</p>
+  <p class="text-2xl dark:text-white">{{ t(['Characters:', '字元：', '字符：', 'キャラクター：', '문자:']) }}</p>
   <pre class=" bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
     <code class="dark:text-white">#用自己的名子作為任務標記。
 #Use your name as the task tag.
