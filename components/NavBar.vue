@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { contact, kinds, products } from '~/utils/docs'
+import { contact, kinds, newTab, products } from '~/utils/docs'
 
 const { t, control } = useLang()
 const route = useRoute()
@@ -51,7 +51,7 @@ onBeforeUnmount(() => { document.removeEventListener('click', close); document.r
         <h2>{{ t(kind.label) }}</h2>
         <ul>
           <li v-for="p in products.filter(p => p.kind === kind.id)" :key="p.id">
-            <NuxtLink :to="p.path" :aria-current="route.path === p.path ? 'page' : undefined">{{ p.name }}</NuxtLink>
+            <NuxtLink :to="p.path" :target="newTab(p.path)" @click="open = ''" :aria-current="route.path === p.path ? 'page' : undefined">{{ p.name }}</NuxtLink>
           </li>
         </ul>
       </section>

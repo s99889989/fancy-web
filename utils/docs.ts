@@ -249,3 +249,6 @@ export const contact = {
   discord: 'https://discord.gg/dXee2YTpbn',
   qq: 'https://qm.qq.com/q/2w8E6ZBDGQ',
 }
+
+/** 連到其他網站時開新分頁 */
+export const newTab = (path: string) => path.startsWith('http') ? '_blank' : undefined
