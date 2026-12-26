@@ -1,5 +1,8 @@
 import type { NuxtPage } from 'nuxt/schema'
 
+// 分享預覽圖需要完整網址
+const siteUrl = 'https://minecraft-fancy-web.netlify.app'
+
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
   devtools: { enabled: true },
@@ -30,9 +33,22 @@ export default defineNuxtConfig({
         { name: 'description', content: 'FancyWeb' },
         { property: 'og:title', content: 'FancyWeb' },
         { property: 'og:description', content: 'FancyWeb' },
-        { property: 'og:image', content: '/head.png' },
+        { property: 'og:type', content: 'website' },
+        { property: 'og:site_name', content: 'FancyWeb' },
+        { property: 'og:image', content: `${siteUrl}/og.png` },
+        { property: 'og:image:type', content: 'image/png' },
+        { property: 'og:image:width', content: '1200' },
+        { property: 'og:image:height', content: '630' },
+        { property: 'og:image:alt', content: 'FancyWeb' },
+        { name: 'twitter:card', content: 'summary_large_image' },
+        { name: 'theme-color', content: '#2176f3' },
       ],
-      link: [{ rel: 'icon', href: '/head.png' }],
+      link: [
+        { rel: 'icon', href: '/favicon.ico', sizes: '48x48' },
+        { rel: 'icon', href: '/icon.svg', type: 'image/svg+xml', sizes: 'any' },
+        { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' },
+        { rel: 'manifest', href: '/site.webmanifest' },
+      ],
       script: [
         {
           // 在畫面出現前套用深色模式，避免閃白

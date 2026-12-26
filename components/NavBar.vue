@@ -20,7 +20,7 @@ onBeforeUnmount(() => { document.removeEventListener('click', close); document.r
 <template>
   <header ref="root" class="site-header">
     <div class="site-header-inner">
-      <NuxtLink to="/" class="brand"><img src="/head.png" alt="" width="28" height="28">FancyWeb</NuxtLink>
+      <NuxtLink to="/" class="brand"><img src="/icon.svg" alt="" width="28" height="28">FancyWeb</NuxtLink>
 
       <button type="button" class="nav-btn" :aria-expanded="open === 'products'" aria-controls="products-menu" @click="toggle('products')">
         {{ t(['Docs', '文件', '文档']) }}

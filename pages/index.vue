@@ -4,13 +4,14 @@ import { contact, findProduct, kinds, products } from '~/utils/docs'
 const { t } = useLang()
 const unreal = findProduct('unreal_core')
 useHead({ title: 'FancyWeb' })
-useSeoMeta({ description: () => t(['Documentation for the UnrealCore and Fancy Minecraft plugins and mods.', 'UnrealCore 與 Fancy 系列 Minecraft 插件、模組的說明文件。', 'UnrealCore 与 Fancy 系列 Minecraft 插件、模组的说明文档。']) })
+const description = () => t(['Documentation for the UnrealCore and Fancy Minecraft plugins and mods.', 'UnrealCore 與 Fancy 系列 Minecraft 插件、模組的說明文件。', 'UnrealCore 与 Fancy 系列 Minecraft 插件、模组的说明文档。'])
+useSeoMeta({ description, ogTitle: 'FancyWeb', ogDescription: description })
 </script>
 
 <template>
   <main class="home">
     <section class="hero">
-      <img src="/head.png" alt="" width="72" height="72">
+      <img src="/icon.svg" alt="" width="72" height="72">
       <h1>FancyWeb</h1>
       <p>{{ t(['Documentation for the UnrealCore and Fancy Minecraft plugins and mods.', 'UnrealCore 與 Fancy 系列 Minecraft 插件、模組的說明文件。', 'UnrealCore 与 Fancy 系列 Minecraft 插件、模组的说明文档。']) }}</p>
       <div class="hero-actions">

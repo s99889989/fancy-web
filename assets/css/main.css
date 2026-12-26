@@ -45,7 +45,6 @@ body {
 .site-header-inner { display: flex; align-items: center; gap: 8px; height: var(--header-h); max-width: 1320px; margin: 0 auto; padding: 0 20px; }
 .site-header-end { display: flex; align-items: center; gap: 4px; margin-left: auto; }
 .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; margin-right: 12px; }
-.brand img, .hero img { image-rendering: pixelated; border-radius: 4px; }
 .nav-btn, .icon-btn { display: inline-flex; align-items: center; gap: 6px; height: 40px; padding: 0 12px; border-radius: 8px; font-size: 15px; color: var(--text-2); white-space: nowrap; }
 .icon-btn { width: 40px; padding: 0; justify-content: center; }
 .nav-btn:hover, .icon-btn:hover, .nav-btn[aria-expanded='true'] { background: var(--surface-2); color: var(--text); }
